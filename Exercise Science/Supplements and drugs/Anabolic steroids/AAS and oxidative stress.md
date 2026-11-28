@@ -173,6 +173,7 @@ In contrast, liver cell necrosis is usually found unchanged.
 [Carteri 2021 - mouse heart and liver mitochondria](https://pubmed.ncbi.nlm.nih.gov/33984388/)
 
 This suggests that the extremely high regenerative capacity of the liver allows it to deal with all the oxidative stress and other challenges that AAS provides. This is why standard liver function tests (ALT, AST, ALP, GGT) that appear in most bodybuilder blood panels typically don't indicate a problem unless they're using orals very hard, even then it'll usually go back to normal during off-cycle periods again due to high regeneration capacity of the liver.
+→ [[Liver toxicity]]
 
 ### Testes
 

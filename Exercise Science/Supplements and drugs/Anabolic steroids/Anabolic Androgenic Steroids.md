@@ -20,6 +20,7 @@ up: "[[Exercise Science MOC]]"
 - [[Skin, Hair, Fat Androgen Receptors]] — acne, sebum and 5-alpha reductase
 - [[Endocrine dysfunction]] — HPG axis suppression, testicular volume and sperm count
 - [[Aromatization]] — estradiol, gynecomastia and water retention
+- [[Liver toxicity]] — hepatotoxic mechanisms, hepatomegaly and liver bloodwork
 
 ## Muscle
 

@@ -43,6 +43,7 @@ Endocrine disruption (causes hormonal feedback): AAS exert a strong negative fee
 Aromatization (changes things differently): Aromatizable AAS can be converted in various tissues to estradiol. This estradiol can lead to gyno, water retention, and other things.
 
 Hepatotoxicity (direct poisoning of the liver): Oral AAS can't be easily oxidized by the liver, so they sit there, causing toxic effects that can include cholestasis (altered bile acid synthesis and transport). The liver actually has a really good regenerative capacity and other organs are far more worth worrying about (that don't get monitored as much).
+→ [[Liver toxicity]]
 
 Impaired collagen remodeling (stops tendons adapting): → [[AAS and tendon remodeling#AAS disrupt tendon remodeling|Tendon adaptation mechanism]]
 
