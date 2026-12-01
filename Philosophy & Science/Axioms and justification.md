@@ -36,6 +36,30 @@ A system can hold more than one axiom. Threshold deontology says duties hold up 
 
 This isn't inconsistent, because the switch point follows from the values you assign. If killing has a value of −10,000 and saving a life has a value of +1, you wouldn't kill one person to save 5 or 1,000, but you would to save 10,001. Those exact numbers are arbitrary, like any axiom, but the answers follow consistently from them, and they'd be the same for trait-equalized humans and animals.
 
+## Coherentism
+
+Coherentism is a theory of justification, not of truth, so it's separate from the coherence theory of truth above. What makes someone a coherentist is affirming that for a belief to be justified, it must belong to a coherent system of beliefs. That's a necessary condition, not necessarily a sufficient one.
+
+- **Coherent** means the beliefs relate to each other and the system doesn't contradict itself. How the web is drawn, as a circle, a mesh or something else, doesn't change this.
+
+- **Strong coherentism** makes belonging to a coherent system both necessary and sufficient for justification. Weaker forms only make it necessary, and they still count as coherentism.
+
+### Axioms within coherentism
+
+An axiom here means an assumption, a belief held without justification. A belief justified by another belief, or by itself, isn't an assumption.
+
+A coherentist can hold axioms, and can hold that some axioms provide justification for other beliefs, as long as belonging to a coherent system is still required. These two claims don't contradict each other:
+
+1. For a belief to be justified, it must belong to a coherent system of beliefs.
+2. Some axioms can provide justification for other beliefs.
+
+
+A contradictory axiom, such as assuming both P and not-P, doesn't break this. Premise 2 says some axioms *can* justify, not that every axiom does, and a contradictory one fails the coherence condition in premise 1.
+
+Holding both conditions together is often called foundherentism, Susan Haack's middle view between foundationalism and coherentism. Under the necessary-condition definition, it's a subset of coherentism.
+
+If justification is treated as reflexive and symmetric, so beliefs justify themselves and each other, that's what invites the circularity objection. Some coherentists drop those properties for that reason.
+
 ## Connections
 
 - [[Metaethics]]

@@ -90,3 +90,6 @@ So releasing people into programs doesn't seem to raise re-arrest compared with 
 **Builds on**
 - [[Police presence and crime]] — deterrence and how policing affects crime
 - [[Deinstitutionalization]] — mental illness in jails
+
+**Related**
+- [[Crime concentration]] — how few people commit most crime

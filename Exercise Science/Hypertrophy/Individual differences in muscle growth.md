@@ -40,5 +40,6 @@ People who have mostly slow fibers in one muscle tend to have mostly slow fibers
 
 **Feeds into**
 - [[Anabolic Androgenic Steroids]] — the oxidative size limit that steroids push past
+- [[Muscle fiber hyperplasia]] — what happens when a fiber reaches that size limit
 - [[Hardgainers]] — how to tell a genuine poor responder from a poorly built program
 - [[Slow twitch fiber hypertrophy]] — how a muscle's fiber type proportion sets where slow fibers give way to fast

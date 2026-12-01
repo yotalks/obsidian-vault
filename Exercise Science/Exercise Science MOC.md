@@ -39,6 +39,7 @@ Strength training physiology, laid out in the order the ideas build on each othe
 - [[Stretch-mediated hypertrophy]] — which muscles grow from training at long lengths
 - [[Partial vs full range of motion]] — when partials grow as much as full range
 - [[Sarcomerogenesis]] — adaptation in muscle length
+- [[Muscle fiber hyperplasia]] — fiber splitting, size limits and why hyperplasia isn't separately trainable
 - [[Muscle swelling]] — the pump and tension
 - [[Swelling in hypertrophy studies]] — measurement timing and confounding
 - [[Individual differences in muscle growth]] — sources of response variation

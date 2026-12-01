@@ -31,6 +31,8 @@ The definition faces a dilemma:
 
 Adding that the being must have been a person at some point blocks sperm rights, but it brings back infants and people with severe disabilities who never were.
 
+Much of the view's cost only shows once "person" is pinned down. A vague definition leaves room to avoid saying which real beings lack the right not to be killed, so the useful question is exactly where the line falls. Even the clear cases may cover more people than expected.
+
 ## The reductio on the other side
 
 The view that sentient fetuses have a right not to be killed has a cost too. If abortion really were like killing an infant, defensive force against it would seem justified in principle, and most people find that unacceptable. In practice, the answer is changing the law, not violence.
@@ -48,6 +50,8 @@ But every intuition has some cultural source, including contrarian ones, so this
 [SEP: Reflective equilibrium](https://plato.stanford.edu/entries/reflective-equilibrium/)
 → [[Metaethics]]
 
+Examining an intuition doesn't mean dropping it because of where it came from, or because it's popular or unpopular. It means asking whether, on reflection, it's something you actually care about. An intuition can come from culture and still be a core value.
+
 ## Dead bodies
 
 If only sentient beings have intrinsic value, a corpse has none. The objection is that this makes abusing a corpse fine, since a dead body isn't sentient.
@@ -61,5 +65,10 @@ Other views have their own version of this. A divine command theorist who says i
 One argument for the fetus having less value is that a miscarriage isn't treated as being as tragic as the death of an adult. But most miscarriages happen early, with about 80% in the first 12 weeks, when the fetus likely isn't sentient. A stillbirth is far more devastating, which fits value rising with sentience.
 [Wikipedia: Miscarriage](https://en.wikipedia.org/wiki/Miscarriage)
 → [[Fetal sentience]]
+
+## Animals
+
+Another argument for degrees of value is that most people would accept killing a chimpanzee or a pig to use its organs to save a few people, but not killing a human adult. That judgment is shaped by self-interest, and on the view that sentience is what matters, it doesn't hold up once examined.
+
 → [[Abortion position]]
 → [[Abortion Ethics]]

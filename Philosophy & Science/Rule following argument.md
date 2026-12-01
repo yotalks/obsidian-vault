@@ -24,6 +24,13 @@ Ross and Feser turn this into an argument for an immaterial intellect: thinking 
 
 ## Behavior versus brain states
 
+In premises, the board version is:
+- P1: If a physical fact is compatible with a range of normative facts, such as different intentions, it underdetermines them.
+- P2: Writing "2 + 2 = 4" on a board is compatible with doing addition and doing quaddition.
+- C: Writing "2 + 2 = 4" underdetermines which rule is being followed.
+
+This is valid and sound. The dispute is over swapping P2 for a brain state: "this brain state is compatible with a range of different intentions." The argument goes through in specific cases like the board, but that doesn't give a general form that covers every physical fact.
+
 **Behavior underdetermines intention.** Writing "2 + 2 = 4" on a board fits doing addition, doing quaddition, or just trying to scare someone. You can check this in your own experience, since you know you can write it with different intentions.
 
 **The brain-state step isn't established.** To count against physicalism, the same premise has to hold for brain states: one brain state compatible with two different intentions. Nothing in experience shows that, and nothing rules out each brain state going with one intention. Moving from the board to the brain is an analogy that still needs an argument.
@@ -41,6 +48,8 @@ Brain imaging can't settle it either way yet. Perfusion MRI has a lot of variabi
 ## Infinite thoughts, finite brains
 
 One version says there are infinitely many propositions, so infinitely many possible beliefs, but only finitely many brain states, since a brain has a finite number of particles. So some beliefs couldn't be brain states. But infinitely many propositions doesn't mean a human can believe all of them. Some may be too complex for any arrangement of a human brain, and no one holds them all at once.
+
+Even if a one-to-one mapping between brain states and beliefs could never be shown, that wouldn't show physicalism is false. It would only mean neither side could be confirmed by that evidence.
 [Rule-following discussion](https://www.youtube.com/watch?v=ARJfYCpE5So&t=966s)
 
 ## Knowing versus being

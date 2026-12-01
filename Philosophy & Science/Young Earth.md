@@ -9,9 +9,37 @@ up: "[[Philosophy & Science MOC]]"
 > [!summary] Bottom line
 > Young Earth creationism holds that the universe is around 6,000–10,000 years old. But parallax puts the typical star in our galaxy about 9,300 light years away, and 1% of stars more than 24,000 light years away. Light from those stars took that many years to reach us, so the universe must be older than a young Earth allows. Extrapolating claimed historical declines in the speed of light back 6,000 years still only lets light travel about 7,000–19,000 light years.
 
+## Internal critique
+
+The argument doesn't need to show the universe is old. It can grant a young universe, as revealed in Genesis, with a timeline of about 6,000–7,000 years and no more than 10,000, and ask what else someone would have to believe to keep that view. Those extra beliefs can be counterintuitive, and a believer can accept them because of revelation, but they're still worth spelling out.
+
+One reply is that no fact can be interpreted outside a paradigm, so evidence can't be discussed neutrally. Granting that doesn't stop an internal critique, because both sides can adopt the same framework for the sake of the conversation and then ask what follows from it.
+
+## Ways to keep a young universe
+
+To see stars tens of thousands of light years away or more in a universe only thousands of years old, one of these has to be true:
+- **The light was created in transit.** This is the "mature creation" answer: God made the universe looking old, like Adam made as an adult. But we've seen stars explode as supernovae. If the light was created on its way, the light showing a distant star exploding never came from a real star, so that star never existed at all. This is the same as denying V in the premises below. Some creationists, such as Barry Setterfield, reject this answer for that reason and argue for a decaying speed of light instead.
+- **Light was faster in the past.** No medium has ever been observed to speed light up. Light slowing down in some unknown medium doesn't help, because it would mean the light took even longer to arrive. Lab experiments that slow light down, or claim to speed it up, are about light in a lab, not starlight, and the 2011 result of neutrinos travelling faster than light turned out to be an equipment fault.
+- **The heavens were stretched out.** On this view, God created the stars close by and moved them out to where they are now. Then their parallax angles should have shifted over time as they moved away, and repeated parallax measurements don't show that. If they were moved faster than light, their light should also be redshifted far more than we see.
+- **Time passes at a different rate elsewhere.** Time dilation big enough to matter needs either speeds close to the speed of light relative to us, or an enormous gravity well, around every star we see. In many cases it would make clocks along the way run slower, which adds time rather than saving it.
+
+[Wikipedia: Starlight problem](https://en.wikipedia.org/wiki/Starlight_problem)
+[Wikipedia: Faster-than-light neutrino anomaly](https://en.wikipedia.org/wiki/2011_OPERA_faster-than-light_neutrino_anomaly)
+
+All of these deny P2 in the argument below, that light actually travelled the distance. None of them touches P1, which is a conditional that follows from distance, speed and time. P1 doesn't assume anything about what God can or can't do.
+
+### What the question is
+
+Only the age of the universe is at stake. Evolution, and the age of Earth or any other planet, are separate questions. If anything at all, any matter or energy, is more than 6,000 years old, so is the universe. Points like how few supernovae have been recorded, galaxies' spiral arms or not having watched a star form don't show the universe is 6,000 years old or less, because they're equally compatible with it being older.
+
+Every empirical claim relies on background assumptions, which is the Duhem–Quine thesis. But the speed of light isn't one of the assumptions behind parallax, which measures distance with geometry alone.
+[Wikipedia: Duhem–Quine thesis](https://en.wikipedia.org/wiki/Duhem%E2%80%93Quine_thesis)
+
 ## Star distances
 
 As Earth orbits the Sun, nearby stars shift slightly against more distant ones. This is parallax, and the size of the shift gives a star's distance directly, without assumptions about what the star is like.
+
+The usual objection is that Earth's orbit is far too small a baseline for such distant stars. What makes it work isn't a longer baseline. Gaia orbits the Sun–Earth Lagrange point L2, which only adds about 1.5 million km to the roughly 150 million km from Earth to the Sun. What does the work is technology that measures angles down to millionths of an arcsecond. That pushes parallax from a few hundred light years out to tens of thousands and close to 100,000 light years, though not millions.
 
 Using the Gaia satellite's parallaxes for 1.33 billion stars:
 - The median estimated distance was 2,841 parsecs, about 9,300 light years.

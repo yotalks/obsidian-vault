@@ -145,5 +145,6 @@ The best AAS risk/benefit analysis wise will depend on your risk profile and wha
 - [[Creatine Supplementation]] — a true growth stimulus works without training; creatine doesn't, and both raise serum creatinine without a change in kidney function
 - [[Hair loss]] — why 5-alpha reductase inhibitors are a poor fit for hair loss on cycle
 - [[Testosterone and aggression]] — what the supraphysiological trials actually show about mood and "roid rage"
+- [[Muscle fiber hyperplasia]] — fissured fibers are more common in powerlifters using AAS
 - [[Recovery between workouts]] — strength can return sooner on AAS because muscle is growing, not because damage heals faster
 - [[Collagen supplements]] — oral collagen sped burn healing, where the demand for new collagen is highest

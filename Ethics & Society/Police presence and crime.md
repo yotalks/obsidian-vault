@@ -58,3 +58,6 @@ Tokyo has 102 police stations for about 14 million people, about 0.7 per 100,000
 ## Connections
 **Builds on**
 - [[Deinstitutionalization]] — how psychiatric hospital closures relate to crime and jails
+
+**Related**
+- [[Crime concentration]] — how few people commit most crime
