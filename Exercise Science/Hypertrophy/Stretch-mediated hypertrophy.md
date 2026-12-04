@@ -74,3 +74,6 @@ For a muscle to get stretch-mediated hypertrophy, it needs good leverage in stre
 **Feeds into**
 - [[Partial vs full range of motion]] — when stretched-position partials or full range add growth through sarcomerogenesis
 - [[Beginners vs intermediates]] — why beginners benefit more from stretched-position exercises than intermediates
+
+**Related**
+- [[Static stretching and muscle growth]] — evidence on growth from unactivated stretching

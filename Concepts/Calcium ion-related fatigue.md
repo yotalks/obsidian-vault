@@ -35,3 +35,4 @@ If the fiber membrane lets in more calcium than the cell can control, calcium ov
 - [[Drop sets]] — why drop sets ending with light loads cause lots of damage
 - [[Life stress and recovery]] — why stress slows repair of muscle damage
 - [[Accumulating post-workout fatigue]] — why activating fibers again adds damage
+- [[Titin damage]] — calcium accumulation activates the calpains that degrade titin

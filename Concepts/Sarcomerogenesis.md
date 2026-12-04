@@ -61,6 +61,7 @@ Titin is the detector of the stimulus as well as its source. Its stiffness is tu
 **Builds on**
 - [[Mechanical tension]] — passive tension is the stimulus for adding sarcomeres
 - [[Passive tension during static stretching]] — how sarcomere length produces passive tension through titin
+- [[Titin]] — the protein that produces and senses passive tension
 - [[Fiber-specific muscle growth]] — why fibers whose sarcomeres are stretched furthest are the ones that add sarcomeres
 
 **Feeds into**
@@ -70,3 +71,6 @@ Titin is the detector of the stimulus as well as its source. Its stiffness is tu
 - [[Stretch-mediated hypertrophy]] — why muscles with many sarcomeres in series can't generate enough passive tension for stretch-mediated hypertrophy
 - [[Sarcomerogenesis increases strength]] — whether adding sarcomeres in series raises force as well as speed
 - [[Contraction types and muscle growth]] — why eccentrics add sarcomeres and concentrics don't
+- [[Fascicle length and sarcomeres in series]] — why fascicle length is used to measure sarcomere addition
+- [[Static stretching and muscle growth]] — sarcomere addition from unactivated stretch
+- [[Changes in angle of peak torque]] — added sarcomeres shift the angle of peak torque to longer lengths

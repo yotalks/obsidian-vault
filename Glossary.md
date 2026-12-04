@@ -73,6 +73,12 @@ Abbreviations used across the vault, plus short definition notes for recurring i
 ### MUR
 **MUR** — Motor unit recruitment. See [[Increasing motor unit recruitment]].
 
+### SMH
+**SMH** — Stretch-mediated hypertrophy — muscle growth caused by passive tension on stretched fibers. See [[Stretch-mediated hypertrophy]].
+
+### F/V
+**F/V** — Force-velocity (relationship) — how much force a muscle can produce at each contraction speed.
+
 ### RBE
 **RBE** — Repeated bout effect. See [[Repeated bout effect]].
 
@@ -263,7 +269,7 @@ Abbreviations used across the vault, plus short definition notes for recurring i
 **MDA** — Malondialdehyde: a reactive aldehyde formed when arachidonic acid and larger polyunsaturated fats, like EPA and DHA, break down. Used as a marker of lipid peroxidation. See [[Seed oils and LDL oxidation]].
 
 ### Titin
-**Titin** — The giant spring-like protein that runs through each sarcomere and produces passive tension when a muscle fiber is stretched. Its compliant Ig segment loads first and its stiff PEVK segment loads at long lengths. See [[Passive tension during static stretching]], [[Stretch-mediated hypertrophy]].
+**Titin** — The giant spring-like protein that runs through each sarcomere and produces passive tension when a muscle fiber is stretched. Its compliant Ig segment loads first and its stiff PEVK segment loads at long lengths. See [[Titin]], [[Passive tension during static stretching]], [[Stretch-mediated hypertrophy]].
 
 ### FOR
 **FOR** — Functional overreaching: a temporary training-related performance drop followed by improvement after recovery. See [[Overtraining and overreaching]].

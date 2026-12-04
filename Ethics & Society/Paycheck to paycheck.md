@@ -8,7 +8,7 @@ aliases:
 up: "[[Ethics & Society MOC]]"
 ---
 > [!summary] Bottom line
-> How many Americans live "paycheck to paycheck" depends almost entirely on the definition. Self-report surveys that let people pick their own meaning put it near half or more. The Fed's $400 question finds 37% wouldn't cover the expense with cash, but only 13% couldn't pay at all. Economists' hand-to-mouth measure, based on liquid assets relative to pay, fell from about 31% of households in 2010 to about 19% in 2022, and most hand-to-mouth households own illiquid wealth such as a home or retirement account. Food insufficiency affects about 8% of adults, and in rich countries food insecurity goes with slightly higher, not lower, obesity. Recorded malnutrition deaths among older adults rose after 2013, over the same period that coding rules made malnutrition diagnoses more valuable to hospitals and steered hospices away from vague diagnoses.
+> How many Americans live "paycheck to paycheck" depends almost entirely on the definition. Self-report surveys that let people pick their own meaning put it near half or more. The Fed's $400 question finds 37% wouldn't cover the expense with cash, but only 13% couldn't pay at all. Economists' hand-to-mouth measure, based on liquid assets relative to pay, fell from about 31% of households in 2010 to about 19% in 2022, and most hand-to-mouth households own illiquid wealth such as a home or retirement account. Food insufficiency affects about 8% of adults, and in rich countries food insecurity goes with slightly higher, not lower, obesity. Recorded malnutrition deaths among older adults rose after 2013, while payment and coding rules gave hospitals and hospices more reason to diagnose and record malnutrition.
 
 ## Estimates by measure
 
@@ -57,7 +57,7 @@ In 2025, 70% of adults could pay a $500 expense using only their savings. The la
 
 Economists define a household as hand-to-mouth when its liquid assets (cash, checking and savings, stocks and bonds, minus credit card debt) are at most half its income per pay period, which is about one week of income for someone paid every two weeks. Households with negative liquid assets also count when the debt exceeds about three weeks of income.
 
-By that measure, about a third of US households (about 38 million) were hand-to-mouth in 2010. Over two-thirds of them were "wealthy hand-to-mouth": they held substantial illiquid wealth, like home equity or retirement accounts, but kept little cash. They live paycheck to paycheck by choice of portfolio, not because they're poor.
+By that measure, about a third of US households (about 38 million) were hand-to-mouth in 2010. Over two-thirds of them were "wealthy hand-to-mouth": they held substantial illiquid wealth, like home equity or retirement accounts, but kept little cash. They live paycheck to paycheck because their wealth is tied up in assets they can't easily spend, not because they have little wealth.
 [Kaplan 2014](https://www.brookings.edu/wp-content/uploads/2016/07/2014a_Kaplan.pdf)
 
 Applying the same method to the Survey of Consumer Finances:
@@ -87,15 +87,15 @@ A meta-analysis of 125 studies found a robust positive association between food 
 
 ## Malnutrition deaths
 
-Among US adults 65 and older, 93,244 deaths from 1999 to 2020 listed malnutrition (ICD-10 E40–E46) as the underlying cause. Age-adjusted mortality rose from 10.7 to 25.0 per 100,000:
+From 1999 to 2020, 93,244 US adults aged 65 and older died from malnutrition (ICD-10 codes E40–E46). Age-adjusted mortality rose from 10.7 to 25.0 per 100,000:
 - It fell from 1999 to 2006 (annual percent change −8.8), plateaued until 2013, then rose sharply from 2013 to 2020 (annual percent change 22.4).
 - The largest increases were in people 85+, women, non-Hispanic White people, the West and urban areas.
 
 [Mostafa 2023](https://pubmed.ncbi.nlm.nih.gov/37936140/)
 
-### Coding changes over the same period
+### Coding and payment changes
 
-Several changes made malnutrition more likely to be recorded:
+Several changes gave providers reasons to diagnose and record malnutrition more often:
 - **MS-DRGs (2007):** Medicare's FY2008 inpatient rule split diagnosis groups into "with major complication or comorbidity (MCC)", "with CC" and "without", paying more for MCC.
 [CMS 2007](https://www.federalregister.gov/documents/2007/08/22/07-3820/medicare-program-changes-to-the-hospital-inpatient-prospective-payment-systems-and-fiscal-year-2008)
 - **Severe malnutrition is an MCC.** Codes E41 and E43 raise a hospital's payment. An audit of FY2016–2017 claims found hospitals overbilled Medicare about $1 billion by coding severe malnutrition that the records didn't support; 173 of 200 sampled claims were wrong.
@@ -104,7 +104,7 @@ Several changes made malnutrition more likely to be recorded:
 [White 2012](https://pubmed.ncbi.nlm.nih.gov/22535923/)
 - **Hospice diagnoses (2013 rule):** "debility" and "adult failure to thrive" were the first and third most common hospice diagnoses in FY2012. The FY2014 hospice rule said they shouldn't be used as principal diagnoses and that such claims would be returned for more definitive coding.
 [CMS 2013](https://www.federalregister.gov/documents/2013/08/07/2013-18838/medicare-program-fy-2014-hospice-wage-index-and-payment-rate-update-hospice-quality-reporting)
-- **Falling severity of coded cases:** severe malnutrition was coded in 4.1% of hospitalizations, and adjusted mortality among patients coded with it fell over time, consistent with the diagnosis being applied to less sick patients.
+- **Falling severity of coded cases:** from 2016 to 2018, codes for any malnutrition rose from 6.6% to 8.6% of hospitalizations, and codes for severe malnutrition from 3.3% to 4.7%. Over 2016–2019, the adjusted death rate among hospitalizations coded with severe malnutrition fell by 0.54% a year, which the authors say suggests a lower threshold for coding and the diagnosis being given to less ill patients.
 [Bhasin 2024](https://pubmed.ncbi.nlm.nih.gov/38982534/)
 
 ## Connections

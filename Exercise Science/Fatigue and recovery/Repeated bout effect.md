@@ -90,3 +90,6 @@ Data has also shown that [[Glossary#ECCF|ECCF]] doesn't reduce very much over a 
 - [[Beginners vs intermediates]] — why intermediates become more prone to damage despite the repeated bout effect
 - [[Muscle differences in recovery]] — measured damage across 9 muscle groups
 - [[Muscle fiber hyperplasia]] — the oxidative shift lowers a fiber's size ceiling, which may be what triggers splitting
+
+**Related**
+- [[Titin damage]] — titin degradation after eccentric exercise

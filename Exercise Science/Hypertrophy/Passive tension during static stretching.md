@@ -37,3 +37,6 @@ This is made up of two elements, one relatively compliant (Ig domains) and one r
 - [[Sarcomerogenesis]] — passive tension is the stimulus for adding sarcomeres in series
 - [[Stretch-mediated hypertrophy]] — why unactivated static stretching rarely loads titin far enough to grow muscle
 - [[Stretch-shortening cycle]] — titin's stiffness during active stretch is what stores and returns energy
+
+**Related**
+- [[Titin]] — titin's role in passive tension during active and passive stretch

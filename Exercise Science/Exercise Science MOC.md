@@ -13,6 +13,7 @@ Strength training physiology, laid out in the order the ideas build on each othe
 ## 2. Fatigue and recovery
 - [[Fatigue resistance]] — adaptations and measurement
 - [[Repeated bout effect]] — adaptation to repeated exercise
+- [[Titin damage]] — calpain degradation of titin after eccentric exercise
 - [[Recovery between workouts]] — session demands and recovery of performance
 - [[Accumulating post-workout fatigue]] — why fatigue builds up over conventional but not eccentric-only programs
 - [[Fatigue across rep ranges]] — why light loads cause more and different fatigue
@@ -27,6 +28,7 @@ Strength training physiology, laid out in the order the ideas build on each othe
 ## 3. What makes muscle grow
 - [[Mechanical tension]] — active and passive tension
 - [[Passive tension during static stretching]] — why passive torque rises non-linearly, and titin's role
+- [[Titin]] — where passive tension comes from, active vs passive stretch and velocity
 - [[Fiber-specific muscle growth]] — why only stimulated fibers grow
 - [[Increasing motor unit recruitment]] — recruitment and exercise demands
 - [[Stimulating reps and failure]] — why some sets to failure stimulate less
@@ -39,6 +41,8 @@ Strength training physiology, laid out in the order the ideas build on each othe
 - [[Stretch-mediated hypertrophy]] — which muscles grow from training at long lengths
 - [[Partial vs full range of motion]] — when partials grow as much as full range
 - [[Sarcomerogenesis]] — adaptation in muscle length
+  - [[Fascicle length and sarcomeres in series]] — why fascicle length tracks sarcomere number
+  - [[Static stretching and muscle growth]] — animal and human evidence, sarcomerogenesis and dose
 - [[Muscle fiber hyperplasia]] — fiber splitting, size limits and why hyperplasia isn't separately trainable
 - [[Muscle swelling]] — the pump and tension
 - [[Swelling in hypertrophy studies]] — measurement timing and confounding
@@ -99,6 +103,7 @@ Strength training physiology, laid out in the order the ideas build on each othe
 - [[Internal moment arm]] → [[Sticking points in powerlifting]], [[Strength training for endurance athletes#Running economy|Running Economy]], [[Squat patterns]]
 - [[Muscle size and leverage]] — size and moment arms
 - [[Sarcomerogenesis increases strength]] — how sarcomeres in series could add force
+- [[Changes in angle of peak torque]] — how training type shifts where a muscle is strongest
 
 ## 10. Tendons and injuries
 - [[Tendon adaptation]] — stiffness and size
