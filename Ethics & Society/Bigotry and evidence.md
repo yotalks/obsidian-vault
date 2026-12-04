@@ -6,6 +6,7 @@ aliases:
   - Definition of racism
   - Definition vs evidence
   - Prejudice plus power
+  - Black friends defense
 up: "[[Ethics & Society MOC]]"
 ---
 > [!summary] Bottom line
@@ -69,6 +70,12 @@ A walk-back works the same way. It doesn't count if the person only regrets givi
 
 Friends and partners don't settle the question, but they aren't worthless either. Someone hostile to a group is less likely to have close friends or a spouse from it, so a close relationship lowers the odds a little. What it can't do is outweigh a clear pattern, like a double standard or a genetic explanation for a group difference, because that pattern is still there to be explained.
 
+Research on intergroup contact fits this. Across 515 studies, contact between groups was linked to less prejudice, and the effect generalized from the individuals someone knew to the group as a whole. Tests suggested this wasn't just prejudiced people avoiding contact. But the average effect was modest (r ≈ −0.21), so the link is far from one-to-one.
+[Pettigrew 2006](https://pubmed.ncbi.nlm.nih.gov/16737372/)
+
+How close the friendship is matters. Time spent with cross-group friends and self-disclosure to them were more strongly tied to positive attitudes toward the group than other ways of measuring friendship.
+[Davies 2011](https://pubmed.ncbi.nlm.nih.gov/21844287/)
+
 ## In-group standards
 
 People often hold their own group to higher standards. Some of that is bias of closeness: the more bigoted someone is against an out-group, the angrier they get at in-group members who won't join in. That's different from hatred of the group itself, so it should be labeled as what it is.
@@ -104,3 +111,6 @@ The Trump travel ban shows the other direction. Proclamation 9645 didn't mention
 ## Connections
 **Feeds into**
 - [[Black White IQ gap]] — why stating a group difference isn't racist but claiming a genetic cause is
+
+**Related**
+- [[Slurs]] — when a single statement is enough

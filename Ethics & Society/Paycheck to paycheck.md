@@ -10,6 +10,20 @@ up: "[[Ethics & Society MOC]]"
 > [!summary] Bottom line
 > How many Americans live "paycheck to paycheck" depends almost entirely on the definition. Self-report surveys that let people pick their own meaning put it near half or more. The Fed's $400 question finds 37% wouldn't cover the expense with cash, but only 13% couldn't pay at all. Economists' hand-to-mouth measure, based on liquid assets relative to pay, fell from about 31% of households in 2010 to about 19% in 2022, and most hand-to-mouth households own illiquid wealth such as a home or retirement account. Food insufficiency affects about 8% of adults, and in rich countries food insecurity goes with slightly higher, not lower, obesity. Recorded malnutrition deaths among older adults rose after 2013, over the same period that coding rules made malnutrition diagnoses more valuable to hospitals and steered hospices away from vague diagnoses.
 
+## Estimates by measure
+
+| Measure | Year | Share |
+|---|---|---|
+| Say they live paycheck to paycheck (own definition) | 2024 | 55% of adults |
+| Wouldn't cover $400 with cash or its equivalent | 2022 | 37% of adults |
+| Couldn't cover three months of expenses by any means | 2025 | 30% of adults |
+| Hand-to-mouth (liquid assets ≤ half a pay period's income) | 2022 | 18.7% of households |
+| Couldn't cover $400 by any means | 2022 | 13% of adults |
+| Find it difficult to get by | 2025 | 8% of adults |
+| Household sometimes or often didn't have enough to eat | 2025 | 8% of adults |
+
+Sources for each row are in the sections below.
+
 ## Definitions vary
 
 In a 2024 survey of 1,000+ US adults, 55% said they live paycheck to paycheck, but they meant different things by it:
