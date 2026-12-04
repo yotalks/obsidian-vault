@@ -60,9 +60,14 @@ Evidence only helps if a rival hypothesis can't explain it just as well.
 
 - **Self-serving statements.** "I love Hispanics" or "I've always fought racism" don't move anything, because a bigot would say the same thing.
 - **Friends.** Having a friend from a group doesn't rule out bias against it. It doesn't show the friendship is fake either.
+- **A spouse or partner.** A marriage is closer and harder to keep up than a friendship, so it's stronger evidence against hostility toward the group. It still doesn't rule out bias, for the same reason: prejudice usually rests on a story about the group, not dislike of every member.
 - **Costly statements.** These do count. Condemning an ally for bigotry, when it costs you something, is hard to explain as self-interest.
 
 A walk-back works the same way. It doesn't count if the person only regrets giving opponents ammunition, claims they were taken out of context, or casts themselves as the victim. It counts if they say the statement was wrong, say what they got wrong, and stop.
+
+### Weak evidence isn't no evidence
+
+Friends and partners don't settle the question, but they aren't worthless either. Someone hostile to a group is less likely to have close friends or a spouse from it, so a close relationship lowers the odds a little. What it can't do is outweigh a clear pattern, like a double standard or a genetic explanation for a group difference, because that pattern is still there to be explained.
 
 ## In-group standards
 

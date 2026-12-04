@@ -72,3 +72,6 @@ In Olmsted County, Minnesota, celiac incidence rose from 11.1 to 17.3 per 100,00
 
 **Feeds into**
 - [[Childhood chronic disease]] — the evidence that some of the report's rising conditions, like celiac disease, are mostly diagnostic artifacts
+
+**Related**
+- [[Paycheck to paycheck]] — malnutrition deaths rising alongside coding and payment changes
