@@ -65,4 +65,7 @@ Disagreement is not the thing that would make a tier useless. A tier that pointe
 
 How far above chance nutrition cohorts get is the open question. Nutrition trials tend to have small effects, wide confidence intervals and many null results, which makes agreement by chance more likely and the true signal harder to see than in drug research. Since risk of bias explained more of the disagreement than how closely studies were matched, cohorts with better control of confounding may agree more closely.
 
+
+The same exercise has been run outside nutrition, testing observational estimates of what a college does to earnings against causal estimates from admission cut-offs. There the finding was that the crudest comparison overstated the effect by about a factor of two and the most heavily controlled one understated it. → [[College value-added]]
+
 → [[Evidence hierarchy]]

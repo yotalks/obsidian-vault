@@ -78,3 +78,6 @@ Using booms and busts in billionaire-heavy industries as an instrument for growt
 **Builds on**
 - [[Rent control]] — another case where a policy's stated goal and its side effects come apart
 - [[Reparations]] — inherited claims and the transmission of advantage across generations
+
+**Related**
+- [[College value-added]] — another association that mostly disappears under controls, and what it takes to find out how far the shrinkage should go

@@ -8,7 +8,7 @@ aliases:
 up: "[[Exercise Science MOC]]"
 ---
 > [!summary] Bottom line
-> Increases in muscle volume count both fiber hypertrophy and added sarcomeres, and they track strength gains very closely. Sarcomeres in series may add force like myofibrils in parallel because force travels sideways through costameres into the endomysium, not just along the fiber. But in old rats, eccentric training that added sarcomeres without parallel growth raised peak power, not maximum isometric torque.
+> Increases in muscle volume count both fiber hypertrophy and added sarcomeres, and they track strength gains very closely. Sarcomeres in series may add force like myofibrils in parallel because force travels sideways through costameres into the endomysium, not just along the fiber. That they act in parallel rather than in series follows from the forces themselves: a whole fiber produces far more force than a single sarcomere, which couldn't happen if each sarcomere merely passed its force to the next. But in old rats, eccentric training that added sarcomeres without parallel growth raised peak power, not maximum isometric torque.
 
 ## Muscle volume and strength
 
@@ -35,6 +35,24 @@ Specific tension is the force produced by a single muscle fiber relative to its 
 
 In that trial of 11 untrained men, the full ROM leg gained 4.9% in fascicle length and 25.8% in specific tension. The partial ROM leg gained 7.8% in physiological CSA.
 
+This is a normalization artifact rather than a change in what a fiber can do. Physiological CSA counts sarcomeres added in parallel and misses those added in series, while muscle volume counts both, so any training that shifts the balance toward sarcomerogenesis inflates strength per unit of CSA without inflating strength per unit of volume. Specific tension is therefore the wrong denominator for comparing training that differs in range of motion or muscle length.
+→ [[Stretch-mediated hypertrophy]] · [[Fascicle length and sarcomeres in series]]
+
+## Sarcomeres sum, they don't relay
+
+Muscle fibers work in parallel with one another. Two identical fibers activated together and shortening at the same speed produce twice the whole-muscle force of one.
+
+Inside a fiber, force comes from actin-myosin cross-bridges, which pull actin past the myosin heads as sarcomeres shorten. The number of cross-bridges that can form at a given shortening velocity is set by the number of myofilaments, and since most of a fiber's interior is myofibrillar protein, that number tracks fiber [[Glossary#CSA|CSA]] closely. This is why fiber CSA indicates how much tension a fiber can produce, and why whole muscle CSA is a primary determinant of strength in animals and humans. → [[Mechanical tension]]
+
+The length side works the same way, but only if sarcomeres also sum. Whether they do can be settled without any new measurement, because systems in series and systems in parallel behave differently:
+
+- **In series**, force is equal at every point. A rope under load has the same tension at one end, at the other, and in the middle.
+- **In parallel**, the forces of each component add.
+
+If the sarcomeres along a fiber were in series, the fiber's total force would equal the force of a single sarcomere. Measured single-fiber forces are far larger than single-sarcomere forces, so they are not in series. They act in parallel, and adding one in series therefore adds force-producing capacity rather than just length.
+
+What makes this physically possible is that each sarcomere is tied to the endomysium by costameres and pulls on the tendon through that collagen sheath, instead of handing its force to the next sarcomere in the chain.
+
 ## Lateral force transmission
 
 Classical mechanics tells us that the tension at all points along a string must be equal, but a muscle fiber isn't a string and it does not transmit force longitudinally. Each sarcomere transmits force laterally into the outer endomysium and from there down to the tendon. This way, the addition of sarcomeres in series produces the same increase in maximum muscle fiber force as adding myofibrils in parallel.
@@ -51,6 +69,8 @@ There's good evidence that strength training programs that involve high levels o
 ## Connections
 **Builds on**
 - [[Sarcomerogenesis]] — what sarcomerogenesis is and how it's measured
+- [[Fascicle length and sarcomeres in series]] — why fascicle length stands in for sarcomere number
+- [[Mechanical tension]] — cross-bridges as the source of fiber force
 
 **Feeds into**
 - [[Peaking for strength competitions]] — why losing sarcomeres during a taper could cost strength

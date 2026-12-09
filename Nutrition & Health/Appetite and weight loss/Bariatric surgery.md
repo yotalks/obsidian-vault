@@ -53,3 +53,4 @@ In a randomized trial of 160 overweight or obese adults, one-year weight loss wa
 
 → [[GLP 1s]]
 → [[Low-carb diets]]
+→ [[Who GLP-1 drugs work for]] — a BMI polygenic score modestly predicts weight loss after surgery but not on GLP-1 drugs

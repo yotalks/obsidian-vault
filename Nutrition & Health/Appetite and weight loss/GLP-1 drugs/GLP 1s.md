@@ -94,6 +94,8 @@ Participants in trials report significantly fewer physical limitations in daily 
 
 ## Diabetics
 
+→ For who else the drugs work for, and what changes the result: [[Who GLP-1 drugs work for]]
+
 Diabetics lose less weight on the drugs.
 [Rodriguez 2024](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2821080)
 [Epic Research: weight loss in diabetics](https://www.epicresearch.org/articles/diabetes-drug-helps-with-weight-loss-in-both-diabetics-and-non-diabetics/)
@@ -171,4 +173,5 @@ They found endotoxins aren't generally concnering.
 
 ## Connections
 **Feeds into**
+- [[Who GLP-1 drugs work for]] — genetics, hypothalamic obesity, schizophrenia, menopause, age, sex and other groups
 - [[Injectable fat reduction]] — why killing fat cells might prevent regain after GLP-1 drugs

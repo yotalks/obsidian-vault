@@ -62,4 +62,4 @@ If confidence and effect size are both low on the benefit side, and the cost is 
 - [[Nutritional epidemiology]] — what a tier's agreement with trials does and doesn't license
 
 **Feeds into**
-- [[AAS and oxidative stress]] — a protocol built mostly on mechanistic and animal evidence
+- [[AAS and oxidative stress]] — ancillaries built mostly on mechanistic and animal evidence

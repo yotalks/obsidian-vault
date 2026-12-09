@@ -44,8 +44,10 @@ Other ethics, social and political topics. Animal ethics has its own hub: [[Anim
 - [[Luigi Mangione]] — classification under the FBI definition
 - [[Bigotry and evidence]] — definition vs evidence, best explanation, degrees, and bigotry vs legality
 - [[Police presence and crime]] — station closures, patrols, strikes and koban
-- [[Crime concentration]] — how few people commit most crime, income and incapacitation
+- [[Crime concentration]] — how few people commit most crime, income, incapacitation and what strike laws would actually prevent
+- [[El Salvador gang crackdown]] — the state of exception, whether the drop is real, what it cost and whether growth followed
 - [[Rikers Island closure]] — the 2032 plan, capacity, pretrial releases and re-arrest
 - [[Rent control]] — what the empirical literature finds on rents, quality, mobility and construction
 - [[Billionaires and economic growth]] — wealth inequality, political connections and growth
+- [[College value-added]] — whether which college you attend raises earnings, and why stricter designs overshoot
 - [[Paycheck to paycheck]] — definitions, the $400 question, hand-to-mouth households, food insufficiency and malnutrition coding

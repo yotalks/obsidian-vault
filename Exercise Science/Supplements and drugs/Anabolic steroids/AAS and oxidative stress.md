@@ -282,9 +282,6 @@ Urolithin A: This stimulates mitophagy, a process where cells remove damaged mit
 [Singh 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9133463/)
 
 Creatine: This helps cells maintain ATP availability which may be useful when mitochondrial energy production is impaired.
-
-The AIS puts creatine monohydrate in Group A, its strongest evidence tier, for the phosphocreatine system rather than for mitochondrial function: creatine and phosphorylcreatine supply energy for brief intense exercise, at a very high rate but with very limited storage. Loading is about 5 g four times a day for 5 days, or 0.3 g/kg a day, then 3–5 g a day; the maintenance dose alone reaches saturation in about 4 weeks. The page reports no systematic serious adverse effects, and no reason to use any form other than monohydrate.
-[AIS: Creatine](https://www.ausport.gov.au/ais/nutrition/supplements/group_a/performance-supplements2/creatine)
 → [[Creatine Supplementation]]
 
 Taurine: This supports mitochondrial protein synthesis, membrane stability, and calcium regulation.
@@ -394,7 +391,7 @@ Excessive ROS produced by dysfunctional mitochondria can attack their own membra
 
 Several of the compounds may interrupt this process, particularly SS-31, CoQ10, honokiol, melatonin, PQQ, ergothioneine, and urolithin A.
 
-### Basic Protocol Example
+### Basic ancillaries
 
 1. Ergothioneine — 30mg daily
 
@@ -410,9 +407,9 @@ Several of the compounds may interrupt this process, particularly SS-31, CoQ10, 
 
 7. Creatine monohydrate — 3–5g daily
 
-### Advanced Protocol Example
+### Advanced ancillaries
 
-Basic protocol
+Basic ancillaries
 
 1. Ergothioneine — 30mg daily
 

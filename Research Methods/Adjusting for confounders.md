@@ -112,6 +112,16 @@ Sex has no within-group problem, but age does. If "under 65" is one stratum, smo
 
 Where the risk changes quickly matters most. A wide band over a steep part of the curve leaves far more confounding than the same band over a flat part. → [[Vegan diets and fractures]]
 
+## When more adjustment overshoots
+
+Adding controls isn't monotonically better. Once the obvious confounders are in, further "stricter" comparisons can push the estimate past the truth, and the ladder of successively smaller estimates gives no signal about where to stop.
+
+The usual culprit is conditioning on something the subject chose. Matching people on the options they faced leaves only the variation that comes from how they chose between those options, and if they chose on something unmeasured that also affects the outcome, that variation is the opposite of clean. People who turn down the apparently better option tend to be people for whom the other one pays off.
+
+The only way to tell overshoot from success is a benchmark the adjustment can't see. A quasi-experiment on the same population gives one: ask whether the observational estimate reproduces the experimental one, rather than whether it is smaller than the crude estimate. → [[College value-added]] · [[Nutritional epidemiology]]
+
+Which direction a given control strategy errs in can also depend on the outcome, so a specification validated on one outcome isn't validated for the next. → [[Evidence hierarchy]]
+
 ## Handling continuous predictors
 
 | Procedure | Characteristics | Recommendation |

@@ -33,3 +33,4 @@ When animals go through tendon elongation and experience decreases in muscle fas
 
 **Related**
 - [[Detraining sarcomerogenesis]] — how added sarcomeres are lost
+- [[Sarcomerogenesis increases strength]] — why counting sarcomeres matters for force, not just for length

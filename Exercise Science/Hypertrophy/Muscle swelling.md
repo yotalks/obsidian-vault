@@ -24,3 +24,5 @@ Muscle swelling has shown to actually reduce mechanical tension. This appears to
 - [[Creatine Supplementation]] — shows creatine's size gains are water, not new muscle
 - [[Muscle size and leverage]] — the pump widens a muscle, which may briefly lengthen its moment arm
 - [[Swelling in hypertrophy studies]] — the delayed swelling from muscle damage, which can be mistaken for growth
+- [[Metabolites and muscle swelling]] — what actually produces the pump, and why the metabolic stress case fails
+- [[Swelling as a measure of activation]] — what the pump is good for instead

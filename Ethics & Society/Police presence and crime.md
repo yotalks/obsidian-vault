@@ -60,4 +60,5 @@ Tokyo has 102 police stations for about 14 million people, about 0.7 per 100,000
 - [[Deinstitutionalization]] — how psychiatric hospital closures relate to crime and jails
 
 **Related**
-- [[Crime concentration]] — how few people commit most crime
+- [[Crime concentration]] — how few people commit most crime, and incapacitation as the alternative to deterrence
+- [[El Salvador gang crackdown]] — incapacitation rather than deterrence, and what happened when it was done at scale

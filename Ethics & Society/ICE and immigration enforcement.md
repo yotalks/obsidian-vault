@@ -57,3 +57,4 @@ Several states use their own funds to extend Medicaid-like coverage to undocumen
 **Related**
 - [[Medicare for All]] — another progressive position often paired with abolishing ICE
 - [[Police presence and crime]] — law enforcement presence and its effects
+- [[El Salvador gang crackdown]] — how the 1996 deportation reforms exported MS-13 and the 18th Street Gang to El Salvador

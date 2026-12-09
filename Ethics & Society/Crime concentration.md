@@ -8,7 +8,7 @@ aliases:
 up: "[[Ethics & Society MOC]]"
 ---
 > [!summary] Bottom line
-> Crime is committed by very few people. In birth cohorts across several countries, 1–2% of people account for a third to over half of recorded offenses, and a fifth of one cohort accounted for 97% of its convictions. People in prison earned far less before arrest than others their age, but family income barely predicts self-reported delinquency, so poverty on its own doesn't explain why so few people commit so much crime. Because offending is this concentrated, removing a small number of prolific offenders can cut local crime sharply.
+> Crime is committed by very few people. In birth cohorts across several countries, 1–2% of people account for a third to over half of recorded offenses, and a fifth of one cohort accounted for 97% of its convictions. People in prison earned far less before arrest than others their age, but family income barely predicts self-reported delinquency, so poverty on its own doesn't explain why so few people commit so much crime. Because offending is this concentrated, removing a small number of prolific offenders can cut local crime sharply. Halting every violent career after a third conviction would have prevented about a third of Sweden's violent convictions, not the half usually quoted from that study, and would have meant holding 1% of the cohort.
 
 ## How concentrated it is
 
@@ -33,6 +33,38 @@ Crime is concentrated among a few people, in a few neighborhoods and on a few st
 - **England and Wales:** the cohort was 218,537 people whose first proven offense was in 2001, and 47% re-offended within nine years. [Home Office 2013](https://assets.publishing.service.gov.uk/media/5a74c511e5274a3f93b48abb/horr77.pdf)
 - **New South Wales:** chronic offenders, with five or more proven offenses by 21, accounted for 68% of offenses in the 1984 birth cohort and 77% in the 1994 cohort. Crime fell between the two mainly because fewer young people started offending, leaving a smaller hard core of prolific offenders. [Payne 2018](https://www.aic.gov.au/publications/tandi/tandi553)
 - **New York City:** in 2022, the 327 most frequent shoplifting recidivists accounted for about 30% of all retail theft arrests, and had been arrested more than 6,000 times. [NYC Mayor's Office 2023](https://www.nyc.gov/mayors-office/news/2023/05/mayor-adams-plan-combat-retail-theft-new-york-city)
+
+## What a strike law would prevent
+
+The Swedish data is detailed enough to ask what would have been prevented if violent careers had been halted after a set number of convictions. The study reports a "preventive potential" for each cut-off: 78% of all violent convictions after the first, 63% after the second, 53% after the third, 39% after the fifth, 20% after the tenth.
+[Falk 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3969807/)
+
+Those figures are quoted as what a two-strike or three-strike law would remove. They aren't. The column counts every conviction belonging to people who went on past that cut-off, including the convictions they had already accumulated before reaching it. Holding someone after their third violent conviction doesn't undo the first three.
+
+The strict version subtracts them. Capping every offender at N convictions prevents convictions N+1 onward, which the same table supports:
+
+| Held after | Study's preventive potential | Convictions actually prevented | People who would be held | Share of the cohort |
+| ---------- | ---------------------------- | ------------------------------ | ------------------------ | ------------------- |
+| **1st conviction** | 78% | 60% | 41,257 | 1.72% |
+| **2nd** | 63% | 42% | 24,342 | 1.02% |
+| **3rd** | 53% | 32% | 16,435 | 0.69% |
+| **5th** | 39% | 20% | 8,773 | 0.37% |
+| **10th** | 20% | 8% | 2,812 | 0.12% |
+
+The one-conviction row is an arithmetic check on the rest: capping everyone at one leaves exactly one conviction per offender, so 93,642 of 234,383 convictions survive and 60% are prevented.
+
+Even halved, the numbers are large, and the shape of the trade-off is the real finding. Going from a ten-strike rule to a three-strike rule quadruples the crime prevented and multiplies the people held by six. The concentration that makes incapacitation efficient also means the efficiency falls away fast as the threshold drops, because each step down reaches a much larger and less prolific group.
+
+Counting a wider set of triggers makes the figures look better and the policy worse. Most people with violent convictions also have non-violent ones, so counting any conviction, or any arrest, reaches the same prolific offenders sooner and prevents more. It also sweeps in a much larger group whose offending was never violent, and arrests in particular are a charge rather than a finding, so the error rate rises along with the yield.
+
+Four things make even the strict column an upper bound.
+
+- **Convictions aren't crimes.** Only offenses that are cleared and convicted appear, so the counterfactual is about recorded violent crime, not violence. → [[Glossary#Clearance rate|Clearance rate]]
+- **Nobody replaces them.** The calculation assumes the removed offenders' crimes simply don't happen. Where offending is tied to a role rather than a person, such as a position in a gang or a drug market, a successor can take it. → [[El Salvador gang crackdown]]
+- **It is a period measure.** The convictions span 1973 to 2004 and the cohort spans 23 birth years, so the people held accumulate over three decades rather than appearing in prison at once.
+- **The counterfactual is perfect enforcement.** Everyone who would reoffend is identified at the threshold and never released, with no error in either direction.
+
+The study's authors put the third-conviction figure differently, as what interventions directed at 1% of the population could achieve, which covers treatment and supervision as well as detention. The arithmetic is the same either way; what it costs is not.
 
 ## Removing a few offenders
 
@@ -65,8 +97,12 @@ The variables usually used to explain crime, like poverty, unemployment, inequal
 El Salvador went from one of the world's highest homicide rates, about 103 per 100,000 in 2015, to one of its lowest after mass arrests of suspected gang members under a state of exception declared in March 2022. Official homicides fell from 496 in 2022 to 154 in 2023, 114 in 2024 and 82 in 2025, a rate of 1.3 per 100,000.
 [Statista](https://statista.com/statistics/696152/homicide-rate-in-el-salvador)
 [El Mundo 2026](https://diario.elmundo.sv/nacionales/seguridad-oficializa-82-homicidios-durante-el-2025)
+→ [[El Salvador gang crackdown]]
 
 ## Connections
 **Builds on**
 - [[Police presence and crime]] — deterrence and how policing affects crime
 - [[Rikers Island closure]] — pretrial release and re-arrest
+
+**Feeds into**
+- [[El Salvador gang crackdown]] — incapacitation at national scale, what it cost and whether it produced growth

@@ -291,3 +291,21 @@ Abbreviations used across the vault, plus short definition notes for recurring i
 
 ### Clearance rate
 **Clearance rate** — The share of recorded crimes that police solve, usually by charging or otherwise identifying a suspect. See [[Police presence and crime]].
+
+### Regression discontinuity
+**Regression discontinuity** — Comparing cases just either side of a cut-off that decides who is exposed, on the assumption that cases close to the line are otherwise alike. A spatial version uses a boundary on a map. See [[El Salvador gang crackdown]].
+
+### Falsification test
+**Falsification test** — Checking a treatment against an outcome it has no reason to affect. If that outcome moves too, something other than the treatment is driving the result. See [[El Salvador gang crackdown]].
+
+### Synthetic control
+**Synthetic control** — Building a comparison for one treated unit out of a weighted combination of untreated ones chosen to match its pre-treatment history. The estimate depends on which units are allowed into that pool. See [[El Salvador gang crackdown]].
+
+### Nightlights
+**Nightlights** — Satellite measurements of light emitted at night, used as a proxy for economic activity where national accounts are unreliable. See [[El Salvador gang crackdown]].
+
+### Value-added measure
+**Value-added measure / VAM** — An estimate of what a school, college or teacher contributes to an outcome, as opposed to what the people who went there would have achieved anyway. Raw average outcomes are the crudest version and mostly measure who enrolled. See [[College value-added]].
+
+### Forecast coefficient
+**Forecast coefficient** — The slope from regressing a causal estimate on what an observational method predicted for the same comparison. One means the observational method forecasts correctly, below one means it overstates the differences it is measuring, and above one means it understates them. See [[College value-added]].

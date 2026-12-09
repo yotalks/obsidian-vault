@@ -3,7 +3,6 @@ tags:
   - exercise/supplements
 up: "[[Anabolic Androgenic Steroids]]"
 ---
-
 > [!summary] Bottom line
 > Rupture risk rises dose-responsively, peaks in the first year of use, and concentrates in the rotator cuff, patellar and distal biceps tendons while largely sparing the Achilles. The usual explanation, that muscle strength outruns tendon stiffness, doesn't hold: under heavier loads tendon stiffness rises faster than strength, and trained lifters tolerate large mismatches without problems. What AAS do instead is block extracellular matrix remodeling, suppressing MMPs and raising TIMPs, rather than damaging collagen. Ultimate failure load stays intact while elongation and energy absorbed to failure fall, there are no ultrastructural signs of damage, and it reverses quickly off-cycle. So tendons can't catch up while on cycle, however gradually the loading progresses.
 

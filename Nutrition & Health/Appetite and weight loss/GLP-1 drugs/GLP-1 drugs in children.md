@@ -38,3 +38,4 @@ So the slower growth seen with semaglutide fits obesity treatment pulling childh
 
 - [[GLP 1s]]
 - [[Height and lifespan]]
+- [[Who GLP-1 drugs work for]] — liraglutide in children and adolescents with Prader-Willi syndrome

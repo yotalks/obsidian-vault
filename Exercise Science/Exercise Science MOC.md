@@ -46,6 +46,9 @@ Strength training physiology, laid out in the order the ideas build on each othe
 - [[Muscle fiber hyperplasia]] — fiber splitting, size limits and why hyperplasia isn't separately trainable
 - [[Muscle swelling]] — the pump and tension
 - [[Swelling in hypertrophy studies]] — measurement timing and confounding
+- [[Metabolites and muscle swelling]] — where the pump comes from, and why metabolic stress doesn't explain growth
+- [[Muscle swelling, damage, and inflammation]] — the delayed swelling, where the water sits and why it's damage
+- [[Swelling as a measure of activation]] — using swelling to read which muscle an exercise works
 - [[Individual differences in muscle growth]] — sources of response variation
 - [[Hardgainers]] — telling a poor responder from a poor program
 

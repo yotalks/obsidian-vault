@@ -100,3 +100,4 @@ A new review shows that when titrating is done slowly, higher doses are possible
 
 - [[GLP 1s]]
 - [[GLP-1 drugs in children]]
+- [[Who GLP-1 drugs work for]] — thyroid cancer and TSH findings

@@ -92,4 +92,4 @@ So releasing people into programs doesn't seem to raise re-arrest compared with 
 - [[Deinstitutionalization]] — mental illness in jails
 
 **Related**
-- [[Crime concentration]] — how few people commit most crime
+- [[Crime concentration]] — how few people commit most crime, and what holding the prolific ones would prevent against how many would be held

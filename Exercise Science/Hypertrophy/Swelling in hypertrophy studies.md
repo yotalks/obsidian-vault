@@ -48,3 +48,6 @@ In a meta-regression of 67 studies (2,058 people), more weekly sets increased bo
 
 **Feeds into**
 - [[Training frequency and hypertrophy]] — what frequency research shows, read with swelling in mind
+
+**Builds on**
+- [[Muscle swelling, damage, and inflammation]] — why this swelling is intracellular and tracks damage

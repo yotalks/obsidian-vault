@@ -96,3 +96,4 @@ One recent finding from a meta-analysis of multiple studies on long term static 
 - [[Stretch-mediated hypertrophy]] — growth from training at long lengths, and how far unactivated stretching loads titin
 - [[Changes in angle of peak torque]] — how added sarcomeres shift where a muscle is strongest
 - [[Detraining sarcomerogenesis]] — how quickly added sarcomeres are lost
+- [[Sarcomerogenesis increases strength]] — why added sarcomeres raise force, which is partly how stretching contributes to strength

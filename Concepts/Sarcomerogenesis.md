@@ -69,7 +69,7 @@ Titin is the detector of the stimulus as well as its source. Its stiffness is tu
 - [[Repeated bout effect]] — more sarcomeres in series means less stretch per sarcomere, which may cause the RBE
 - [[Neuromechanical matching]] — sarcomere number sets where the length-tension plateau sits in the joint's range
 - [[Stretch-mediated hypertrophy]] — why muscles with many sarcomeres in series can't generate enough passive tension for stretch-mediated hypertrophy
-- [[Sarcomerogenesis increases strength]] — whether adding sarcomeres in series raises force as well as speed
+- [[Sarcomerogenesis increases strength]] — why sarcomeres act in parallel, so adding them in series raises force as well as speed
 - [[Contraction types and muscle growth]] — why eccentrics add sarcomeres and concentrics don't
 - [[Fascicle length and sarcomeres in series]] — why fascicle length is used to measure sarcomere addition
 - [[Static stretching and muscle growth]] — sarcomere addition from unactivated stretch

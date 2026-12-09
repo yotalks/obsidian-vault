@@ -112,7 +112,7 @@ There are several compounds that may help mitigate these effects though it's imp
 
 AAS increase oxidative stress by damaging mitochondria, increasing ROS production and suppressing our natural antioxidant defenses. This then activates inflammatory signaling pathways and increases production of inflammatory cytokines and leads to apoptosis and fibrosis.
 
-So doing the oxidative stress protocols would help reduce inflammation through that.
+So doing the oxidative stress ancillaries would help reduce inflammation through that.
 
 #### Direct signaling to immune cells
 
@@ -132,7 +132,7 @@ Omega 3 fatty acids and/or SPMs: SPMs are signaling molecules involved in the re
 [Souza 2020 - enriched marine oil, circulating SPMs and immune-cell responses](https://pubmed.ncbi.nlm.nih.gov/31829100/)
 [Gracia Aznar 2024 - SPM-enriched marine oil in post-COVID syndrome](https://www.mdpi.com/2227-9059/12/10/2221)
 
-#### Basic Protocol Example
+#### Basic ancillaries
 
 1. PEA (micronised or ultra micronised) — 300–600mg daily
 
