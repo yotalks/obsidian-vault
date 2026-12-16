@@ -24,6 +24,7 @@ Other ethics, social and political topics. Animal ethics has its own hub: [[Anim
 ## Health policy
 - [[US life expectancy]] — international comparisons and causes
 - [[US healthcare spending]] — international spending comparisons
+- [[Costs of obesity]] — medical costs, lost work, the $1.7 trillion estimate and whether treatment pays for itself
 - [[Medicare for All]] — CBO estimates, wait times, the Yale estimate and polling
 - [[Deinstitutionalization]] — psychiatric hospitals, commitment and where patients went
 - [[Childhood chronic disease]] — prevalence and report claims

@@ -9,7 +9,7 @@ up: "[[Anabolic Androgenic Steroids]]"
 
 AAS disrupt the HPG axis which is the main example of endocrine system dysfunction caused by AAS. HPG axis dysregulation has substantial downstream effects on the testes, leading to reduced testicular volume and subsequently reduced sperm count.
 
-### AAS suppress the HPG axis
+## AAS suppress the HPG axis
 
 The HPG axis is an important neuroendocrine system comprised of the hypothalamus, pituitary gland, and gonads (testes and ovaries). At the top level of the HPG axis sits gonadotropin-releasing hormone (GnRH). GnRH is a neuropeptide produced by neurons in the hypothalamus. Its pulsatile secretion stimulates the anterior pituitary gland to release FSH and LH. FSH acts on Sertoli cells (which have FSH receptors). Sertoli cells are very specialized cells located in the seminiferous tubules of the testes that are needed for spermatogenesis (sperm production). Similarly, LH acts on Leydig cells (which have LH receptors). Leydig cells respond to stimulation by LH by increasing testosterone production inside the testes
 
@@ -23,7 +23,7 @@ Amplification by estrogen: Certain AAS compounds can be converted to estradiol b
 
 The primary end result of this GnRH/LH secretion suppression is the reduction of LH and FSH secretion, which has been recorded multiple times in the literature in response to exogenous AAS use ([Christou et al. 2017](https://pubmed.ncbi.nlm.nih.gov/28258581/)).
 
-### Dose and duration of suppression
+## Dose and duration of suppression
 
 We might assume that the suppression of the HPG axis by AAS is dose-responsive, but it's not that simple.
 
@@ -35,7 +35,7 @@ There is no dose response: While good dose-response analyses do exist, we can lo
 
 There is duration-dependence: It's worth noting that the time spent exposed to AAS makes a much larger difference to the HPG axis than the dose, even an extremely high dose for a short duration ([Daly et al. 2003](https://pubmed.ncbi.nlm.nih.gov/12573299/))  couldn't completely suppress LH. While TRT doses for longer times completely dropped LH and FSH way below what's normally the minimum detectable level without ultrasensitive research-grade assays ([Meriggiola et al. 1998](https://pubmed.ncbi.nlm.nih.gov/9647551/); [Zhang et al. 1999](https://pubmed.ncbi.nlm.nih.gov/10523008/); [Gu et al. 2003](https://pubmed.ncbi.nlm.nih.gov/12574181/); [McLachlan et al. 2004](https://pubmed.ncbi.nlm.nih.gov/14715841/)). Most people assume increasing side effects that occur with increasing AAS doses are due to increasing negative feedback from the endocrine system. But they're almost certainly caused by all of the other mechanisms that were described (mainly oxidative stress, inflammation, apoptosis, and androgen receptor over-activation).
 
-### Effects on the testes
+## Effects on the testes
 
 Testicular volume reduces in response to AAS use. The reductions largely track the gonadotropin signals from the HPG axis, which are completely dropped above around 50mg/week. So, the lack of dose-responsiveness that we see for LH and FSH is reflected in the testicular volume changes. So, all practical AAS doses seem to have the same shrinking effects on the testes.
 
@@ -45,16 +45,23 @@ With the drop in testicular volume, AAS users also go through either oligospermi
 
 The extent that testicular volume and spermatogenesis can recover and how long it takes has been studied ([Shankara-Narayana et al. 2020](https://pubmed.ncbi.nlm.nih.gov/32030409/)) but likely varies between AAS users and TRT users according to the amount of damage that was experienced and also varies based on the duration spent using AAS.
 
-#### Medications
+### Medications
 
 Your physician can talk to you about hCG (Human Chorionic Gonadotropin) in combination with purified FSH to artificially support your LH and FSH levels and stop the majority of the decline in testicular volume and sperm count ([Stocks et al. 2024](https://www.fertstert.org/article/S0015-0282%2824%2901305-0/pdf)). Since everyone will have this problem that takes TRT and it's the same for AAS users, it shouldn't be hard to find a qualified person to help you with as it's a common occurrence.
 
-### Endocrine markers
+## Endocrine markers
 
-#### Endocrine markers make up the majority of bloodwork info
+### Endocrine markers make up the majority of bloodwork info
 
 Medical testing practices frequently have many hormone markers ([Gibbons et al. 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10962511/)). They probably have more endocrine system info than they need.
 
-#### Practical implications
+### Practical implications
 
 Think about your procreative goals before using AAS: Get a baseline semen analysis before using AAS and consider banking sperm if parenthood is a definite goal of yours. If you are planning on having kids while you're still using TRT or AAS, then consider hCG and FSH therapy under medical supervision, while monitoring sperm count every 6 months.
+
+## Connections
+- [[Anabolic Androgenic Steroids]]
+- [[Aromatization]] — estradiol made from exogenous AAS
+- [[Liver toxicity]] — the sterol backup that follows HPG suppression
+- [[AAS mechanisms and blood testing]] — testosterone, LH and FSH on a panel
+- [[Best AAS cycles]] — stacks this suppression applies to

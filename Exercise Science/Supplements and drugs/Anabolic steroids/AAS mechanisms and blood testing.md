@@ -78,6 +78,7 @@ Impaired collagen remodeling (stops tendons adapting): → [[AAS and tendon remo
 - This is directly measured by [[#Testosterone, luteinizing hormone (LH), and follicle-stimulating hormone (FSH)|total testosterone]], SHBG, LH, FSH, [[#Anterior pituitary lactotroph hormone (prolactin)|prolactin]], inhibin b, AMH, semen analysis, TSH/free T4/free T3, IGF-1, AM cortisol, fasting insulin.
 - It's indirectly measured through HbA1c (GH/glucose axis), HOMA-IR, continuous glucose monitoring, ApoB, Lp(a), [[#Uric acid|uric acid]].
 - Structural/functional changes are tracked by lipids, urea and electrolytes, testicular atrophy, sperm count, libido, erectile dysfunction, fatigue, hot flashes, night sweats, mood changes, water retention, and sleep quality.
+- Testosterone readings shift with plasma volume → [[#Hydration and testosterone readings]]
 
 ### Aromatization
 
@@ -202,6 +203,29 @@ This is one of the most important tests.
 ### Testosterone, luteinizing hormone (LH), and follicle-stimulating hormone (FSH)
 
 While testosterone is typically supraphysiologically elevated while on cycle and LH/FSH are dropped, the opposite is the case when off-cycle. Only when AAS levels drop back to below the previous endogenous baseline will the brain be stimulated to produce LH/FSH to increase testicular function. Even TRT doses of AAS will push LH and FSH down to minimal levels which is why doctors don't even check it. They're only relevant when coming off cycle to see when the anterior pituitary gland has started producing LH again.
+
+### Hydration and testosterone readings
+
+Total testosterone is a concentration (nmol per litre of serum), not the total amount circulating in the body. When someone is dehydrated, plasma volume shrinks and the same amount of testosterone sits in less fluid, so total testosterone reads higher. Some of the swing between blood tests can come from plasma volume rather than any change in production.
+
+Most labs don't measure free testosterone directly. They calculate it from total testosterone, SHBG and albumin.
+[Vermeulen 1999](https://pubmed.ncbi.nlm.nih.gov/10523012/)
+
+SHBG and albumin both bind testosterone, and both get concentrated by a smaller plasma volume too. Their rise offsets the rise in total testosterone, so calculated free testosterone barely moves.
+
+| | Total T (nmol/L) | SHBG (nmol/L) | Albumin (g/L) | Calculated free T (pmol/L) |
+|---|---|---|---|---|
+| Baseline | 20 | 40 | 40 | ~396 |
+| Plasma volume down (all +25%) | 25 | 50 | 50 | ~398 (+0.5%) |
+| Same, but lab assumes albumin of 43 g/L | 25 | 50 | 43 (fixed) | ~428 vs ~382 at baseline (+12%) |
+
+Some labs plug in a fixed albumin of 43 g/L instead of the person's measured value. A fixed albumin is accurate enough for most men, and the error only grows when albumin is ≤35 g/L and SHBG is ≤30 nmol/L (about 1% of 11,176 samples from 5,797 men).
+[Guay 2013](https://pubmed.ncbi.nlm.nih.gov/23543029/)
+
+But with a fixed albumin, the albumin side of the offset is lost, so calculated free testosterone rises with dehydration as well, just less than total testosterone does.
+
+Calculated free testosterone is the steadier marker, especially when the lab uses measured albumin. Keeping hydration consistent before blood draws matters most when TRT doses are being adjusted from changes in testosterone concentration.
+→ [[#Hematocrit and hemoglobin]] (also a concentration that shifts with plasma volume)
 
 ### Anterior pituitary lactotroph hormone (prolactin)
 

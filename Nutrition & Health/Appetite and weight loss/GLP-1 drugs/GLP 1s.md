@@ -175,3 +175,4 @@ They found endotoxins aren't generally concnering.
 **Feeds into**
 - [[Who GLP-1 drugs work for]] — genetics, hypothalamic obesity, schizophrenia, menopause, age, sex and other groups
 - [[Injectable fat reduction]] — why killing fat cells might prevent regain after GLP-1 drugs
+- [[Costs of obesity]] — whether the savings from weight loss cover the price of the drugs

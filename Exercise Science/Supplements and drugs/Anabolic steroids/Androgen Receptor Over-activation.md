@@ -9,7 +9,7 @@ up: "[[Anabolic Androgenic Steroids]]"
 
 AAS stimulate androgen receptor activity to cause growth and this can be a problem for different organs in your body, especially the heart, kidney, and red blood cells.
 
-### Androgen receptors
+## Androgen receptors
 
 AAS cause androgen receptor-dependent cardiac and renal hypertrophy (and skeletal muscle hypertrophy).
 
@@ -17,7 +17,7 @@ The first step happens when the testosterone binds to the intracellular androgen
 
 To signal for hypertrophy, androgen receptor activation turns on mTOR anabolic pathway, which increases MPS and increased cardiac muscle mass ([Chen et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC8859925/)). This is the same process that happens after strength training workouts. But there's also an increase in AMPK-driven glucose metabolism that gives ATP ([Troncoso et al. 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7863443/)), likely to power the MPS, and isn't shared with strength training. There are indications that activity in the mTOR anabolic pathway may decline over time in response to persistent AAS use ([Pirompol et al. 2016](https://pubmed.ncbi.nlm.nih.gov/26850730/)). This may suggest an inherent negative feedback loop on this stimulus or just indicate that growth saturates with a certain dose at a certain point.
 
-### Pathological heart growth
+## Pathological heart growth
 
 Mechanistically, the heart is the most well-studied organ from the androgen-receptor driven hypertrophy POV. When we look at studies of long term cardiac growth in humans after AAS use, we see the following.
 
@@ -35,7 +35,7 @@ Cardiac hypertrophy includes fibrosis: It's assumed that the increased cardiac m
 
 Cardiac hypertrophy = more CVD: After cardiac hypertrophy (and related damage), AAS users have a 2-3x greater risk of cardiovascular morbidity/mortality than non-users ([Thiblin et al. 2015](https://pubmed.ncbi.nlm.nih.gov/26005042/); [Horwitz et al. 2019](https://pubmed.ncbi.nlm.nih.gov/30712973/)) and they tend not to seek help ([Henriksen et al. 2024](https://pubmed.ncbi.nlm.nih.gov/38268076/)). In line with previous findings, AAS users tends to have more non-ischemic heart disease related to cardiac hypertrophy than ischemic heart disease (related to blocked coronary heart disease from atherosclerosis) ([Horwitz et al. 2019](https://pubmed.ncbi.nlm.nih.gov/30712973/); [Di Fazio et al. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12546148/)). AAS dose has a dose/duration response relationship to CVD risk ([Thiblin et al. 2015](https://pubmed.ncbi.nlm.nih.gov/26005042/)) in the same way it does for cardiac hypertrophy and functional impairment ([Smit et al. 2021a](https://pmc.ncbi.nlm.nih.gov/articles/PMC9580689/); [Abdullah et al. 2024](https://pubmed.ncbi.nlm.nih.gov/37992194/); [Fernandes et al. 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13528975/)).
 
-### Pathological growth of kidney
+## Pathological growth of kidney
 
 Mechanistically, renal hypertrophy is way less studied than cardiac hypertrophy. But we do have a reasonable picture and what happens in the kidneys is very similar to what happens in the heart, at least when looking at animal studies. The kidney grows through both cellular size increases and fibrosis, and the only difference from the heart is that kidney hypertrophy can become atrophy if fibrosis gets too severe and destroys function.
 
@@ -51,7 +51,7 @@ Reversibility of renal hypertrophy: Mechanistically, renal hypertrophy should be
 
 Relationship with fibrosis: In line with the non-linear time-course of renal dysfunction, fibrosis doesn't appear extensively in the early phases of kidney hypertrophy ([Hoseini et al. 2009](https://pubmed.ncbi.nlm.nih.gov/18938085/); [Brasil et al. 2015](https://pubmed.ncbi.nlm.nih.gov/26165753/); [De Lima et al. 2020](https://pubmed.ncbi.nlm.nih.gov/31881226/)) but grows fast after ([Tsitsimpikou et al. 2016](https://pubmed.ncbi.nlm.nih.gov/27346656/); [Alqahtani et al. 2025](https://pubmed.ncbi.nlm.nih.gov/41172450/)).
 
-### Medications
+## Medications
 
 There are medications that can probably help with the fibrosis that happens after cardiac and renal hypertrophy (but there's likely nothing that can stop androgen receptor-driven hypertrophy of either organ without stopping using AAS). They are common medications given to people with CVD and chronic kidney disease (CKD). 
 
@@ -65,7 +65,7 @@ ARBs: These block the AT1 receptor that angiotensin II acts upon.
 
 MRAs: (Spironolactone, eplerenone, finerenone) block the aldosterone receptor. MRAs are sometimes stacked with ACEs or ARBs in heart failure patients because aldosterone can be activated by other pathways independently of angiotensin II.
 
-### Red Blood Cells
+## Red Blood Cells
 
 AAS cause pathological growth of red blood cells. They act on the androgen receptors to stimulate the formation of red blood cells (erythrocytes) ([Shahani et al. 2009](https://pubmed.ncbi.nlm.nih.gov/19494706/)). This leads to an AAS user showing higher than normal concentration of red blood cells, which can be detected as either hematocrit or hemoglobin. The downside of this condition is that the blood becomes thicker and isn't as able to travel through the blood vessels which has negative health consequences.
 
@@ -79,8 +79,8 @@ Hemoglobin: The concentration of the oxygen-carrying protein in the blood.
 
 Red blood cell count: The number of RBCs per volume of blood, which is the strict definition of the underlying problem (erythrocytosis) but very few people use this in  observational research into risks or in clinical practice due to the technical challenges which makes it less useful in practice ([Bond et al. 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11466264/)).
 
-### EPO and Hemoglobin set point
-#### AAS affect the EPO/hemoglobin set point
+## EPO and Hemoglobin set point
+### AAS affect the EPO/hemoglobin set point
 
 Androgens are not the only thing that determine the rate of EPO synthesis and therefore RBC counts. To understand how EPO synthesis is governed, we need to see how the body makes it, and it comes down to the oxygen requirements of the body.
 
@@ -90,11 +90,11 @@ Yet, androgens stimulate androgen receptors to produce an increase in EPO synthe
 
 People have suggested that this implies more frequent AAS dosing could help keep hematocrit/hemoglobin levels under control on cycle. But weekly ([Coviello et al. 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2266950/)) and daily ([Bachman et al. 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4022090/)) dosing schedules both elevate hematocrit/hemoglobin levels. There is no evidence to point to a more frequent dosing schedule being helpful. And androgen receptor driven effects are almost exclusively dose-dependent and don't depend much on frequency of dosage application. For example, muscle growth with AAS use is androgen receptor-driven and doesn't depend much on the schedule of the doses. If it did, then pro bodybuilders would pin multiple times a day rather than once a week. The muscle growth response to AAS depends on the integrated area under the curve of the AAS dose across the week. And we'd expect RBC production to follow exactly like this.
 
-### Ancillaries
+## Ancillaries
 
 There a number of supplements, medications, and lifestyle interventions that might help mitigate some of these effects of how AAS increase red blood cell production by increasing EPO production in the kidneys, while suppressing hepcidin production in the liver which can increase blood viscosity.
 
-#### Increased EPO production
+### Increased EPO production
 AAS increase EPO production in the kidneys leading to increased RBC production.
 
 Eenalapril/lisinopril (ACE inhibitors): These reduce the production of angiotensin II, which can stimulate EPO production. Enalapril has been shown to reduce hemoglobin concentrations in people with post-transplant erythrocytosis (1).
@@ -103,13 +103,13 @@ Losartan/telmisartan: ARBs inhibit AT1 receptors through which angiotensin II st
 
 Treating sleep apnea: Obstructive sleep apnea can increase EPO production through intermittent hypoxia (2). Ensuring healthy bodyweight and addressing nasal obstruction may help mild cases while CPAP treatment is generally recommended for more severe cases.
 
-#### Hepcidin suppression
+### Hepcidin suppression
 
 AAS suppress hepcidin production in the liver which increases the amount of available iron for RBC production by increasing ferroprotin-mediated iron transport.
 
 Icariin: A compound found in horny goat weed that stimulates liver hepcidin expression. Animal studies have found increases in hepcidin and reductions in circulating iron concentrations (3).
 
-#### Increased iron absorption
+### Increased iron absorption
 
 Due to hepcidin suppression, AAS can increase intestinal iron absorption which makes iron more available for hemoglobin synthesis.
 
@@ -121,7 +121,7 @@ Quercetin: Reduces intestinal iron transport through downregulation of ferroport
 
 AAS can already contribute to depleted iron stores through the downregulation of ferroportin expression so one must be cautious about reducing iron availability.
 
-#### Reduced plasma volume
+### Reduced plasma volume
 
 Hematocrit represents the percentage of blood volume that's taken up by RBCs, so reductions in plasma volume can increase hematocrit.
 
@@ -129,13 +129,13 @@ Adequate hydration: Helps maintain plasma volume and prevent dehydration-induced
 
 Aerobic exercise: Stimulates plasma volume expansion. A systematic review found the exercise increased plasma volume by around 6.6-16% in untrained individuals (7).
 
-#### Increased circulating RBC mass
+### Increased circulating RBC mass
 
 AAS increase the total number of RBCs in circulation, which can persist for as long as the androgen-mediated stimulus for erythropoiesis is there.
 
 Blood donation / phlebotomy: Reduces circulating RBC mass through the removal of blood. But, the reduction in oxygen-carrying capacity can cause a compensatory increase in EPO production, which may contribute to a rebound in hematocrit. Repeated blood removal can also deplete iron stores, so this should only be used when medically necessary (8, 14, 15).
 
-#### Increased blood viscosity and thrombotic risk
+### Increased blood viscosity and thrombotic risk
 
 Increases in hematocrit increases blood viscosity which can worsen blood flow and increasing risk of thromboembolic events.
 
@@ -144,13 +144,13 @@ Omega 3s: EPA and DHA may reduce plasma viscosity. A human study found that hema
 Nattokinase: A fibrinolytic enzyme that promotes the breakdown of fibrin. Research has shown reductions in RBC aggregation and blood viscosity (10, 11).
 
 Ginkgo biloba: May reduce blood viscosity by improving RBC deformability and reducing RBC aggregation. A meta-analysis found that supplementation with ginkgo biloba extract significantly reduced blood viscosity (12, 13).
-### Androgen receptor markers
+## Androgen receptor markers
 
 Androgen receptor markers are in blood panels if you know where to look.
 
 Medical test practices don't include specific androgen receptor markers ([Gibbons et al. 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10962511/)). The focus of both groups tends to be more upon the endocrine system rather than on the more important intracrine system. But everyone measure hematocrit, and this is a good marker for androgen receptor activity, especially after taking blood volume changes into account (such as can occur from water retention, diuretics, and blood donation). Also, when advanced AAS users take a prostate-specific antigen (PSA) panel, they're getting a good indicator of androgen receptor activity.
 
-#### Basic ancillaries
+### Basic ancillaries
 
     Adequate hydration
 
@@ -160,7 +160,7 @@ Medical test practices don't include specific androgen receptor markers ([Gibbon
 
     Omega 3 — 1.8—2.5g of combined EPA and DHA daily
 
-#### Advanced ancillaries
+### Advanced ancillaries
 
 
 Basic ancillaries
@@ -196,7 +196,7 @@ Medications — optional / check contraindications
 
 - Enalapril / lisinopril(ACE inhibitors)
 
-#### Practical implications
+### Practical implications
 
 Bloodwork doesn't say everything: AAS-induced androgen receptor activation-driven cardiac and renal hypertrophy aren't picked up by any blood panel but this pathological hypertrophy can happen quickly and only grows more over time. Most users are getting no warning of this problem.
 
@@ -206,3 +206,10 @@ Consider anti-fibrotics with a doctor: IF you're using AAS, you should have a do
 
 Protect your kidneys: AAS induced androgen receptor activation-driven renal hypertrophy and fibrosis leading to chronic kidney disease is not ideal. Ensure you measure blood pressure regularly at home and track on spreadsheet with weekly or daily numbers, ideally in the same spot, position, and state. If the numbers start staying high even off-cycle, that might be an early warning of kidney damage. And order a cheap urine test for PCR or ACR with your normal bloodwork. There are more advanced monitoring techniques but this is a good start.
 
+## Connections
+- [[Anabolic Androgenic Steroids]]
+- [[AAS and apoptosis]] — cell loss in organs that barely regenerate
+- [[AAS and oxidative stress]] — the other main route to heart and kidney damage
+- [[Skin, Hair, Fat Androgen Receptors]] — the same receptors in skin, hair and fat
+- [[AAS mechanisms and blood testing]] — hematocrit, PSA and echocardiograms
+- [[Best AAS cycles]] — dose and compound choice

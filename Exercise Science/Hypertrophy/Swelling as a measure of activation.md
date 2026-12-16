@@ -51,5 +51,6 @@ Since muscle swelling right after a workout depicts the amount of metabolites th
 - [[Calves training]] — the soleus and gastrocnemius results
 
 **Related**
+- [[Muscle activation]] — the other ways to measure activation
 - [[Muscle swelling]] — why the pump itself doesn't drive hypertrophy
 - [[Swelling in hypertrophy studies]] — the same delayed swelling as a measurement problem rather than a signal

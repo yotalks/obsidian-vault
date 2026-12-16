@@ -5,11 +5,12 @@ tags:
 up: "[[Exercise Science MOC]]"
 ---
 > [!summary] Bottom line
-> Testosterone increases muscle size with or without resistance training, and training adds to its effects. Trials up to 600 mg a week found greater fat-free mass gains at higher doses, but did not establish a ceiling or a dose giving half the maximum growth. Faster recovery of strength does not by itself show that muscle damage has repaired faster.
+> Testosterone increases muscle size with or without resistance training, and training adds to its effects. Trials up to 600 mg a week found greater fat-free mass gains at higher doses. Faster recovery of strength does not by itself show that muscle damage has repaired faster.
 
 ## Related notes
 
 - [[AAS chemistry]] — structures, steroid classes and aromatization
+- [[Best AAS cycles]] — dose, compound choice and stacking
 - [[AAS mechanisms and blood testing]]
 - [[AAS and oxidative stress]]
 - [[AAS and inflammation]]
@@ -73,26 +74,6 @@ The low arms were below replacement. The GnRH agonist shut down endogenous produ
 
 Older men responded as much as young men. After adjusting for testosterone levels there was no age effect on the change in fat-free mass, by DEXA or by underwater weighing. In those older men, 125 mg a week gave 4.2 kg of fat-free mass and 28 kg of leg press strength at high-normal testosterone levels with few adverse events, which the authors called the best trade-off between anabolic effects and adverse events. Three older men on 300 mg were discontinued: one for hematocrit above 54%, one for hematocrit above 54% with leg edema, and one for hematocrit above 54% with PSA above 4 ng/ml.
 [Bhasin 2005](https://pubmed.ncbi.nlm.nih.gov/15562020/)
-
-#### Half of maximum
-
-A common claim is that around 250 mg a week delivers about half the muscle available from any dose. A halfway point needs a ceiling, and no trial has gone above 600 mg. At 600 the curve is still climbing, with 300 to 600 adding another 2.5 kg in young men.
-
-Fitting a saturating curve to all 20 published points leaves the ceiling nearly free, because curves with different ceilings only separate past 600 mg, where there is nothing to fit them against:
-
-| Assumed ceiling | Half-maximal dose | Residual sum of squares |
-| --------------- | ----------------- | ----------------------- |
-| **10 kg**       | ~260 mg           | 22.3                    |
-| **14 kg**       | ~480 mg           | 18.8                    |
-| **20 kg**       | ~870 mg           | 21.0                    |
-
-Fitting each of the four published series on its own gives half-maximal doses from about 50 to about 480 mg, and the two that disagree most are underwater weighing and DEXA applied to the same 61 men.
-
-The trial authors tested a saturating model directly. They compared a linear model, a logarithmic model and a growth model, and reported that the logarithmic model fit the data best. A logarithmic curve has no ceiling, so on the authors' own preferred fit there is no maximum to take half of.
-[Bhasin 2001](https://pubmed.ncbi.nlm.nih.gov/11701431/)
-
-So 250 mg follows from assuming a low ceiling rather than from a measurement. → [[Evidence hierarchy]]
-
 ### Energy intake and recovery
 
 Higher muscle protein synthesis rates mean damage is repaired faster, which implies AAS users can tolerate higher workout volumes.

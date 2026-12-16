@@ -12,6 +12,7 @@ Diet, appetite, weight-loss drugs, veganism, and organic food. See the [[Knowled
   - [[GLP-1 drugs in children]] — childhood weight loss, growth and height
   - [[Who GLP-1 drugs work for]] — obesity genes, hypothalamic obesity, schizophrenia, menopause and other groups
 - [[Bariatric surgery]] — long-term weight loss, outcomes and how it compares with dieting
+- [[Costs of obesity]] — medical costs, lost work and whether treatment pays for itself
 - [[Injectable fat reduction]] — CBL-514 and Kybella for spot fat removal
 - [[Low-carb diets]] — diet comparisons
 - [[Intermittent fasting]] — weight loss and lean mass

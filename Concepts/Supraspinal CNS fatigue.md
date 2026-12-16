@@ -18,3 +18,4 @@ A drop in the motor command the brain sends to muscles, which lowers how many mo
 - [[Repeated bout effect]] — its level stays the same in trained lifters, so it isn't part of the RBE
 - [[Stimulating reps and failure]] — why breathlessness, burning and inflammation leave fewer stimulating reps
 - [[Accumulating post-workout fatigue]] — why fatigue doesn't accumulate over eccentric-only programs
+- [[Arthrogenic inhibition]] — pain and inflammation after joint injury lower recruitment this way

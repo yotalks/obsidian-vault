@@ -87,3 +87,4 @@ We can likely increase our ability to recruit motor units by maximizing the leve
 - [[Advanced lifters]] — why advanced lifters must maximize recruitment to grow at all
 - [[Fatigue across rep ranges]] — why light loads are worse for building recruitment capacity
 - [[Muscle differences in recovery]] — why muscles we can fully activate get more damaged
+- [[Arthrogenic inhibition]] — why recruitment drops after a joint injury, and when it comes back

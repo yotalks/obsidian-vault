@@ -7,7 +7,7 @@ up: "[[Anabolic Androgenic Steroids]]"
 > [!summary] Bottom line
 > AAS stimulate the production of excessive inflammation that doesn't get picked up by most blood panels and causes negative sides on major organs, like the heart, liver, kidney, and brain. The specific failure is a phase mismatch, because AAS amplify the pro-inflammatory phases without raising the resolution phase that normally shuts inflammation down, so it persists. That is also why most anti-inflammatory drugs don't fit the problem: NSAIDs suppress the effector and resolution phases together, and corticosteroids are catabolic. Omega-3s are the safest option that acts on resolution.
 
-### AAS cause inflammation
+## AAS cause inflammation
 
 AAS have marked effects on inflammation that are dose responsive and duration-dependent. AAS users who use high doses for longer are going to be more strongly affected by inflammation induced sides. There are two separate mechanisms by which AAS provoke inflammatory responses.
 [Riezzo 2014 - kidney cytokines, oxidative stress and apoptosis in mice](https://pubmed.ncbi.nlm.nih.gov/25065671/)
@@ -27,7 +27,7 @@ Direct signaling to immune cells: Recent data has shown that AAS also provoke an
 [Sellau 2020 - testosterone and monocyte signaling in an infection model](https://pubmed.ncbi.nlm.nih.gov/32651360/)
 [Severo 2013 (online 2012) - inflammatory markers in human AAS users](https://pubmed.ncbi.nlm.nih.gov/22345686/)
 
-### Organs affected
+## Organs affected
 
 Heart: Direct inflammation markers have been recorded in the heart myocardium. This inflammation appears to be at least partly from oxidative stress, since it can be rescued by antioxidant support. Subsequent to this inflammatory response, signs of cardiac damage and fibrosis have been reported, alongside impaired cardiac function. Inflammation has also been observed in the coronary arteries through elevated pericoronary fat attenuation.
 [Amini 2025 - cardiac inflammation and oxidative injury in rats](https://pubmed.ncbi.nlm.nih.gov/39894191/)
@@ -64,7 +64,7 @@ Testes: Studies in animal models have found inflammatory markers in the testes a
 [Hassan 2026 - testicular cytokines in boldenone-exposed rats](https://www.nature.com/articles/s41598-026-55900-3)
 [Darke 2014 - testicular fibrosis in an AAS-positive human autopsy series](https://doi.org/10.1111/1556-4029.12424)
 
-### Do anti-inflammatory meds help?
+## Do anti-inflammatory meds help?
 
 No. Inflammation goes through 4 phases, initiation, amplification, main effector work, and resolution. The resolution phase isn't just the inflammatory response going away, it's actively managed by an anti-inflammatory response. AAS increase the activity of the pro-inflammatory phases but fail to increase the activity of the corresponding resolution phase. That leads to a mismatch between four phases that leads to persistent inflammation in different tissues. The perfect anti-inflammatory medication would target one of the earlier 3 phases while leaving the 4th in place or even elevate the 4th phase while leaving the other phases the same.
 [Sellau 2020 - testosterone and monocyte signaling in an infection model](https://pubmed.ncbi.nlm.nih.gov/32651360/)
@@ -79,14 +79,14 @@ Angiotensin-Converting Enzyme (ACE) inhibitors, Mineralocorticoid Receptor Antag
 
 Specialized pro-resolving mediators (SPMs): These are derived from PUFAs like omega-3s, they elevate the anti-inflammatory phase that normally comes after the pro-inflammatory phase in most tissues. Omega 3 supplementation is likely the safest choice here.
 
-### Inflammation testing
+## Inflammation testing
 
-#### Inflammation is weakly present in blood panels
+### Inflammation is weakly present in blood panels
 
 Medical testing practices don't often include inflammation markers. Though advanced AAS users include a variety of tests (hs-CRP, full blood count with neutrophil to lymphocyte and platelet to lymphocyte ratios, and ferritin). We might add fibrinogen (providing similar info to CRP but with greater emphasis on thrombogenicity which is important), and myeloperoxidase (MPO) to the extent it can be obtained (MPO is the oxidative stress marker created by neutrophils).
 [Gibbons 2024 - recommended primary-care blood tests](https://pmc.ncbi.nlm.nih.gov/articles/PMC10962511/)
 
-#### Practical implications
+### Practical implications
 
 Protect your mitochondria: Most inflammation from AAS is from the oxidative stress from damaged mitochondria. So ensure daily cardio and good sleep.
 
@@ -104,17 +104,17 @@ Protect your testicles: AAS-induced inflammation damages the testes, causing fib
 
 All in all, AAS produce a strong pro-inflammatory response that can damage various organs, like the kidney, liver, heart, and brain. This is mainly through the inflammatory response to excessive oxidative stress and the suppression of antioxidant defenses. Unlike well-known changes to endocrine function, this isn't detected in bloodwork except maybe in the liver. Anti-inflammatory meds are mostly useless, but there are some exceptions like omega 3 supplementation. Supporting the mitochondria directly is likely helpful and can be done with cardio and good sleep and proper supplementation.
 
-### Mitigating inflammation
+## Mitigating inflammation
 
 There are several compounds that may help mitigate these effects though it's important to distinguish suppressing inflammation and helping the body regulate and resolve it because inflammation is still an important body process for tissue repair and training adaptations.
 
-#### Downstream effects of oxidative stress-induced damage
+### Downstream effects of oxidative stress-induced damage
 
 AAS increase oxidative stress by damaging mitochondria, increasing ROS production and suppressing our natural antioxidant defenses. This then activates inflammatory signaling pathways and increases production of inflammatory cytokines and leads to apoptosis and fibrosis.
 
 So doing the oxidative stress ancillaries would help reduce inflammation through that.
 
-#### Direct signaling to immune cells
+### Direct signaling to immune cells
 
 AAS can directly influence immune cells through androgen receptor-mediated signaling. Sellau et al. 2020 has shown androgen signaling increased the production of inflammatory mediators which can potentially amplify the inflammatory response.
 [Sellau 2020 - androgen signaling and monocyte responses](https://pubmed.ncbi.nlm.nih.gov/32651360/)
@@ -123,7 +123,7 @@ PEA (palmitoylethanolamide): This is a naturally occurring lipid involved in reg
 [Bortoletto 2025 - systematic review of PEA trials in patient populations](https://pmc.ncbi.nlm.nih.gov/articles/PMC11745966/)
 [Huschtscha 2024 - PEA and resistance-training adaptations](https://pubmed.ncbi.nlm.nih.gov/38844675/)
 
-#### Supporting inflammation resolution
+### Supporting inflammation resolution
 
 Excessive inflammation can happen when pro-inflammatory activity isn't matched with a proper resolution response
 
@@ -132,8 +132,15 @@ Omega 3 fatty acids and/or SPMs: SPMs are signaling molecules involved in the re
 [Souza 2020 - enriched marine oil, circulating SPMs and immune-cell responses](https://pubmed.ncbi.nlm.nih.gov/31829100/)
 [Gracia Aznar 2024 - SPM-enriched marine oil in post-COVID syndrome](https://www.mdpi.com/2227-9059/12/10/2221)
 
-#### Basic ancillaries
+### Basic ancillaries
 
 1. PEA (micronised or ultra micronised) — 300–600mg daily
 
 2. Omega-3 fish oil — 2g combined EPA/DHA daily
+
+## Connections
+- [[Anabolic Androgenic Steroids]]
+- [[AAS and oxidative stress]] — the damage that triggers much of the inflammation
+- [[AAS and apoptosis]] — where the inflammatory signal can lead
+- [[Liver toxicity]] — inflammation and fibrosis in the liver
+- [[AAS mechanisms and blood testing]] — hs-CRP, ESR and their limits

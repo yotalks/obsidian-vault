@@ -309,3 +309,15 @@ Abbreviations used across the vault, plus short definition notes for recurring i
 
 ### Forecast coefficient
 **Forecast coefficient** — The slope from regressing a causal estimate on what an observational method predicted for the same comparison. One means the observational method forecasts correctly, below one means it overstates the differences it is measuring, and above one means it understates them. See [[College value-added]].
+
+### QALY
+**QALY** — Quality-adjusted life year: one year of life in full health. Years in worse health count for less, so treatments that extend life and ones that improve it can be compared on one scale. See [[Costs of obesity]].
+
+### Population attributable risk
+**Population attributable risk / PAR** — The share of a disease in a population that is due to a risk factor, worked out from how common the factor is and how much it raises risk. It only measures prevention potential if the link is causal. See [[Costs of obesity]].
+
+### Presenteeism
+**Presenteeism** — Being at work but less productive because of a health problem, as opposed to being absent. See [[Costs of obesity]].
+
+### Arthrogenic inhibition
+**Arthrogenic inhibition** — Suppressed motor unit recruitment in the muscles around an injured joint, from pain, inflammation, swelling, laxity or damaged joint receptors. See [[Arthrogenic inhibition]].

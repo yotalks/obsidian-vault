@@ -9,9 +9,9 @@ up: "[[Anabolic Androgenic Steroids]]"
 
 AAS stimulate androgen receptor activity to produce very different effects in the skin, hair, and adipose tissue.
 
-### Skin changes
+## Skin changes
 
-#### AAS stimulate androgen receptors to cause skin changes
+### AAS stimulate androgen receptors to cause skin changes
 
 People like to blame diet and bad hygiene for acne and other skin issues but the TRT literature has shown that even relatively low doses of exogenous AAS can cause skin outbreaks in 5-10% of users ([Abou Chawareb et al. 2026](https://pubmed.ncbi.nlm.nih.gov/41182303/)) and that injectable compounds cause more skin reactions than topical or oral, which has been attributed to high peaks in AAS dosage that has been associated with injectables ([Pastuszak et al. 2022](https://pubmed.ncbi.nlm.nih.gov/34510812/)). Similarly, the transgender literature has shown that supraphysiological AAS caused skin issues in 100% of subjects ([Korpaisarn et al. 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8511909/)). There are very clear mechanistic reasons for why AAS produce skin problems.
 
@@ -29,7 +29,7 @@ Sebum changes in quality and quantity: An increase in the production of sebum ca
 
 Also WRT 5a-reductase, there are two isoforms. Ubiquitous sites like the sebaceous gland (and the brain) express type 1, while developmental sites like the dermal papilla of the hair follicle and the prostate express type 2. Thus, pharmaceuticals that inhibit only 5a-reductase type 2 (like finasteride) will have effects only on hair loss. In contrast, those pharmaceuticals that inhibit both 5a-reductase types 1 and 2 (like dutasteride) will have effects on both skin problems and hair loss.
 
-### Managing skin changes
+## Managing skin changes
 
 There are multiple dermatological remedies that are likely effective to limit the negative AAS effects on skin. Though note that the root cause is the excessive amounts of androgens and not anything else. Aromatase inhibitors aren't doing anything since the entire problem runs on androgen excess and not estrogen. Corticosteroids aren't good either because they target inflammation which is downstream of the clogged hair follicle, which is then downstream from the excessive androgens. You just turn off the natural defense system of the body. Similarly, harsh skin hygiene routines and long courses of antibiotics are misplaced logic (especially since excess scrubbing can strip off more of the damaged skin barrier). The problem is androgen load, not the existence of bacteria on the skin. Remember to get a proper diagnosis of the type of skin problem from a qualified doctor before you start as treatments differ.
 
@@ -45,9 +45,9 @@ For malassezia folliculitis:
 
 Anti-fungal wash: Malassezia folliculitis is an itchy yeast infection that feeds on the excessive lipids in sebum and commonly forms on the torso (upper back, chest, shoulders). It looks like acne vulgaris but is more uniform in nature and in distribution. As a yeast infection, it responds pretty quickly to anti-fungal topical washes. If you mistake it for acne, you could waste a lot of time of treatment time with ineffective interventions which is why it's good to get a diagnosis from a physician.
 
-### Hair loss
+## Hair loss
 
-#### AAS stimulate androgen receptors to cause hair loss
+### AAS stimulate androgen receptors to cause hair loss
 
 Androgens cause head hair follicles at the front and middle of the scalp to produce progressively thinner, shorter, and less pigmented hairs with each successive cycle of their normal lifespan. This creates the male pattern baldness effect. The back and sides of the scalp aren't similarly affected. AAS are going to do this exact thing, but faster. The physiology is very well-documented.
 
@@ -61,7 +61,7 @@ Dermal papilla cells tell the hair follicle to grow back smaller: Normally, hair
 
 Androgens induce apoptosis of dermal papilla cells: Not only all that, but androgens also remove the brake on apoptosis of dermal papilla cells (Wrobel et al. 2000), which takes them completely out of the picture. Any hair follicle that loses its dermal papilla cells won't grow back at all, which is the genuine phenomenon we describe as hair loss.
 
-### Managing hair loss
+## Managing hair loss
 
 There are several ways to slow down hair loss from AAS but none are completely effective. You could probably manage skin acne with proper planning, with the right treatments from a trusted physician, and not doing dumb things, you can't really do the same with hair loss. You can only lose it more slowly.
 
@@ -72,9 +72,9 @@ But other androgens can continue binding to the androgen receptor of the dermal 
 
 Topical minoxidil: By acting as a vasodilator, the compound pushes the hair follicle cycle towards a longer life, which counteracts the androgens tendency to push it towards a shorter life (and therefore faster size reductions over multiple cycles). Very much just slowing the process that is going along rather than stopping it, but there really isn't a perfect solution here.
 
-### Fat loss
+## Fat loss
 
-#### AAS stimulate androgen receptors to cause fat loss
+### AAS stimulate androgen receptors to cause fat loss
 
 The TRT literature has made it clear that even relatively low doses of exogenous AAS is able to reduce body fat percentages and proxy measures like waist circumference, especially in men with worse body composition at baseline ([Tchernof et al. 2018](https://pubmed.ncbi.nlm.nih.gov/30215860/)), although visceral adipose tissue can trend in the opposite direction when AAS load is higher ([Rasmussen et al. 2017](https://pubmed.ncbi.nlm.nih.gov/28500659/)). A mechanistic analysis shows that fat loss is caused by AAS through 3 pathways that are androgen receptor-dependent.
 
@@ -86,14 +86,22 @@ Reduction of lipid storage: AAS decrease lipoprotein lipase activity and triglyc
 
 AAS are stopping the formation of new adipocytes and preventing the storage of lipids in adipocytes while also upregulating the lipolytic process through which stored triglycerides are hydrolyzed into glycerol and free fatty acids. This means that AAS are going to produce fat loss naturally in a similar way they produce hypertrophy naturally. But this can change your facial appearance as well as your body shape. 
 
-### Androgen receptor markers
+## Androgen receptor markers
 
 → [[Androgen Receptor Over-activation#Androgen receptor markers]] — why standard panels don't test for androgen receptor activity, and why hematocrit and PSA are the closest proxies.
 
-### Practical implications
+## Practical implications
 
 Think about skin issues prior to a cycle: Some of the ways acne can be avoided require the start of treatment before you start AAS, so planning ahead can be the best investment for skin health
 
 If you already have acne, get diagnosed: While all acne looks bad, they're distinct and need different treatments depending on what you have. Get a physician to diagnose the problem and this can save you a lot of time and effort. Some treatments that are genuinely effective are also very dangerous when stacked with AAS that tax the liver and elevate cardiovascular risk factors. Getting a physician to give personalized, correct info WRT is essential
 
 Take the AAS into account with hair loss: Many people panic when they notice hair falling out after starting a cycle, so it's smart to plan ahead, especially WRT matching the hair treatment with the AAS type. Note that testosterone-based compounds will cause hair loss when the dermal papilla cells convert it into DHT by 5a-reductase. And inhibitors of that (finasteride and dutasteride) can be helpful for reducing its effects (but testosterone tiself still binds with androgen receptors in the dermal papilla cells to produce negative effects). Also DHT-based compounds (like masteron, proviron, or oxandrolone) are completely bypassing these inhibitors so it's useless to combine.
+
+## Connections
+- [[Anabolic Androgenic Steroids]]
+- [[AAS chemistry]] — which modifications change androgen receptor affinity
+- [[Androgen Receptor Over-activation]] — the same receptors in the heart, kidney and bone marrow
+- [[Hair loss]] — hair loss treatments in general
+- [[Aromatization]] — the estrogenic side effects
+- [[Best AAS cycles]] — compounds chosen for low androgenic effect

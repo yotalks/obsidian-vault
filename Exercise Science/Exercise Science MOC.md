@@ -63,6 +63,7 @@ Strength training physiology, laid out in the order the ideas build on each othe
 - [[Warm-up sets]] — potentiation without fatigue
 - [[Beginners vs intermediates]] — how training should change with experience
 - [[Advanced lifters]] — maximizing recruitment once only the top fibers can grow
+- [[Muscle activation]] — EMG, MRI, mechanomyography and swelling as measures
 - [[EMG for exercise selection]] — interpretation and limits
 
 ## 5. Protein
@@ -85,12 +86,18 @@ Strength training physiology, laid out in the order the ideas build on each othe
 - [[Creatine Supplementation]] — fatigue, swelling and growth
 - [[Carbohydrate mouth rinsing]] — performance and central fatigue
 - [[Anabolic Androgenic Steroids]] — growth signals and tendon effects
+  - [[Best AAS cycles]] — dose, compound choice and stacking
   - [[AAS chemistry]] — steroid structures and metabolism
   - [[AAS mechanisms and blood testing]] — mechanisms and monitoring
   - [[Androgen Receptor Over-activation]] — heart, kidney and red blood cells
   - [[Endocrine dysfunction]] — HPG axis, testicular volume and sperm count
   - [[Aromatization]] — estradiol, gynecomastia and water retention
   - [[Skin, Hair, Fat Androgen Receptors]] — acne, hair loss and fat loss
+  - [[Liver toxicity]] — 17a-alkylated orals, hepatotoxic mechanisms and monitoring
+  - [[AAS and oxidative stress]] — mitochondria, ROS and organ damage
+  - [[AAS and inflammation]] — cytokines and fibrosis
+  - [[AAS and apoptosis]] — cell loss in the heart, brain and kidney
+  - [[AAS and muscle repair]] — repair after injury
   - [[AAS and tendon remodeling]] — collagen remodeling and rupture risk
 - [[Testosterone and aggression]] — correlations, the supraphysiological trial and genetic evidence
 
@@ -112,6 +119,7 @@ Strength training physiology, laid out in the order the ideas build on each othe
 - [[Tendon adaptation]] — stiffness and size
 - [[Overuse injuries]] — mechanisms of tissue damage
 - [[Muscle strain injuries]] — mechanisms and prevention
+- [[Arthrogenic inhibition]] — why recruitment drops after joint injury
 
 ## 11. Training each muscle
 Regional anatomy and exercise selection: [[Internal moment arm]] → [[Neuromechanical matching]] →
