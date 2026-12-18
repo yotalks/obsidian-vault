@@ -174,5 +174,6 @@ Vegan diets aren't detrimental to endurance and muscle strength.
 - [[Raw food diets]] — weight loss and amenorrhea on strict raw food diets
 
 **Feeds into**
+- [[Vegan pet diets]] — the same nutrients of concern in vegan dogs and cats
 - [[Vegan diets and fractures]] — what low calcium and low BMI mean for bones in vegans
 - [[TMAO]] — how the form of choline changes TMAO

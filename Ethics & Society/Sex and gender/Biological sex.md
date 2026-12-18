@@ -52,6 +52,8 @@ Sex can describe cells themselves (sex cells): sperm cells are male and egg cell
 
 The gametes an organism produces define its sex. Males produce small gametes (sperm in animals), females produce large gametes (eggs), and organisms that produce both are hermaphrodites, which are both male and female, not neither male nor female, outside the category or sexless (see Organisms that are both, below).
 
+Producing a gamete is a sufficient condition for a sex, not a necessary one. An organism that can produce eggs is female, but an organism that can't, such as an infertile woman, can still be classed as female by other criteria. So the definition doesn't make infertile people sexless; it only says what is enough to place an organism in a category.
+
 This definition is about organisms, not cells, and only applies to anisogamous species. It makes sex a nominal, ternary variable (male, female or both) with a bimodal distribution, but not a spectrum.
 
 ### Secondary sex characteristics

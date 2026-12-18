@@ -34,6 +34,18 @@ Replicates the findings from the Eyferth Germany study in Japan and found no gap
  In just the last couple years, GWAS has identified hundreds of such SNPs which together explain around 11% of the variance in IQ 
 [Cofnas 2019](https://www.tandfonline.com/doi/full/10.1080/09515089.2019.1697803#abstract)
 
+### Hand-picked SNPs
+
+One analysis used four SNPs that had reached genome-wide significance in earlier meta-analyses, took their allele frequencies in 26 populations from 1000 Genomes, and combined them into a single factor. The factor correlated with average national IQ at r = 0.92 and was used to predict "genotypic IQs" for each population.
+[Piffer 2015](https://doi.org/10.15200/winn.142299.93508)
+
+Four SNPs is a tiny fraction of what's known. By 2018, a single intelligence GWAS in 269,867 people had found 205 associated loci.
+[Savage 2018](https://pubmed.ncbi.nlm.nih.gov/29942086/)
+
+When a few SNPs are picked by hand out of hundreds, the choice can push the result either way. A score built from some could predict one group to have higher IQ, and a score built from others could predict the reverse. A fair test sets the selection rule in advance and includes every SNP that passes it, usually the genome-wide significance threshold of p < 5 × 10⁻⁸. That threshold is roughly a Bonferroni correction for the million or so independent tests across the genome in Europeans, and about twice that many in Africans.
+[Pe'er 2008](https://pubmed.ncbi.nlm.nih.gov/18348202/)
+→ [[Multiple comparisons#Bonferroni correction]]
+
 ## Heritability within vs. between groups
 
 Twin studies give an estimate of how much explanatory power the genes are in relation to non-gene explanations. The question being asked is different, it's with respect to the racial IQ difference. Something can be very hereditable (like height), yet still be true that the racial IQ gap is largely explained by environmental factors (like if a group of people were severely malnourished and were shorter than average mainly due to that). You can grant that IQ is largely hereditable, but it still be true that majority of the racial IQ gap is largely explained by environmental factors. 

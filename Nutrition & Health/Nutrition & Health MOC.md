@@ -23,6 +23,7 @@ Diet, appetite, weight-loss drugs, veganism, and organic food. See the [[Knowled
   - [[Vegan diets and fractures]] — EPIC-Oxford, calcium and BMI
   - [[B12 in water and soil]] — lakes, seas, mud, soil and how much you would need
   - [[B12 to livestock]] — livestock feed is supplemented with B12 too
+  - [[Vegan pet diets]] — blood tests and health of vegan dogs and cats
   - [[Beta-carotene conversion]] — conversion ratios, poor converters and supplement safety
 - [[Vegetarian diets and mortality]] — disease and mortality evidence
 - [[Fish and health]] — contaminants and pesco-vegetarian outcomes

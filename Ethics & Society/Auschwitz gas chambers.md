@@ -66,3 +66,7 @@ A rough energy balance for a 70 kg man who is 60% water, 20% fat and 17% protein
 - **Energy released** by burning 14 kg of fat (at 7,700 kcal/kg) and 11.9 kg of protein (at 3,422 kcal/kg): ≈ 621,000 kJ.
 
 That's about 5.7 times the energy needed, so as long as a crematorium captures at least about 18% of the heat, one body releases enough energy to dry out another, and a steady stream of bodies can partly sustain itself. The fat and protein values used are food energy figures, which are lower than the full heat of combustion, so this is conservative on that side. But it depends on body fat: for a leaner body with 10% fat and 68% water, the break-even efficiency rises to about 22–31%. It also ignores the energy needed to heat the rest of the body and the oven, which the coke fuel covered.
+
+## Connections
+**Related**
+- [[Holocaust death toll]] — how the six million estimate is built and why missing graves don't lower it

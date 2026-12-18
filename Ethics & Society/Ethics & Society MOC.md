@@ -39,6 +39,7 @@ Other ethics, social and political topics. Animal ethics has its own hub: [[Anim
 
 ## History
 - [[Auschwitz gas chambers]] — historical and physical evidence
+- [[Holocaust death toll]] — the estimates, why they converge, and why missing graves don't lower them
 
 ## Politics and law
 - [[ICE and immigration enforcement]] — abolish ICE, the Minneapolis shooting, asylum confidentiality and Medicaid
@@ -51,4 +52,5 @@ Other ethics, social and political topics. Animal ethics has its own hub: [[Anim
 - [[Rent control]] — what the empirical literature finds on rents, quality, mobility and construction
 - [[Billionaires and economic growth]] — wealth inequality, political connections and growth
 - [[College value-added]] — whether which college you attend raises earnings, and why stricter designs overshoot
+- [[Tesla FSD safety]] — Tesla's collision and death figures, why they're disputed, and subway vs FSD risk
 - [[Paycheck to paycheck]] — definitions, the $400 question, hand-to-mouth households, food insufficiency and malnutrition coding

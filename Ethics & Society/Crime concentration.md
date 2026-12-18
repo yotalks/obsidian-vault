@@ -105,4 +105,5 @@ El Salvador went from one of the world's highest homicide rates, about 103 per 1
 - [[Rikers Island closure]] — pretrial release and re-arrest
 
 **Feeds into**
+- [[Tesla FSD safety]] — subway crime as part of the total risk of commuting
 - [[El Salvador gang crackdown]] — incapacitation at national scale, what it cost and whether it produced growth
