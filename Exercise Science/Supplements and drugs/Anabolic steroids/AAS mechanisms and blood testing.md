@@ -136,6 +136,7 @@ Liver ultrasound can be used to detect steatosis (lipid accumulation).
 ### hs-CRP
 
 This is made by liver cells as part of an inflammatory response, so it's often used as the standard inflammation marker (though everyone has their unique hs-CRP level, so it's best to measure your personal baseline). It can also be affected by AAS themselves as well as by exercise, illness, and inflammatory responses to injections. That makes it a lot more unreliable than people think.
+→ [[AAS and inflammation#Inflammation testing]]
 
 ### Erythrocyte sedimentation rate (ESR)
 
@@ -156,6 +157,7 @@ It can only really be interpreted either after a break from strength training or
 It can also be elevated by 17a-alkylated oral AAS in which case it's more likely a marker of liver toxicity.
 
 Even if it can be directly attributed to AAS, it's not clear which mechanism is responsible (liver toxicity or cellular apoptosis).
+→ [[Liver toxicity#Bloodwork]]
 
 ### AST (aspartate aminotransferase)
 
@@ -167,6 +169,7 @@ It's impossible to identify which mechanism is responsible (liver toxicity or ce
 ### CK
 
 This is a blood marker used to track the presence of skeletal muscle damage post-exercise (or rhabdomyolysis, in severe cases). If CK is normal but ALT/AST is high, then that is usually a sign of hepatic damage (which would likely lead to apoptosis).
+→ [[AAS and muscle repair#Muscle damage markers]]
 
 ### hstroponin (high sensitivity cardiac troponin)
 
@@ -175,14 +178,17 @@ These are cardiac specific isoforms that track ongoing leakage from myocytes and
 ### Urine albumin to creatinine ratio (uACR)
 
 This detects the presence of albumin in urine as the primary method for detecting kidney damage.
+→ [[AAS and oxidative stress#Protect your kidneys]]
 
 ### Hematocrit and hemoglobin
 
 Hematocrit is the percentage of total blood volume comprised of red blood cells (relative to plasma, white blood cells, and platelets) while hemoglobin measures the oxygen-carrying capacity of the blood. Since AAS act on the androgen receptors to stimulate the creation of RBCs (erythropoiesis), elevated levels are very good indicators of localized androgen receptor activity in the vasculature. But, the measure itself can be elevated by diuretics, and reduced by both water retention (common side effect of some AAS) and blood donation (common treatment by AAS users). After taking these factors into account, it's a valuable androgen receptor-specific marker.
+→ [[Androgen Receptor Over-activation#Red Blood Cells]]
 
 ### Lipid panel components
 
 Provide a functional metabolic output of androgen exposure.
+→ [[LDL and heart disease#Fasting or not]] · [[HDL]]
 
 ### Blood pressure
 
@@ -199,10 +205,12 @@ PSA expression is regulated by its androgen receptors and this metric captures t
 ### Left ventricular hypertrophy by echocardiogram
 
 This is one of the most important tests.
+→ [[Androgen Receptor Over-activation#Pathological heart growth]]
 
 ### Testosterone, luteinizing hormone (LH), and follicle-stimulating hormone (FSH)
 
 While testosterone is typically supraphysiologically elevated while on cycle and LH/FSH are dropped, the opposite is the case when off-cycle. Only when AAS levels drop back to below the previous endogenous baseline will the brain be stimulated to produce LH/FSH to increase testicular function. Even TRT doses of AAS will push LH and FSH down to minimal levels which is why doctors don't even check it. They're only relevant when coming off cycle to see when the anterior pituitary gland has started producing LH again.
+→ [[Endocrine dysfunction#Endocrine markers]]
 
 ### Hydration and testosterone readings
 
@@ -234,10 +242,12 @@ This is a peptide hormone primarily secreted by the anterior pituitary gland tha
 ### Estradiol (E2 or 17β-estradiol)
 
 Estradiol is the strongest estrogen and in men it's normally converted from testosterone (and can also be converted from AAS). But, most of the estradiol that actually acts on the androgen receptor targets in breast tissue produced through the intracrine mechanisms. This is why aromatase inhibitor dosages can often underestimate or overshoot what is required at the tissue level when they're based off blood panels. Going for mass-spectrometry over immunoassay makes sense in males due to the very low levels of this hormone.
+→ [[Aromatization#Bloodwork says nothing about tissue-specific estradiol]]
 
 ### Estrone (E1) and estrone sulphate
 
 Estrone is the weaker estrogen. Breast tissue uses steroid sulfatase to convert estrone sulphate back into active estrone and estradiol. So, high levels of these estrogens are additional strong risk factors for gyno when AAS and/or testosterone levels are low (which is often the case post-cycle).
+→ [[Aromatization#Post-cycle gynecomastia]]
 
 ### T:E2 (total testosterone to estradiol ratio)
 
@@ -289,5 +299,6 @@ Exogenous AAS produce side effects through a range of separate mechanisms, some 
 ## Connections
 
 - [[Anabolic Androgenic Steroids]]
+- [[Best AAS cycles]] — the stacks this monitoring applies to
 - [[AAS chemistry]]
 - [[Androgen Receptor Over-activation]]

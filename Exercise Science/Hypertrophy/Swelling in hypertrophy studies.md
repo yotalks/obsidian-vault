@@ -43,11 +43,9 @@ In a meta-regression of 67 studies (2,058 people), more weekly sets increased bo
 ## Connections
 **Builds on**
 - [[Muscle swelling]] — the pump during a workout, which is a different kind of swelling
+- [[Muscle swelling, damage, and inflammation]] — why this swelling is intracellular and tracks damage
 - [[Repeated bout effect]] — a previous bout cuts later damage and swelling
 - [[Training volume]] — more sets mean more damage, and so more swelling that can look like growth
 
 **Feeds into**
 - [[Training frequency and hypertrophy]] — what frequency research shows, read with swelling in mind
-
-**Builds on**
-- [[Muscle swelling, damage, and inflammation]] — why this swelling is intracellular and tracks damage

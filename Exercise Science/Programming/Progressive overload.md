@@ -36,6 +36,7 @@ Coordination improves first, in the first days and weeks. In 15 men doing maxima
 
 The ability to recruit high-threshold motor units also improves quickly, but only once coordination is good enough. After 4 weeks of isometric knee extension training, maximal force rose 20% in the trained leg and 8% in the untrained leg. Agonist muscle activity rose 26% in the trained leg, while antagonist coactivation fell in both legs.
 [Tillin 2011](https://pubmed.ncbi.nlm.nih.gov/21319165/)
+→ [[Cross-education]]
 
 Tendon stiffness, lateral force transmission and fiber length come next and likely plateau within a couple of months. After 9 weeks of heavy leg extensions in 42 young men, the quadriceps' strength per unit of muscle (specific tension) rose 17%, but single fiber tension didn't change and fiber type shifts didn't explain it, which points to better lateral force transmission.
 [Erskine 2011](https://pubmed.ncbi.nlm.nih.gov/20889606/)
@@ -86,3 +87,6 @@ Four weeks of intense knee extensor training raised the capillary-to-fiber ratio
 **Builds on**
 - [[Coordination adaptations and training#Adaptation traits|Improvements in coordination traits]] — coordination, the adaptation that improves first
 - [[Tendon adaptation]] — tendon stiffening, one of the adaptations that plateaus within a couple of months
+
+**Related**
+- [[Cross-education]] — only the three neural adaptations reach the untrained limb

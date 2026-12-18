@@ -77,6 +77,7 @@ We can likely increase our ability to recruit motor units by maximizing the leve
 - [[Increasing speed]] — recruiting high-threshold units raises average fiber speed
 - [[Sticking points in powerlifting]] — joint angle-specific recruitment is a tool for sticking points
 - [[Squat patterns]] — why being stable matters: it lets you reach full recruitment of the target muscle
+- [[Cross-education]] — recruitment gains show up in the untrained limb too
 - [[Individual differences in muscle growth]] — why prior activity that already grew the early high-threshold fibers slows later growth
 - [[EMG for exercise selection]] — why EMG, as a measure of recruitment, can show which muscle or exercise has the most growth potential
 - [[Flexing and co-contraction training]] — how much activation maximal co-contraction reaches

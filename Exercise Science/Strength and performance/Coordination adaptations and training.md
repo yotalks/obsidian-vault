@@ -85,4 +85,5 @@ Improvements in motor skills are greater when autonomy is present during a task 
 - [[Increasing motor unit recruitment]] — coordination and recruitment
 - [[Increasing speed]] — applying coordination to speed
 - [[Progressive overload]] — the timeline of strength gains
+- [[Cross-education]] — skill learned with one limb carries over to the other
 - [[Sticking points in powerlifting]] — applying practice and attentional focus

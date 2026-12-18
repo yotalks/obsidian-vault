@@ -48,3 +48,6 @@ Bilateral facilitation is the claim that bilateral exercise load or force is gre
 ![[Pasted image 20261115165433.png]]
 https://www.ovid.com/jnls/nsca-jscr/abstract/00124278-200711000-00050~a-kinetic-and-electromyographic-comparison-of-the-standing?redirectionsource=fulltextview
 
+
+## Connections
+- [[Cross-education]] — how training one limb carries over to the other

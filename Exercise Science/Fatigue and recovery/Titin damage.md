@@ -37,5 +37,6 @@ Based off this, we would predict that eccentric training workouts would preferen
 - [[Calcium ion-related fatigue]] — the calcium accumulation that activates calpains
 
 **Related**
+- [[Muscle swelling, damage, and inflammation]] — where the broken-down protein may go, and why fibers swell
 - [[Repeated bout effect]] — how damage falls after the first workout
 - [[Sarcomerogenesis]] — the adaptation that titin's passive tension drives

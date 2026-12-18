@@ -36,3 +36,4 @@ If the fiber membrane lets in more calcium than the cell can control, calcium ov
 - [[Life stress and recovery]] — why stress slows repair of muscle damage
 - [[Accumulating post-workout fatigue]] — why activating fibers again adds damage
 - [[Titin damage]] — calcium accumulation activates the calpains that degrade titin
+- [[Muscle swelling, damage, and inflammation]] — how membrane and protein damage lead to swelling days later

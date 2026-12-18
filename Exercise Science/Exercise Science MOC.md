@@ -47,7 +47,7 @@ Strength training physiology, laid out in the order the ideas build on each othe
 - [[Muscle swelling]] — the pump and tension
 - [[Swelling in hypertrophy studies]] — measurement timing and confounding
 - [[Metabolites and muscle swelling]] — where the pump comes from, and why metabolic stress doesn't explain growth
-- [[Muscle swelling, damage, and inflammation]] — the delayed swelling, where the water sits and why it's damage
+- [[Muscle swelling, damage, and inflammation]] — the delayed swelling, where the water sits, why it's damage and why it peaks late
 - [[Swelling as a measure of activation]] — using swelling to read which muscle an exercise works
 - [[Individual differences in muscle growth]] — sources of response variation
 - [[Hardgainers]] — telling a poor responder from a poor program
@@ -104,6 +104,7 @@ Strength training physiology, laid out in the order the ideas build on each othe
 ## 9. Skill, speed and leverage
 - [[Coordination adaptations and training]] — specificity, practice, attentional focus and autonomy
 - [[Bilateral force deficit]] — force in one- vs two-limb efforts and what training studies found
+- [[Cross-education]] — why training one limb strengthens the other, and which adaptations transfer
 - [[Increasing speed]] — coordination, recruitment and contraction speed
 - [[Fiber type shifts]] — calcium and slower fiber types
 - [[Strength training for team sports]] — fatigue, needs analysis and injury trade-offs

@@ -55,5 +55,6 @@ Sarcomerogenesis requires even less weekly stimulus to maintain. Maintenance of 
 - [[Age and adaptations]] — the 3-sets-a-week maintenance finding is used to argue older muscle isn't less sensitive
 - [[Training frequency and hypertrophy]] — maintenance data set how fast gains are lost between workouts
 - [[Hardgainers]] — why training a muscle once a week can leave a beginner with no growth
+- [[Cross-education]] — training one limb keeps the other's strength but not its size
 - [[Muscle memory]] — why muscle comes back faster than it was first built
 - [[Peaking for strength competitions]] — a peaking phase protects the adaptations that are lost fastest
