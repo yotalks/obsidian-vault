@@ -72,3 +72,12 @@ Another argument for degrees of value is that most people would accept killing a
 
 → [[Abortion position]]
 → [[Abortion Ethics]]
+
+## Connections
+**Builds on**
+- [[Metaethics]] — testing moral criteria for consistency across edge cases
+- [[Fetal sentience]] — when sentience emerges as an alternative criterion to personhood
+
+**Feeds into**
+- [[Abortion position]] — why the stance rests on sentience rather than personhood
+- [[Abortion Ethics]] — how personhood arguments compare with sentience-based frameworks

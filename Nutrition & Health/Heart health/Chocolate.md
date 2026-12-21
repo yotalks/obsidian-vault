@@ -2,6 +2,10 @@
 tags:
   - nutrition
   - nutrition/heart-health
+aliases:
+  - Cocoa
+  - Dark chocolate
+  - Flavanols
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line

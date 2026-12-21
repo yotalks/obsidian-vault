@@ -20,3 +20,11 @@ Like any definition, this is a convention for how to use the word rather than a 
 Given that food is, by its very definition, material that provides essential nutrients and energy to sustain bodily functions and growth, it follows that anything classified as food must be inherently health-promoting by its very nature.
 Food is commonly defined as any substance consumed by an organism for nutritional support, usually containing essential nutrients like carbohydrates, fats, proteins, vitamins or minerals.
 [Wikipedia: Food](https://en.wikipedia.org/wiki/Food)
+
+## Connections
+**Builds on**
+- [[Definitions]] — setting a clear comparative definition for what 'healthier' means
+
+**Feeds into**
+- [[Dietary Guidelines for Americans]] — why nutrient and substitution context matters more than food-processing labels
+- [[Saturated fat]] — health effects of a food depend directly on what replaces it

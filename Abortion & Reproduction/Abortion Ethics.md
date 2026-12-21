@@ -1,6 +1,9 @@
 ---
 tags:
   - abortion/ethics
+aliases:
+  - Abortion morality
+  - Ethics of abortion
 up: "[[Abortion & Reproduction MOC]]"
 ---
 > [!summary] Bottom line

@@ -1,6 +1,9 @@
 ---
 tags:
   - ethics/animals
+aliases:
+  - Field deaths
+  - Plant agriculture deaths
 up: "[[Animal Ethics MOC]]"
 ---
 > [!summary] Bottom line

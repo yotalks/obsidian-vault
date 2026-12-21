@@ -48,3 +48,11 @@ Plant proteins can need larger servings to provide the same leucine → [[Plant 
 ## Conclusion
 
 Protein distribution isn't limiting for MPS or hypertrophy. Having 3 meals with around 0.5g/kg bw of protein is most ideal. But hitting your daily protein target is most important.
+
+## Connections
+**Builds on**
+- [[Protein Intake]] — daily total protein matters far more than meal-to-meal spread
+- [[Plant vs animal protein]] — per-meal leucine and protein quality considerations across meals
+
+**Related**
+- [[Protein timing]] — another secondary timing factor overshadowed by total daily intake

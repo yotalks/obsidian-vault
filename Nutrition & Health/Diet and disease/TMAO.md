@@ -1,6 +1,8 @@
 ---
 tags:
   - nutrition
+aliases:
+  - Trimethylamine N-oxide
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line

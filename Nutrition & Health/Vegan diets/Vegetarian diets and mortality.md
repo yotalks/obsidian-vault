@@ -8,7 +8,7 @@ aliases:
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line
-> Vegetarians have about 25% less ischemic heart disease and slightly less cancer. Their lower all-cause mortality is less consistent: it shows up in Adventists, especially men, and in UK vegetarians who stuck to their diet, but not in a meta-analysis of cohorts or in UK vegetarians overall. More plant protein in place of animal protein, especially processed meat, is linked to lower mortality. Major dietetics bodies consider well-planned vegan diets healthy at every life stage, with a reliable B12 source.
+> Vegetarians have about 25% less ischemic heart disease and slightly less cancer. Their lower all-cause mortality is less consistent: it shows up in Adventists, especially men, and in UK vegetarians who stuck to their diet, but not in a meta-analysis of cohorts or in UK vegetarians overall. Where it does show up, it is in long-term adherents rather than early on, which is the opposite of a short-lived effect. More plant protein in place of animal protein, especially processed meat, is linked to lower mortality. Major dietetics bodies consider well-planned vegan diets healthy at every life stage, with a reliable B12 source.
 
 ## All-cause mortality
 
@@ -28,8 +28,12 @@ So vegan men had significantly lower mortality, but vegan women, and vegans over
 
 In a pooled UK cohort (60,310 people, including EPIC-Oxford), all-cause mortality before age 90 didn't differ between vegetarians and regular meat eaters (HR 1.02, 95% CI 0.94–1.10), and vegans didn't differ significantly either. Many of the meat eaters were friends and relatives of the vegetarians, and earlier EPIC-Oxford work found the cohort's overall death rate was only half that of the UK as a whole, so the meat eaters here aren't typical. The authors suggest UK vegetarians may also be motivated less by health than Adventist vegetarians are.
 
-For deaths before age 75, vegetarians and vegans had lower mortality only after excluding people known to have switched diet group during follow-up (HR 0.86, 95% CI 0.77–0.97). Without that exclusion there was no difference (0.97, 0.87–1.08).
+For deaths before age 75, vegetarians and vegans had lower mortality only after excluding people known to have switched diet group during follow-up (HR 0.86, 95% CI 0.77–0.97, from 2,155 deaths). Without that exclusion there was no difference (0.97, 0.87–1.08).
 [Appleby 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4691673/)
+
+That exclusion is possible because EPIC-Oxford reassessed diet at 5, 10 and 15 years, splitting each person's follow-up into phases by which questionnaires they returned. Most cohorts record diet once at recruitment and can't tell who stayed on it.
+
+It also bears on the idea that any benefit of a vegan diet is a short-lived effect of leaving a worse diet behind, before deficiencies catch up. If that were the explanation, the advantage should be largest early and should fade in long-term adherents. What the data show is the reverse: the lower mortality appears specifically in the people who stayed in one diet group across 15 years of repeated assessment, and disappears when switchers are mixed back in. Whether vegans on average start from a worse-than-usual diet isn't something these cohorts measured either way.
 
 ## Heart disease and cancer
 
@@ -39,7 +43,7 @@ A meta-analysis of 10 prospective cohorts found that vegetarians had:
 
 There was no significant difference in total cardiovascular and cerebrovascular disease, all-cause mortality, cancer mortality, or any specific cancer. Vegans had 15% lower total cancer incidence (RR 0.85, 95% CI 0.75–0.95), but only a few studies looked at vegans, and that was their only significant result.
 
-Cross-sectional studies in the same meta-analysis found vegetarians and vegans had lower BMI, total and [[Glossary#LDL|LDL]] cholesterol, and glucose.
+The 86 cross-sectional studies in the same meta-analysis found vegetarians and vegans had lower BMI, total and [[Glossary#LDL|LDL]] cholesterol, and glucose.
 [Dinu 2017](https://pubmed.ncbi.nlm.nih.gov/26853923/)
 
 ## Plant vs animal protein

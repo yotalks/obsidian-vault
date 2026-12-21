@@ -1,6 +1,9 @@
 ---
 tags:
   - exercise/supplements
+aliases:
+  - AAS acne
+  - AAS hair loss
 up: "[[Anabolic Androgenic Steroids]]"
 ---
 

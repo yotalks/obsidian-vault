@@ -1,6 +1,9 @@
 ---
 tags:
   - exercise/supplements
+aliases:
+  - Hepatotoxicity
+  - Oral steroids liver
 up: "[[Anabolic Androgenic Steroids]]"
 ---
 > [!summary] Bottom line

@@ -2,6 +2,8 @@
 tags:
   - exercise/hypertrophy
   - exercise/programming
+aliases:
+  - Training frequency
 up: "[[Exercise Science MOC]]"
 ---
 > [!summary] Bottom line

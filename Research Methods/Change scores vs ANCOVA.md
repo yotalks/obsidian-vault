@@ -43,3 +43,10 @@ Change scores are often used to account for chance imbalances at baseline, but t
 
 A common objection is that ANCOVA is biased if the groups differ at baseline, which would rule it out for observational studies. But groups don't need to be equal at baseline, even on average, for ANCOVA to give unbiased treatment effects. And while there are situations where ANCOVA is biased, it's very hard to find any where the simple change score analysis would then be unbiased and could be interpreted causally. This debate is related to Lord's paradox.
 [Senn 2006](https://pubmed.ncbi.nlm.nih.gov/16921578/)
+
+## Connections
+**Builds on**
+- [[Sample size and power]] — higher precision from ANCOVA directly increases statistical power
+
+**Feeds into**
+- [[Adjusting for confounders]] — adjusting for baseline measurements via regression

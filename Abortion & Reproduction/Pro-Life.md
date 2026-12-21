@@ -1,6 +1,9 @@
 ---
 tags:
   - abortion/ethics
+aliases:
+  - Pro-life arguments
+  - Anti-abortion
 up: "[[Abortion & Reproduction MOC]]"
 ---
 > [!summary] Bottom line

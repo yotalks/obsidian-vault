@@ -1,6 +1,8 @@
 ---
 tags:
   - exercise/fatigue
+aliases:
+  - ATP depletion
 up: "[[Exercise Science MOC]]"
 ---
 > [!summary] Bottom line

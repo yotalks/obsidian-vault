@@ -70,3 +70,11 @@ Raising triglycerides directly has a similar effect. In 7 young, healthy men, in
 
 In 7 healthy middle-aged men with cholesterol levels considered desirable, simvastatin 10 mg raised FMD from 5.0% to 10.5% after 2 weeks and 15.7% after 12 weeks as cholesterol fell from 200 to 153 mg/dL. Both returned to baseline 12 weeks after stopping.
 [Vogel 1996](https://pubmed.ncbi.nlm.nih.gov/8540454/)
+
+## Connections
+**Builds on**
+- [[LDL and heart disease]] — distinguishing acute surrogate markers like FMD from causal atherosclerosis drivers
+- [[Evidence hierarchy]] — why surrogate-marker changes don't automatically translate to clinical events
+
+**Related**
+- [[Plant based diet CVD reversal]] — vascular outcomes in plant-based heart-disease interventions

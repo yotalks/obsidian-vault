@@ -115,3 +115,12 @@ So pain being a product of evolution doesn't show it ought not to exist. Evoluti
 ### Unnecessary doesn't mean bad
 
 "Unnecessary pain is unnecessary" is true by definition, but it isn't an argument. Plenty of things are unnecessary without being bad, like lifting a pen or an asteroid hitting a lifeless planet. Whether something is necessary is a separate question from whether it's good or bad, so calling pain unnecessary doesn't show it's wrong.
+
+## Connections
+**Builds on**
+- [[Axioms and justification]] — why every system of reasoning bottoms out in foundational axioms
+
+**Feeds into**
+- [[Animal Rights]] — bootstrapping a moral axiom and testing consistency via Name the Trait
+- [[Personhood and abortion]] — applying consistency tests to moral criteria
+- [[Propofol]] — applying ethical frameworks to real-world trade-offs

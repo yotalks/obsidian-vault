@@ -2,6 +2,8 @@
 tags:
   - exercise/fatigue
   - exercise/supplements
+aliases:
+  - Carb mouth rinse
 up: "[[Exercise Science MOC]]"
 ---
 > [!summary] Bottom line

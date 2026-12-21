@@ -2,6 +2,10 @@
 tags:
   - nutrition
   - nutrition/weight-loss
+aliases:
+  - Keto
+  - Ketogenic diet
+  - Low carb
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line

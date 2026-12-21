@@ -1,6 +1,9 @@
 ---
 tags:
   - philosophy/religion
+aliases:
+  - Fine-tuning argument
+  - Teleological argument
 up: "[[Philosophy & Science MOC]]"
 ---
 > [!summary] Bottom line
@@ -40,3 +43,11 @@ Naturalism can be made specific in the same way: naturalism plus a long-lived un
 The theist's reply is that this is ad hoc, like adding to naturalism that the Gospel of John is written on every atom. But being more specific isn't the same as being ad hoc. So the argument needs a further premise: that the specific theism is less ad hoc than the specific naturalism, or that moving from theism to classical theism costs less than moving from naturalism to planets. Classical theism could itself be very improbable given bare theism. If those priors can't be compared, the argument stalls at that point, and it won't move a naturalist.
 [Fine-tuning debate, specificity](https://www.youtube.com/watch?v=4_WKVcFJWq4)
 → [[Naturalism]]
+
+## Connections
+**Builds on**
+- [[Naturalism]] — evaluating fine-tuning as an argument against naturalism
+
+**Related**
+- [[Kalam and the B theory of time]] — another major cosmological argument for theism
+- [[Agnosticism and deism]] — what design arguments would or wouldn't establish about a creator

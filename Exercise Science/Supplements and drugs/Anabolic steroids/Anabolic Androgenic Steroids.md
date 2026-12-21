@@ -2,6 +2,10 @@
 tags:
   - exercise/supplements
   - exercise/hypertrophy
+aliases:
+  - AAS
+  - Steroids
+  - PEDs
 up: "[[Exercise Science MOC]]"
 ---
 > [!summary] Bottom line
@@ -71,6 +75,9 @@ Two trials ran the same design: 20 weeks of weekly testosterone enanthate at 25,
 [Bhasin 2001](https://pubmed.ncbi.nlm.nih.gov/11701431/) · [Bhasin 2005](https://pubmed.ncbi.nlm.nih.gov/15562020/)
 
 The low arms were below replacement. The GnRH agonist shut down endogenous production, so at 25 and 50 mg the men sat at or under their own baseline and fat-free mass fell or barely moved. The bottom of this curve is a suppressed state rather than an untreated one, which is why a percentage of maximum has no natural zero to count from.
+
+Controlled human dose-response trials stop at 600 mg a week, so estimating an upper plateau (such as 1,500 mg/week) or a "50% of maximum" dose (around 250 mg/week) relies on extrapolation past the data. A logarithmic fit has no natural plateau and depends on both the assumed cap and baseline (e.g., on young DEXA FFM, 250 mg/week is ~53% of a 1,500 mg/week log projection measured from `0 kg`, but ~40% measured above a 75 mg/week replacement baseline), while a saturating Emax curve yields half-maximum doses ranging roughly from ~185 to 625 mg/week above 75 mg depending on cohort and measurement method. Twenty-week untrained fat-free mass also includes fluid retention, whereas biopsy fiber CSA in the same young cohort only rose significantly at 300 and 600 mg/week for type I fibers and 600 mg/week for type II fibers.
+[Bhasin 2001](https://pubmed.ncbi.nlm.nih.gov/11701431/) · [Sinha-Hikim 2002](https://pubmed.ncbi.nlm.nih.gov/12067856/)
 
 Older men responded as much as young men. After adjusting for testosterone levels there was no age effect on the change in fat-free mass, by DEXA or by underwater weighing. In those older men, 125 mg a week gave 4.2 kg of fat-free mass and 28 kg of leg press strength at high-normal testosterone levels with few adverse events, which the authors called the best trade-off between anabolic effects and adverse events. Three older men on 300 mg were discontinued: one for hematocrit above 54%, one for hematocrit above 54% with leg edema, and one for hematocrit above 54% with PSA above 4 ng/ml.
 [Bhasin 2005](https://pubmed.ncbi.nlm.nih.gov/15562020/)

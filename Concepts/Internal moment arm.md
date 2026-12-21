@@ -2,6 +2,9 @@
 tags:
   - concept
   - exercise/performance
+aliases:
+  - Moment arm
+  - Leverage
 up: "[[Glossary]]"
 ---
 The perpendicular distance from a muscle's line of pull to the joint's center of rotation (IMAL). A longer internal moment arm gives more joint torque for the same muscle force. The external moment arm (EMAL) is the same distance for the load; long EMALs create sticking points.

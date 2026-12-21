@@ -1,6 +1,9 @@
 ---
 tags:
   - abortion/policy
+aliases:
+  - Abortion bans
+  - Abortion restrictions
 up: "[[Abortion & Reproduction MOC]]"
 ---
 > [!summary] Bottom line
@@ -21,3 +24,9 @@ Texas’s SB8 abortion restriction was associated with an estimated 9,799 additi
 
 Levine and Staiger’s Eastern European analysis found that moderate restrictions were associated with approximately 25% fewer abortions and 10% fewer pregnancies, with little change in births. Severe restrictions were associated with 9–17% higher birth rates, although this finding lost statistical significance when country-specific trends were included. Fewer abortions therefore did not always translate into more births.
 [Levine 2004](https://doi.org/10.1086/380475)
+
+## Connections
+**Related**
+- [[Abortion position]] — how pragmatic effects of bans interact with the moral stance on abortion
+- [[Abortion Ethics]] — moral framework alongside the real-world impact of legal restrictions
+- [[Emergency contraception]] — how access to emergency contraception fits into reducing unwanted pregnancies

@@ -52,3 +52,12 @@ Results were slightly different when Alzheimer's, cognitive decline, and general
 All in all, it doesn't seem like LA, PUFA, or vegetable fat is associated with increased risk of Alzheimer's disease, cognitive decline, or dementia in humans. This is consistent with previous meta analyses looking at these relationships. When all endpoints are pooled together, vegetable fat seems to be associated with reduced risk of total dementia.
 [Cao 2019](https://pubmed.ncbi.nlm.nih.gov/31062836/)
 [Ruan 2018](https://pubmed.ncbi.nlm.nih.gov/29701155/)
+
+## Connections
+**Builds on**
+- [[Seed oils]] — overview of seed oils, linoleic acid, and chronic disease claims
+- [[Adjusting for confounders]] — why unadjusted dietary associations can mislead
+
+**Related**
+- [[Seed oils and inflammation]] — mechanistic claims often invoked for neurodegenerative disease
+- [[Seed oils and lipid peroxidation]] — oxidative-stress claims around PUFA and brain health

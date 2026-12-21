@@ -2,6 +2,11 @@
 tags:
   - nutrition
   - nutrition/heart-health
+aliases:
+  - SFA
+  - SFAs
+  - Butter
+  - Coconut oil
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line

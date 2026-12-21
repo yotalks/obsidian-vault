@@ -2,6 +2,8 @@
 tags:
   - nutrition
   - nutrition/heart-health
+aliases:
+  - Eggs and cholesterol
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line

@@ -2,6 +2,9 @@
 tags:
   - concept
   - exercise/fatigue
+aliases:
+  - CNS fatigue
+  - Central fatigue
 up: "[[Glossary]]"
 ---
 A drop in the motor command the brain sends to muscles, which lowers how many motor units can be recruited during a maximal effort. In these notes it is driven by discomforting sensations — effort perception, breathlessness, burning from metabolites, pain — which the brain limits by reducing drive.

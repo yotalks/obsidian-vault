@@ -9,7 +9,7 @@ aliases:
 up: "[[Research Methods MOC]]"
 ---
 > [!summary] Bottom line
-> A risk ratio compares probabilities, an odds ratio compares odds, and a risk difference subtracts the probabilities. When the outcome is rare (under about 10% in the reference group), the odds ratio is close to the risk ratio. When it's common, the odds ratio exaggerates the effect, so it shouldn't be read as a risk ratio. Odds ratios are everywhere because logistic regression produces them and case-control studies can't produce anything else.
+> A risk ratio compares probabilities, an odds ratio compares odds, and a risk difference subtracts the probabilities. When the outcome is rare (under about 10% in the reference group), the odds ratio is close to the risk ratio. When it's common, the odds ratio exaggerates the effect, so it shouldn't be read as a risk ratio. Odds ratios are everywhere because logistic regression produces them and case-control studies can't produce anything else. A relative risk below 2 isn't by itself a reason to dismiss a finding: on a common outcome it can mean a large absolute change, and where the baseline risk is over 50% a relative risk of 2 is arithmetically impossible.
 
 ## Three ways to compare risk
 
@@ -33,6 +33,20 @@ If 50% of heavy drinkers and 25% of non-drinkers have hypertension, the risk rat
 
 For example, in a case-control study of 58 women who'd had a heart attack and 58 matched controls, 23 cases and 11 controls had used oral contraceptives. The odds ratio is (23 × 47) / (11 × 35) = 2.8: the odds of heart attack were 2.8 times higher in women who'd used the pill. The risk ratio can't be calculated because the study fixed how many heart attacks there were.
 
+## The "relative risk under 2" rule
+
+A rule of thumb sometimes quoted from a 1994 NEJM editorial holds that a relative risk below 2 is too weak to take seriously. It fails in three separate ways.
+
+**Relative and absolute risk come apart in both directions.** A relative risk of 10 on a rare outcome can still leave the absolute risk around 1%. A relative risk of 1.15 on a common one can move it several percentage points. The lifetime probability of developing cancer is roughly 40%, so a relative risk of 1.15 across all cancers raises it to about 46%, a 6 point absolute increase. The smaller relative risk is doing more work in absolute terms than the larger one.
+[American Cancer Society](https://www.cancer.org/cancer/risk-prevention/understanding-cancer-risk/lifetime-probability-of-developing-or-dying-from-cancer.html)
+
+**A relative risk has a ceiling set by the baseline rate.** The highest possible value is 1 divided by the unexposed risk, because risk can't exceed 1. At a baseline of 40% nothing can produce a relative risk above 2.5, and at a baseline over 50% nothing can reach 2 at all, however completely the exposure causes the disease. A threshold of 2 is unsatisfiable for common outcomes, which is most of the outcomes people care about.
+
+**It isn't the standard in practice.** NEJM published a new association at a relative risk of about 1.2 in 2017, for hormonal contraception and breast cancer.
+[Mørch 2017](https://www.nejm.org/doi/full/10.1056/NEJMoa1700732)
+
+The rule had a real purpose, which is that small relative risks are easier for confounding and bias to manufacture → [[Adjusting for confounders]]. That's an argument for scrutinising them, not a numerical cutoff.
+
 ## When odds ratios mislead
 
 When an outcome is common, odds ratios greatly exaggerate the effect. In one cross-sectional study, insomniacs sleeping under 5 hours had an odds ratio for hypertension of 5.12, reported as a "500% higher risk". But about 25% of the reference group had hypertension, so a risk 5 times higher would be 125%, which is impossible. Converted, the risk ratio is about 2.5. In another, heavy smokers had an odds ratio of 3.92 for prominent wrinkles, but 45% of non-smokers had them, so the risk ratio was only about 1.7.
@@ -44,3 +58,11 @@ Ways to catch this:
 - **Convert it:** RR ≈ OR / [(1 − p) + (p × OR)], where p is the risk in the reference group. This gives a rough estimate of the adjusted risk ratio.
 
 [Zhang 1998](https://pubmed.ncbi.nlm.nih.gov/9832001/)
+
+## Connections
+**Builds on**
+- [[Observational study designs]] — which study designs yield odds ratios vs. risk ratios
+- [[Adjusting for confounders]] — logistic regression outputs odds ratios that diverge from risk ratios for common outcomes
+
+**Related**
+- [[Diagnostic test accuracy]] — related probability and odds concepts in clinical testing

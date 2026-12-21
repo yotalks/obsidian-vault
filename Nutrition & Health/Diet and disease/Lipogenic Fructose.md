@@ -1,6 +1,10 @@
 ---
 tags:
   - nutrition
+aliases:
+  - Fructose
+  - NAFLD
+  - Fatty liver and fructose
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line
@@ -30,3 +34,8 @@ When NAFLD subjects lose weight, their NAFLD improves or goes away, regardless o
 
 > [!note] My take
 > But what begs the question is that in the overfeeding study where they saw fructose consumption only increases liver fat by 27%, where did the baseline liver fat come from, if not fructose? Dietary fat, as it's the most lipogenic energy substrate to the liver. So to maximally reduce liver fat, one would likely have to restrict dietary fat over all other macros.
+
+## Connections
+**Related**
+- [[Seed oils and fatty liver]] — evaluating other claimed dietary drivers of NAFLD against total calorie surplus
+- [[Low-carb diets]] — weight loss drives fatty liver improvement regardless of carbohydrate share

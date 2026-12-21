@@ -2,6 +2,11 @@
 tags:
   - nutrition
   - nutrition/heart-health
+aliases:
+  - Linoleic acid
+  - Vegetable oils
+  - Omega-6
+  - PUFA
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line

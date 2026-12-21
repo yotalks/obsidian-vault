@@ -1,6 +1,10 @@
 ---
 tags:
   - exercise/supplements
+aliases:
+  - Estradiol
+  - Gynecomastia
+  - E2
 up: "[[Anabolic Androgenic Steroids]]"
 ---
 

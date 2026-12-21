@@ -30,3 +30,8 @@ Nominal and ordinal variables are categorical (qualitative). Interval and ratio 
 
 If the difference between consecutive values is always the same, the variable is interval or ratio. Which one depends on whether ratios stay the same when you convert to another scale, which happens only if zero means the absence of the thing measured.
 [Peter Statistics: measurement levels](https://peterstatistics.com/Ultimate/Session1/S01E036-MeasLvls/S01E036-MeasLevels.html)
+
+## Connections
+**Feeds into**
+- [[Probability distributions]] — variable measurement type determines which distributions and tests apply
+- [[Mean difference vs standardized mean difference]] — choosing summary metrics based on whether scales share units

@@ -2,6 +2,9 @@
 tags:
   - exercise/neural
   - exercise/hypertrophy
+aliases:
+  - Motor unit recruitment
+  - Henneman size principle
 up: "[[Exercise Science MOC]]"
 ---
 > [!summary] Bottom line

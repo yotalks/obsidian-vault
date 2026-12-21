@@ -32,3 +32,11 @@ There is a period of time from around 3-4 hours before and after your workout wh
 ## Conclusion
 
 All in all, it seems merely hitting total target for protein in a day is far more important than timing protein.
+
+## Connections
+**Builds on**
+- [[Protein Intake]] — adjusting for total daily protein removes the apparent timing advantage
+- [[Adjusting for confounders]] — classic example of total protein confounding an unadjusted timing effect
+
+**Related**
+- [[Protein Distribution]] — spreading protein across the day vs. the post-workout window

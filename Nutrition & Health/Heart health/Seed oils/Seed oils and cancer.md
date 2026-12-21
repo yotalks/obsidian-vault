@@ -1,6 +1,8 @@
 ---
 tags:
   - nutrition
+aliases:
+  - Linoleic acid and cancer
 up: "[[Seed oils]]"
 ---
 > [!summary] Bottom line

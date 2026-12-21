@@ -1,6 +1,9 @@
 ---
 tags:
   - abortion/ethics
+aliases:
+  - Pro-sentience
+  - Abortion stance
 up: "[[Abortion & Reproduction MOC]]"
 ---
 > [!summary] Bottom line

@@ -1,6 +1,8 @@
 ---
 tags:
   - exercise/supplements
+aliases:
+  - Steroid inflammation
 up: "[[Anabolic Androgenic Steroids]]"
 ---
 

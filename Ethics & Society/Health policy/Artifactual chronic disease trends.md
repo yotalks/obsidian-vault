@@ -1,6 +1,9 @@
 ---
 tags:
   - society/health-policy
+aliases:
+  - Diagnostic inflation
+  - Chronic disease overdiagnosis
 up: "[[Ethics & Society MOC]]"
 ---
 > [!summary] Bottom line

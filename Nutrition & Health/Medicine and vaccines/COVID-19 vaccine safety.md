@@ -55,3 +55,12 @@ In women undergoing egg retrieval, antibodies from both infection (n = 9) and th
 [Bentov 2021](https://www.medrxiv.org/content/10.1101/2021.04.09.21255195v1.full.pdf)
 
 Both were small preprints at the time.
+
+## Connections
+**Builds on**
+- [[COVID-19 vaccine trials]] — randomized trial safety and efficacy baseline
+- [[Vaccine safety]] — general framework for reading pharmacovigilance and VAERS data
+
+**Related**
+- [[Vaccine spike protein]] — evaluating mechanistic claims about vaccine-expressed spike protein
+- [[COVID and erectile dysfunction]] — direct health risks of COVID-19 infection

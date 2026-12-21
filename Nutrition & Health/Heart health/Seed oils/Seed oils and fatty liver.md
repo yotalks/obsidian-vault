@@ -56,3 +56,12 @@ When 39 young, normal-weight adults were overfed muffins made with either sunflo
 - In 55 NAFLD patients and 88 healthy controls, the clearest difference was that patients ate more calories. Relative fat, carbohydrate and fructose intake didn't differ, and cutting calories after dietary advice improved liver enzymes. [Wehmeyer 2016](https://pubmed.ncbi.nlm.nih.gov/27281105/)
 
 So the observational data link liver fat to saturated fat and excess calories, not to PUFA. There's no clear evidence that LA uniquely causes fatty liver.
+
+## Connections
+**Builds on**
+- [[Seed oils]] — parent overview of linoleic acid health claims
+- [[Saturated fat]] — isocaloric trials show saturated fat raises liver fat more than PUFA
+
+**Related**
+- [[Lipogenic Fructose]] — calorie surplus and excess weight are the primary drivers of NAFLD
+- [[Seed oils and diabetes]] — parallel cardiometabolic findings for linoleic acid

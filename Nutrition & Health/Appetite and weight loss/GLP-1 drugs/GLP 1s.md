@@ -2,6 +2,13 @@
 tags:
   - nutrition/weight-loss
   - health/drugs
+aliases:
+  - GLP-1
+  - GLP-1 agonists
+  - Ozempic
+  - Wegovy
+  - Semaglutide
+  - Tirzepatide
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line

@@ -1,6 +1,8 @@
 ---
 tags:
   - society/health-policy
+aliases:
+  - American life expectancy
 up: "[[Ethics & Society MOC]]"
 ---
 > [!summary] Bottom line
@@ -29,6 +31,20 @@ Against the average of the comparison countries in 2016, the biggest contributor
 The US does slightly better on suicide (−0.10 years for men, −0.05 for women), screenable/treatable cancers (−0.10 and −0.06) and lung cancer in men (−0.04).
 ![[US life expectancy shortfall by cause table.png]]
 [Ho 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9154274/)
+
+## Compared with the UK
+
+In 2023, life expectancy was 78.6 years in the US and 81.3 years in England and Wales, a gap of 2.7 years (3.4 for men, 1.9 for women). Forty years earlier, the two countries were level. Four preventable causes of death account for the whole gap:
+
+| Cause | Share of the gap | US death rate | England and Wales |
+|---|---|---|---|
+| Cardiovascular disease | 57% | 240.0 | 173.5 |
+| Drug overdose | 32% | 31.6 | 9.3 |
+| Firearm homicide and suicide | 20% | 13.3 | 0.1 |
+| Motor vehicle crashes | 17% | 13.3 | 2.2 |
+
+Rates are age-adjusted deaths per 100,000 in 2023. The shares add to more than 100% because cancer runs the other way: Americans are less likely to die of cancer (147.2 vs 186.1), which shrinks the gap by 26%. That may reflect earlier diagnosis or better treatment in the US, or people dying of cardiovascular disease before cancer is diagnosed. COVID made less than 1% of the difference by 2023.
+[Johns Hopkins 2024](https://americanhealth.jhu.edu/sites/default/files/2025-02/2024%20Life%20Expectancy%20Report.pdf)
 
 ## Why it's getting worse
 

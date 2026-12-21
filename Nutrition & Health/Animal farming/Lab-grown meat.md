@@ -84,3 +84,11 @@ It's already been sold:
 
 [Cultured meat (Wikipedia)](https://en.wikipedia.org/wiki/Cultured_meat)
 → [[Vegan diets]]
+
+## Connections
+**Builds on**
+- [[Livestock and climate change]] — environmental burden of conventional animal agriculture that cultivated meat can cut
+
+**Related**
+- [[Vegan diets]] — dietary shifts alongside technological replacement of slaughter
+- [[Impossible Beef]] — plant-based meat alternatives aiming for the same market substitution

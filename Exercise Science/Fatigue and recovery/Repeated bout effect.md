@@ -2,6 +2,9 @@
 tags:
   - exercise/fatigue
   - exercise/recovery
+aliases:
+  - RBE
+  - DOMS adaptation
 up: "[[Exercise Science MOC]]"
 ---
 > [!summary] Bottom line

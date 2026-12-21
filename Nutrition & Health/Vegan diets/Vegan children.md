@@ -18,6 +18,13 @@ up: "[[Nutrition & Health MOC]]"
 
 **British vegan children.** Children born to vegan mothers, breastfed for at least 6 months and raised vegan, mostly grew and developed normally, but tended to be smaller and lighter than population standards. Energy, calcium and vitamin D intakes were usually below recommendations, and a few had low riboflavin and B12, though most parents knew to supplement B12.
 [Sanders 1988](https://pubmed.ncbi.nlm.nih.gov/3414589/)
+That study was longitudinal, following children born to vegan mothers from birth, so it covers the whole sequence of vegan pregnancy, vegan breastfeeding and a vegan childhood rather than children who switched later. Its conclusion was that a vegan diet can support normal growth and development provided sufficient care is taken.
+
+On blood, a separate study of vegans found blood counts and films normal in every participant, with no haemoglobin below the lower limit of normal. Male vegans had slightly lower red cell counts and higher mean corpuscular volume than controls, within the normal range, whether or not they took B12. That was in adults rather than children.
+[Sanders 1978](https://pubmed.ncbi.nlm.nih.gov/667007/)
+
+A later review by the same author put the overall picture as general health and development being normal with subtle differences, the main risks being iron deficiency, B12 deficiency, rickets, and a diet bulky enough to limit energy intake in the first few years. Impaired psychomotor development has been reported in macrobiotic infants, a stricter diet than veganism, and wasn't permanent: follow-up found higher than average IQs in the older macrobiotic children.
+[Sanders 1995](https://pubmed.ncbi.nlm.nih.gov/7610022/)
 
 **Lacto-ovo vegetarians.** Among 1,765 children aged 7–18 in Southern California, Seventh-day Adventist vegetarians (meat less than once a week) were taller than their meat-eating classmates, by 2.5 cm for boys and 2.0 cm for girls. This held after adjusting for other foods, and for parental height and socioeconomic status in a subsample.
 [Sabaté 1991](https://pubmed.ncbi.nlm.nih.gov/1855500/)
@@ -120,3 +127,12 @@ No child had severe anemia. Moderate iron-deficiency anemia affected 0% of omniv
 Vegans who took neither supplements nor fortified foods had much lower B12 (−217.6 pmol/L) and 50% higher homocysteine than omnivores. But vegetarians eating B12-fortified foods, and vegetarians and vegans using both supplements and fortified foods, didn't differ from omnivores in B12, homocysteine or red cell size. Nearly a third of the vegetarian and vegan children got neither.
 ![[Desmond 2021 B12 by supplementation table.png]]
 [Desmond 2021](https://pubmed.ncbi.nlm.nih.gov/33740036/)
+
+## Connections
+**Builds on**
+- [[Vegan diets]] — key nutrients (B12, calcium, vitamin D, iron) that determine outcomes on vegan diets
+- [[Multiple comparisons]] — interpreting many anthropometric and biomarker comparisons in a single cohort
+
+**Related**
+- [[Vegan diets and fractures]] — bone mineral content and fracture risk across the lifespan
+- [[Height and lifespan]] — health context around modest differences in stature

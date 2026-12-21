@@ -2,6 +2,9 @@
 tags:
   - ethics/animals
   - health/vaccines
+aliases:
+  - Are vaccines vegan
+  - COVID vaccine veganism
 up: "[[Animal Ethics MOC]]"
 ---
 > [!summary] Bottom line
@@ -75,3 +78,13 @@ If one was vegan for utilitarian or threshold deontic views, it's very easy to m
 - [[Animal Rights]]
 - [[Vaccine safety]]
 - [[COVID-19 vaccine trials]]
+
+## Connections
+**Builds on**
+- [[Animal Rights]] — how rights and threshold deontology apply when human lives are at stake
+- [[COVID-19 vaccine trials]] — efficacy and safety data behind the human benefit estimate
+- [[Vaccine safety]] — risk-benefit profile of vaccination
+
+**Related**
+- [[Propofol]] — parallel medical cost-benefit analysis for a drug containing an animal-derived ingredient
+- [[Hypocrisy arguments against veganism]] — why using necessary medicine doesn't undercut vegan ethics

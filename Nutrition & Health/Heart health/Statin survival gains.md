@@ -33,3 +33,11 @@ Any treatment that prevents events in a minority will look small when spread ove
 [Kristensen 2015](https://pubmed.ncbi.nlm.nih.gov/26408281/)
 
 → [[LDL and heart disease]]
+
+## Connections
+**Builds on**
+- [[LDL and heart disease]] — cumulative lifetime LDL exposure explains why short trial horizons understate long-term benefit
+
+**Related**
+- [[Mendelian randomization and atherosclerosis]] — lifelong lower LDL produces far larger risk reductions than short-term trials
+- [[Coronary plaque regression]] — how intensive LDL lowering affects existing atherosclerotic plaque

@@ -1,6 +1,9 @@
 ---
 tags:
   - nutrition
+aliases:
+  - Animal agriculture emissions
+  - Meat and climate change
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line
@@ -49,3 +52,12 @@ Grass-fed beef has a larger carbon footprint than conventional beef; see [[Grass
 
 Humans now weigh about 10 times as much as all wild mammals combined, and livestock, mostly cattle and pigs, outweigh wild mammals by even more.
 [Bar-On 2018](http://www.pnas.org/content/115/25/6506)
+
+## Connections
+**Feeds into**
+- [[Lab-grown meat]] — climate motivation for replacing conventional livestock production
+- [[Grass fed beef]] — why pasture-raised beef has even higher land and emissions footprints per unit of food
+
+**Related**
+- [[Cropland and food supply]] — land-use efficiency of plant foods vs. livestock
+- [[Climate data]] — broader climate-change evidence base

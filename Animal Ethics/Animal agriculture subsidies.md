@@ -1,6 +1,10 @@
 ---
 tags:
   - ethics/animals
+aliases:
+  - Livestock subsidies
+  - Farm subsidies
+  - Dairy subsidies
 up: "[[Animal Ethics MOC]]"
 ---
 > [!summary] Bottom line
@@ -26,3 +30,11 @@ DMC isn't a pure subsidy, since farmers have to buy in by paying premiums. It's 
 
 US dairy subsidies totaled $6.4 billion from 1995 to 2020:
 ![[Dairy subsidies by year (EWG).png]]
+
+## Connections
+**Feeds into**
+- [[Inefficacy objection to veganism]] — rebuts the claim that subsidies neutralize individual boycotts of animal products
+
+**Related**
+- [[Dairy]] — dairy price-support programs are the main exception among US livestock subsidies
+- [[Livestock and climate change]] — economic and environmental context of US animal agriculture

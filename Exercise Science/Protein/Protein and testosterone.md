@@ -42,3 +42,11 @@ Extreme cutting has a clearer effect. In 19 amateur wrestlers, testosterone was 
 
 → [[Protein Intake]]
 → [[Dieting and hypertrophy]]
+
+## Connections
+**Builds on**
+- [[Protein Intake]] — normal hypertrophy protein targets sit well below the ~3.4 g/kg/day threshold
+
+**Related**
+- [[Dieting and hypertrophy]] — calorie deficits suppress testosterone much more reliably than high protein intake
+- [[Endocrine dysfunction]] — hormonal effects on total vs. free testosterone

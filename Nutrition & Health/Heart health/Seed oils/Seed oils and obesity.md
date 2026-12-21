@@ -2,6 +2,8 @@
 tags:
   - nutrition
   - nutrition/weight-loss
+aliases:
+  - Linoleic acid and obesity
 up: "[[Seed oils]]"
 ---
 > [!summary] Bottom line
@@ -81,3 +83,12 @@ The same results were seen in this study, only this time different dietary fats 
 [DeLany 2000](https://pubmed.ncbi.nlm.nih.gov/11010930/)
 
 Seed oils don't seem to make you fat, and even if they did, it doesn't seem their effects on thermogenesis and EE are likely to mediate that. Seed oils seem to potentially have the opposite effect.
+
+## Connections
+**Builds on**
+- [[Seed oils]] — parent overview of linoleic acid claims
+- [[Evidence hierarchy]] — why human trials outweigh mouse 2-AG appetite mechanisms
+
+**Related**
+- [[Seed oils and diabetes]] — linoleic acid and metabolic health in human studies
+- [[Satiation]] — actual drivers of appetite and energy intake

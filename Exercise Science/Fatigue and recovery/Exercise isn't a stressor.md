@@ -28,3 +28,11 @@ If exercise were a stressor, we'd be wise to avoid it during stressful times so 
 So calling exercise a stressor isn't just wrong but counterproductive: there's no reason to skip workouts during stressful periods for fear of adding to your stress load.
 
 Life stress does still slow recovery from workouts → [[Life stress and recovery]].
+
+## Connections
+**Feeds into**
+- [[Life stress and recovery]] — why genuine psychological stressors impair training recovery differently from voluntary workouts
+
+**Related**
+- [[Glucocorticoids]] — hormonal stress response distinguishing uncontrollable stressors from planned exercise
+- [[Overtraining and overreaching]] — how chronic life stress compounds training fatigue

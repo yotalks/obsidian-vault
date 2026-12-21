@@ -29,6 +29,9 @@ Fiber size is limited by oxidative capacity. A fiber always needs to keep some A
 As a fiber grows, its volume rises faster than its surface area, so at some diameter ATP demand would outstrip supply. Fibers tend to stop growing at that diameter, since growing further would risk running out of ATP and dying. Slow twitch fibers use oxygen faster, so they hit this limit at a smaller diameter. Across animals from mice to elephants, fiber diameter closely tracks oxidative capacity.
 [van der Laarse 1998](https://brill.com/view/journals/njz/48/3/article-p213_2.xml)
 
+At the protein-turnover level, high-oxidative fibers remain smaller despite having a higher baseline capacity for protein synthesis (more myonuclei and ribosomes) through three mechanisms: AMPK activation during energy stress and mitochondrial biogenesis inhibits mTORC1 signaling, local cellular hypoxia induces REDD1 to further suppress mTORC1, and high-oxidative fibers express higher levels of E3 ubiquitin ligases (such as MuRF1 and Atrogin-1/MAFbx) and proteasome-mediated protein degradation, balancing synthesis and breakdown at a smaller diameter. Much of this signaling detail comes from animal and cell models, and the exact relative contribution of each pathway in human fibers remains incompletely mapped.
+[van Wessel 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC2957584/)
+
 ### Fiber type runs across the whole body
 
 People who have mostly slow fibers in one muscle tend to have mostly slow fibers in others too (median correlation 0.42 across muscles). So a slow-twitch-dominant lifter can grow more slowly across the whole body, not just in one muscle.

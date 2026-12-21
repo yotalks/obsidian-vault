@@ -13,7 +13,7 @@ aliases:
 up: "[[Vegan diets]]"
 ---
 > [!summary] Bottom line
-> Natural water and soil aren't realistic sources of B12. Lakes and seas mostly have a few nanograms per liter, so meeting the 2.4 µg RDA would take hundreds of liters a day. The only water close to drinkable amounts was a New York pond during a seasonal Euglena bloom, and most of its readings were still far too low. Soil has far more B12 by weight, but you'd need to eat tens of grams a day at the very least. B12 rises in water around algal blooms, which is the water you'd least want to drink, and B12 in blue-green algae and marine mud is often an inactive form.
+> Natural water and soil aren't realistic sources of B12. Lakes and seas mostly have a few nanograms per liter, so meeting the 2.4 µg RDA would take hundreds of liters a day. The only water close to drinkable amounts was a managed New York pond during its annual Euglena bloom, and most of its readings were still far too low, with every reading after January at a quarter of the peak or less. Soil has far more B12 by weight, but you'd need to eat tens of grams a day at the very least. B12 rises in water around algal blooms, which is the water you'd least want to drink, and B12 in blue-green algae and marine mud is often an inactive form.
 
 → [[Vegan diets]]
 
@@ -62,6 +62,11 @@ Nine readings from November 1949 to August 1950 gave:
 [JSTOR: Euglena pond water](https://www.jstor.org/stable/2482180)
 
 So only 2 of 9 readings reached 1 µg/L. Most readings would take 4–24 liters a day, from one pond with a bloom on it.
+
+Two further problems with treating this as what humans could have drunk:
+
+- **It's seasonal.** The pond develops its Euglena coating once a year, and the two readings at or above 1 µg/L fall in a single stretch, late November and January. Every reading from February onwards is 0.6 µg/L or lower. So even this pond is only near drinkable concentrations for a small part of the year, and for the rest of it the water is back to the levels in the table above.
+- **It's a managed pond in New York**, on the grounds of a botanical garden, not water from anywhere humans evolved. The other waters in these surveys, including the English lakes measured in the same body of work, are all far below what would be needed.
 
 ## Blooms
 

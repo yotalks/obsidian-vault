@@ -16,3 +16,8 @@ In a 2018 Ipsos survey of Great Britain, Australia, Canada and the US, people we
 ![[Pronouns for transgender women (Ipsos 2018).webp]]
 ![[Pronouns for transgender men (Ipsos 2018).webp]]
 [Ipsos 2018](https://www.ipsos.com/en-us/news-polls/global-attitudes-toward-transgender-people)
+
+## Connections
+**Related**
+- [[Trans Identity]] — conceptual background on trans identity and social recognition
+- [[Definitions]] — how word usage and social conventions operate

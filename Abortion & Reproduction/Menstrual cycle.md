@@ -1,6 +1,10 @@
 ---
 tags:
   - reproduction
+aliases:
+  - Ovulation
+  - Luteal phase
+  - Follicular phase
 up: "[[Abortion & Reproduction MOC]]"
 ---
 > [!summary] Bottom line

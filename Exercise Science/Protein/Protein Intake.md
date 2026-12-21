@@ -40,6 +40,12 @@ In that regression the break point was 1.62 g/kg/day, with a 95% CI of 1.03 to 2
 
 ## Requirements from tracer studies
 
+An RDA isn't a floor below which people become malnourished. It's defined as the intake meeting the needs of nearly all healthy people in a group, 97 to 98%, which means someone eating exactly the RDA is by design eating more than they personally need. The figure for the average person is the estimated average requirement, and for protein that's 0.66 g/kg/day against the RDA of 0.80.
+[Phillips 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5420553/)
+
+Each method below produces both numbers, so they have to be compared like with like: an average requirement against an average requirement, not against an RDA.
+
+
 The indicator amino acid oxidation (IAAO) method estimates protein requirements by finding the intake where oxidation of a labeled amino acid stops falling. In 8 healthy young men, it put the average requirement at 0.93 g/kg/day and the population-safe intake (RDA) at 1.2. Reanalyzing older nitrogen balance data with the same two-phase regression gave similar values (0.91 and 1.0). Both are well above the official average requirement of 0.66 and RDA of 0.80 g/kg/day.
 [Humayun 2007](https://pubmed.ncbi.nlm.nih.gov/17921376/)
 
@@ -62,7 +68,36 @@ Intakes above about 3 g/kg/day don't seem to build more muscle, and any benefit 
 ## Plant protein
 
 At around 1.6 g/kg/day, vegans and omnivores gain the same muscle → [[Plant vs animal protein]].
+### Vegetarians against the higher threshold
+
+Raising the requirement from the official 0.8 g/kg to the IAAO figure of 1.2 is sometimes used to argue that vegetarians fall short. It does put most of them under, but it puts omnivores further under, because the two groups eat almost the same amount of protein while differing a lot in body weight.
+
+In Adventist Health Study 2, total protein standardized to 2,000 kcal a day was 75.8 g in non-vegetarians and 72.3 g in strict vegetarians, a difference of 3.5 g. Protein as a share of energy was 15.2% and 14.5%.
+[Rizzo 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC4081456/)
+
+Mean BMI in the same cohort was 28.3 in non-vegetarians and 24.1 in strict vegetarians.
+[Orlich 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC4191896/)
+
+Estimating body weight from those BMIs and the sex mix of each group gives roughly 78 kg for non-vegetarians and 67 kg for strict vegetarians. At 1.2 g/kg that's a requirement of about 94 g and 80 g, so non-vegetarians meet about 81% of it and strict vegetarians about 90%. The higher standard is harder on the heavier group, which is the meat-eating one.
+
+Three things limit how far this goes:
+
+- **The intakes are standardized to 2,000 kcal a day**, so they aren't what people actually ate. Heavier people generally eat more, which would raise the non-vegetarians' absolute protein and narrow or close the gap. The percentages above should be read as a comparison on equal calories, not as real shortfalls.
+- **Body weights are estimates**, derived from group BMI and national average heights by sex, not measured.
+- **Adventists aren't the general population** on either side. Their omnivores eat less meat than US omnivores typically do, and their vegans may differ from other vegans. It is, though, the one large head-to-head comparison of the two groups in the same cohort.
+
+What the comparison does show is that an argument from a higher protein threshold isn't selective to plant-based diets. → [[Plant vs animal protein]]
 
 ## Conclusion
 
 We can average this and say around 1.4g/kg bw per day is a reasonable minimum target if you're training for hypertrophy. There are probably benefits with higher intakes, though diminishing returns. If one is sedentary or untrained, 1.2g/kg/day is likely enough.
+
+## Connections
+**Feeds into**
+- [[Plant vs animal protein]] — why adequate daily intake (~1.6 g/kg/day) closes the gap between plant and animal protein
+- [[Protein and testosterone]] — normal target intakes sit well below levels that drop testosterone
+- [[Protein Distribution]] — total intake drives outcomes more than meal spacing
+- [[Protein timing]] — total intake explains most apparent post-workout timing benefits
+
+**Related**
+- [[Dieting and hypertrophy]] — maintaining lean mass during a calorie deficit

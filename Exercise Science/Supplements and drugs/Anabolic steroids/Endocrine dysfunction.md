@@ -1,6 +1,10 @@
 ---
 tags:
   - exercise/supplements
+aliases:
+  - HPG axis
+  - HPTA suppression
+  - Steroids and fertility
 up: "[[Anabolic Androgenic Steroids]]"
 ---
 

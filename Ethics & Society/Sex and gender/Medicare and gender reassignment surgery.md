@@ -2,6 +2,8 @@
 tags:
   - society
   - society/health-policy
+aliases:
+  - Gender-affirming surgery coverage
 up: "[[Ethics & Society MOC]]"
 ---
 > [!summary] Bottom line

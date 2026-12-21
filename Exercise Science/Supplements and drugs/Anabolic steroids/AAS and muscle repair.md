@@ -1,13 +1,15 @@
 ---
 tags:
   - exercise/supplements
+aliases:
+  - Steroids and muscle repair
 up: "[[Anabolic Androgenic Steroids]]"
 ---
 
 > [!summary] Bottom line
 > Returning to prior strength and repairing muscle damage are different outcomes. Strength can come back sooner on AAS because muscle is being added in the background, which says nothing about how fast the damage repaired. The effect on repair runs in opposite directions by dose: low doses cut calcium influx and calpain damage and speed regeneration, while high doses actively damage fibers through calcium influx, oxidative stress, inflammation and apoptosis, and at the same time impair repair by blocking satellite cell transit through the basement membrane and suppressing autophagy. The dose where that crossover sits is still an open question. Damage from the drug also breaks the usual reading of liver markers, because the ALT/AST ratio silently normalizes for it.
 
-### AAS and muscle damage repair
+## AAS and muscle damage repair
 
 Experts used to claim AAS don't directly cause hypertrophy but just let you train harder and longer because they improve recovery capacity by repairing muscle damage faster. This is ridiculous, but it's effects on repair depends on dosages. Low doses do accelerate muscle damage repair, while high are likely going to lead to more damage.
 [Tamaki 2009 - reduced muscle damage after surgical overload in rats](https://pubmed.ncbi.nlm.nih.gov/19319558/)
@@ -46,7 +48,7 @@ Increased collagen synthesis: Low dose AAS slightly increases the deposition of 
 
 Overall, low dose AAS are protecting muscle fibers from calcium ion influx and subsequent calcium ion-mediated (and pro inflammation) damage processes, and provoking growth-related effects by increasing MPS, increasing collagen synthesis rates, and stimulating the satellite cell and regeneration processes, while suppressing degradation effects by suppressing MPB.
 
-#### High dose AAS and damage
+### High dose AAS and damage
 
 Research hasn't often looked at high dose AAS in the context of muscle damage repair, we can look at data on high-dose exogenous AAS having actively-damaging effects on skeletal muscle. We also have clear mechanistic underpinnings for why this non-linear dose-response effect happens, such that low AAS doses are protective while high are damaging.
 [Eriksson 2006 - muscle fiber fissures in powerlifter biopsies](https://pubmed.ncbi.nlm.nih.gov/16625366/)
@@ -81,7 +83,7 @@ Enhanced collagen deposition: AAS increase collagen synthesis. This is helpful i
 
 Overall, high dose AAS actively damage muscle fibers with calcium ion influx and then calcium ion-mediated damage (calpains), oxidative stress, inflammation, and direct entry into the apoptosis and related cell death processes. They also excessively upregulate collagen growth processes (causing fibrosis) and suppress collagen degradation (inhibiting satellite cell functions). So there are 2 different problems, they actively damage muscle fibers and they mess with processes for repairing damage.
 
-### Muscle damage markers
+## Muscle damage markers
 
 AAS causing muscle damage can have people misinterpret their blood panels, especially their AST/ALT/GGT/bilirubin liver results.
 
@@ -93,7 +95,7 @@ Prioritizing GGT: Similarly, online experts also suggest prioritizing GGT over t
 
 But that research came from the assumption that the only source of muscle damage in AAS users was from exercise. A better interpretation is that GGT is just insensitive to the presence of damage.
 
-### Recovery and muscle damage
+## Recovery and muscle damage
 
 AAS users might recover faster but still have more damage
 
@@ -101,7 +103,7 @@ In exercise science, recovery is just when exercise performance goes back to bas
 
 This means that adaptations aren't considered. Using strength as the only metric assumes the only thing contributing to strength changes from one workout to the next is fatigue. In trained, natural lifters, this is reasonable, but when you're on AAS and can get hypertrophy very fast, it's not. We would expect faster strength recovery with AAS users but this doesn't mean they recover from muscle damage faster.
 
-#### Practical considerations
+### Practical considerations
 
 Protect your mitochondria: One of the major causes of muscle damage from high doses of AAS is the oxidative stress from mitochondria dysfunction (and subsequent inflammation processes and apoptosis). This means cardio and good sleep is important as they're methods to improve mitochondrial size and strength. We might also expect certain supplements to help too.
 

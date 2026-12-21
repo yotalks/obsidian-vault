@@ -50,3 +50,11 @@ Anti-natalism also isn't a single proposition to debate, since it depends on som
 This doesn't mean everyone should. Vegans have the clearest case for having children now and raising them vegan, and it doesn't make sense for them to wait. For non-vegans it's less clear. They'd need a relatively high chance that their children go vegan, or that their children contribute in a way that greatly increases well-being or reduces suffering.
 
 The case also depends on the future. If it were guaranteed that 95% of humanity would never go vegan, leaning toward anti-natalism would make more sense.
+
+## Connections
+**Builds on**
+- [[Wild animal suffering]] — why human existence can prevent net suffering by displacing wild habitat
+- [[Metaethics]] — evaluating negative utilitarianism and the asymmetry argument
+
+**Related**
+- [[Colonizing nature]] — shared premise that wild nature involves immense net suffering

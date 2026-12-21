@@ -29,3 +29,11 @@ A study with low statistical power is less likely to detect a true effect, and a
 
 Across 14,886 meta-analyses from 1,991 Cochrane reviews, 70% contained only underpowered studies (under 50% power to detect a 30% relative risk reduction), and only 17% had at least two adequately powered studies. In meta-analyses with both, underpowered studies showed bigger effects: odds ratios 15% lower than in adequately powered studies for drug trials and 12% lower for non-drug trials. Leaving the underpowered studies out raised the standard error of the pooled effect by a median of 11% and tended to reduce heterogeneity. The authors concluded that when at least two adequately powered studies exist, underpowered studies often add little information.
 [Turner 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3609745/)
+
+## Connections
+**Builds on**
+- [[Sample size and power]] — why underpowered studies inflate observed effect sizes and false discovery rates
+
+**Related**
+- [[Mean difference vs standardized mean difference]] — another key methodological choice in meta-analyses
+- [[Evidence hierarchy]] — evaluating meta-analysis quality beyond raw study count

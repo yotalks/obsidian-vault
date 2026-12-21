@@ -1,6 +1,10 @@
 ---
 tags:
   - philosophy
+aliases:
+  - Foundationalism
+  - Epistemic axioms
+  - Munchhausen trilemma
 up: "[[Philosophy & Science MOC]]"
 ---
 > [!summary] Bottom line

@@ -1,6 +1,9 @@
 ---
 tags:
   - society/health-policy
+aliases:
+  - Industry funding bias
+  - Food industry lobbying
 up: "[[Ethics & Society MOC]]"
 ---
 > [!summary] Bottom line
@@ -29,3 +32,11 @@ Industry conflicts don't only point one way. A systematic review of 44 clinical 
 Much of the "neutral" evidence comes from comparing red meat with other animal proteins: 70% of trials comparing it with plant proteins found an unfavorable effect.
 ![[Red meat trial findings by industry ties.jpg]]
 [López-Moreno 2025](https://pubmed.ncbi.nlm.nih.gov/40379522/)
+
+## Connections
+**Feeds into**
+- [[Red meat]] — industry-funded trials skew favorable findings for red meat
+
+**Related**
+- [[Dietary Guidelines for Americans]] — claims of industry capture in US nutrition policy
+- [[Evidence hierarchy]] — how study design and transparency guard against funding bias

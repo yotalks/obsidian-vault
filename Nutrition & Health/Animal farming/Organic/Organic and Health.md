@@ -1,6 +1,8 @@
 ---
 tags:
   - nutrition/organic
+aliases:
+  - Organic food health
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line

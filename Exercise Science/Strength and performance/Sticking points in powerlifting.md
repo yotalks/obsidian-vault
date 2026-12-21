@@ -1,6 +1,9 @@
 ---
 tags:
   - exercise/performance
+aliases:
+  - Sticking points
+  - Powerlifting biomechanics
 up: "[[Exercise Science MOC]]"
 ---
 > [!summary] Bottom line

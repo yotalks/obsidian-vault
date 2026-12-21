@@ -45,3 +45,9 @@ An anecdote can't establish that a diet is better or worse:
 - **Before isn't because:** Something happening before an improvement doesn't mean it caused it.
 - **Any diet has them:** If anecdotes count, they can support every diet, so they can't separate diets.
 - **Other explanations:** Someone could be following a diet poorly, or a change could have a more common cause. A falling GFR, for example, is more often a matter of hydration than something rare, and if a test improves after stopping a food, that doesn't show the food was the cause.
+
+## Connections
+**Feeds into**
+- [[Mendelian randomization and atherosclerosis]] — key cardiovascular application proving LDL's causal role
+- [[LDL and heart disease]] — genetic evidence establishing lifelong LDL causality
+- [[Evidence hierarchy]] — where natural genetic experiments fit between cohorts and RCTs

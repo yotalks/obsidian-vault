@@ -1,6 +1,9 @@
 ---
 tags:
   - nutrition
+aliases:
+  - Grass-fed beef
+  - Pasture-raised beef
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line
@@ -78,6 +81,38 @@ A national analysis reached similar conclusions.
 
 Grass-fed beef has a bigger footprint than conventional beef. To produce 100 million kg of beef, the conventional system needed 56.3% of the animals, 24.8% of the water, 55.3% of the land and 71.4% of the fossil fuel energy of the grass-fed system, and its carbon footprint was the lowest. Grass-fed beef's carbon footprint was about 1.7 times as high.
 [Capper 2012](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4494320/)
+
+## Water footprint
+
+Water footprints split into three kinds, and the distinction decides most arguments about them. Green water is rainfall held in soil and used by growing plants. Blue water is surface and groundwater, so irrigation, and it's the one that competes with other uses and runs scarce. Grey water is the volume needed to dilute the resulting pollution to legal standards.
+
+Beef's total footprint is the largest of any food at 15,415 m³/ton, but 14,414 of that is green. Its blue footprint is 550.
+[Mekonnen 2012](https://link.springer.com/article/10.1007/s10021-011-9517-8)
+
+| Food | Green | Blue | Grey | Total |
+|---|---|---|---|---|
+| Starchy roots | 327 | 16 | 43 | 387 |
+| Vegetables | 194 | 43 | 85 | 322 |
+| Sugar crops | 130 | 52 | 15 | 197 |
+| Pulses | 3,180 | 141 | 734 | 4,055 |
+| Fruits | 726 | 147 | 89 | 962 |
+| Oil crops | 2,023 | 220 | 121 | 2,364 |
+| Cereals | 1,232 | 228 | 184 | 1,644 |
+| Milk | 863 | 86 | 72 | 1,020 |
+| Eggs | 2,592 | 244 | 429 | 3,265 |
+| Chicken | 3,545 | 313 | 467 | 4,325 |
+| Pig | 4,907 | 459 | 622 | 5,988 |
+| **Beef** | **14,414** | **550** | **451** | **15,415** |
+| **Nuts** | **7,016** | **1,367** | **680** | **9,063** |
+
+Nuts are the one category drawing more blue water than beef, by a factor of about 2.5. Every other crop category sits far below it. Individual crops vary within those averages: shelled almonds come to 921 m³/ton of blue water, almonds in shell 489, avocados 386 and paddy rice 347.
+[Mekonnen 2011](https://www.hydrology-and-earth-system-sciences.net/15/1577/2011/)
+
+So the claim that some crops use more irrigation water per ton than beef is true, and it's true for almonds in particular. It doesn't carry to plant foods as a class, where the gap runs the other way by five to thirty times.
+
+Per gram of protein the ordering shifts again: beef takes 112 litres, nuts 139, chicken 34, milk 31, eggs 29 and pulses 19. Nuts stay above beef, and pulses come out roughly six times better.
+
+Two things follow. The headline figure for beef is mostly rain falling on pasture, which overstates the scarcity case against it. And comparing one irrigated crop against beef doesn't say much about diets, since the crop categories people actually get most of their calories and protein from are well below it on every measure.
 
 ## White Oak Pastures
 

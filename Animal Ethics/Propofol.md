@@ -68,3 +68,12 @@ Whatever deontic right violation by contributing 59 cents to animal agriculture 
 → [[Metaethics]]
 → [[COVID vax being vegan]]
 → [[Organic is not vegan]]
+
+## Connections
+**Builds on**
+- [[Metaethics]] — threshold/consequential trade-offs when small harms prevent major medical harm
+
+**Related**
+- [[COVID vax being vegan]] — parallel analysis of medically necessary interventions involving animal inputs or testing
+- [[Organic is not vegan]] — comparing trivial unavoidable medical inputs with avoidable manure-grown produce
+- [[Hypocrisy arguments against veganism]] — why medical exceptions don't undermine veganism

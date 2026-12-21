@@ -2,6 +2,10 @@
 tags:
   - nutrition
   - society/health-policy
+aliases:
+  - DGA
+  - Food pyramid
+  - USDA guidelines
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line
@@ -27,3 +31,13 @@ The withdrawn 1991 "Eating Right Pyramid" and the 1992 "Food Guide Pyramid" are 
 
 The report wants the guidelines to focus on minimizing ultra-processed foods (see [[Ultra-processed food and additives]]). But researchers built a 7-day menu that follows the 2020 guidelines' healthy dietary pattern with 91% of calories from foods NOVA classifies as ultra-processed. It scored 86 out of 100 on the Healthy Eating Index, losing points mainly for excess sodium and too few whole grains, and provided enough of every nutrient except vitamin D, vitamin E and choline. Some of the authors have food-industry affiliations.
 [Hess 2023](https://pubmed.ncbi.nlm.nih.gov/37356502/)
+
+## Connections
+**Builds on**
+- [[Ultra-processed food and additives]] — why NOVA ultra-processing fails as a substitute for nutrient targets
+- [[Saturated fat]] — evidence behind limiting saturated fat in dietary guidelines
+
+**Related**
+- [[Sodium]] — nuance around sodium recommendations for healthy people
+- [[Corporate capture of health research]] — evaluating industry-influence claims against the guidelines
+- [[Healthier foods]] — comparative framing of what makes one food or diet healthier than another

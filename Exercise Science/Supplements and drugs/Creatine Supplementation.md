@@ -2,6 +2,9 @@
 tags:
   - exercise/supplements
   - exercise/hypertrophy
+aliases:
+  - Creatine
+  - Creatine monohydrate
 up: "[[Exercise Science MOC]]"
 ---
 > [!summary] Bottom line

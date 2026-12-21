@@ -81,3 +81,8 @@ At an average speed under 15c, light takes more than 5,996 years to cover 89,944
 **4. Support for U:** the stars have existed (V), we observe their light reaching us (W), and that light travelled to us through ordinary space-time (Y). (V ∧ W ∧ Y → U)
 
 **5. Support for S:** either the speed of light is constant at c (Z), or the speed-of-light data and their fitted curves describe it accurately (X). If c is constant, the average speed is c. If the fitted curves are right, the average since 4000 BC is about 1.2–3.2c (see above). Either way it's under 15c. (X ∨ Z → S)
+
+## Connections
+**Related**
+- [[Flat Earth]] — another direct geometric/astronomical refutation
+- [[Evolution]] — deep time required alongside evolutionary biology

@@ -22,3 +22,11 @@ John Money, the psychologist who introduced the terms gender identity, gender ro
 
 Money also made the twins rehearse sexual acts with each other during their visits, and on at least one occasion photographed them. Brian died of an antidepressant overdose in 2002, and David killed himself in 2004. Their deaths can't be attributed to the reassignment alone, given the abuse.
 [Wikipedia: David Reimer](https://en.wikipedia.org/wiki/David_Reimer)
+
+## Connections
+**Feeds into**
+- [[Trans Identity]] — developmental evidence bearing on how gender identity forms
+
+**Related**
+- [[Biological sex]] — distinguishing biological sex from developed gender identity
+- [[Gender dysphoria in the DSM-5]] — clinical criteria when gender identity and birth sex diverge

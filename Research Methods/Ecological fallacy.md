@@ -20,3 +20,11 @@ If you plot each country's smoking rate and lifespan  you'll see that the more p
 [The Functional Art 2018](https://www.thefunctionalart.com/2018/07/visualizing-amalgamation-paradoxes-and.html)
 
 A confounder can do the same thing inside a single dataset. → [[Adjusting for confounders]]
+
+## Connections
+**Builds on**
+- [[Adjusting for confounders]] — group-level correlations suffer from unmeasured individual-level confounding
+
+**Feeds into**
+- [[Seed oils and macular degeneration]] — concrete example where ecological data misled compared with cohorts and MR
+- [[Observational study designs]] — why ecological studies sit below individual-level cohort studies

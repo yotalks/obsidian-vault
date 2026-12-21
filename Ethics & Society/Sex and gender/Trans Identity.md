@@ -1,6 +1,8 @@
 ---
 tags:
   - society
+aliases:
+  - Transgender identity
 up: "[[Ethics & Society MOC]]"
 ---
 > [!summary] Bottom line

@@ -2,6 +2,9 @@
 tags:
   - nutrition
   - nutrition/heart-health
+aliases:
+  - oxLDL
+  - Oxidized LDL
 up: "[[Seed oils]]"
 ---
 > [!summary] Bottom line

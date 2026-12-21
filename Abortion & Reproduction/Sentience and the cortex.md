@@ -1,6 +1,9 @@
 ---
 tags:
   - abortion/sentience
+aliases:
+  - Thalamocortical connections
+  - Cortical sentience
 up: "[[Abortion & Reproduction MOC]]"
 ---
 > [!summary] Bottom line

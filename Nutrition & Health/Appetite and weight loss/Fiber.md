@@ -1,6 +1,8 @@
 ---
 tags:
   - nutrition
+aliases:
+  - Dietary fiber
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line

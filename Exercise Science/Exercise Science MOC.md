@@ -43,6 +43,7 @@ Strength training physiology, laid out in the order the ideas build on each othe
 - [[Sarcomerogenesis]] — adaptation in muscle length
   - [[Fascicle length and sarcomeres in series]] — why fascicle length tracks sarcomere number
   - [[Static stretching and muscle growth]] — animal and human evidence, sarcomerogenesis and dose
+  - [[Flexibility and stretch tolerance]] — why static stretching raises ROM via pain tolerance and dose thresholds
 - [[Muscle fiber hyperplasia]] — fiber splitting, size limits and why hyperplasia isn't separately trainable
 - [[Muscle swelling]] — the pump and tension
 - [[Swelling in hypertrophy studies]] — measurement timing and confounding

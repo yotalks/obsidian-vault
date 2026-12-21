@@ -87,3 +87,9 @@ It also didn't help people under 65 (HR 1.11, 95% CI 0.90–1.38), mainly becaus
 
 Left main disease has traditionally been an argument for bypass surgery, but in pooled data from 4 randomized trials and 4,393 people considered suitable for either, 5-year mortality didn't differ between PCI and bypass, with or without diabetes (HR 1.11 and 1.08). PCI had less early stroke, but more spontaneous heart attacks and repeat procedures. These patients had largely low to intermediate disease complexity.
 [Gaba 2024](https://pubmed.ncbi.nlm.nih.gov/38465592/)
+
+## Connections
+**Related**
+- [[Coronary plaque regression]] — systemic LDL lowering vs. focal mechanical opening of a single lesion
+- [[Statin survival gains]] — comparing medical therapy with procedural intervention in stable CAD
+- [[Plant based diet CVD reversal]] — lifestyle vs. procedural management of coronary artery disease

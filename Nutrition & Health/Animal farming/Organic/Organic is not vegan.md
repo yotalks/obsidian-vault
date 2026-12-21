@@ -2,6 +2,9 @@
 tags:
   - nutrition/organic
   - nutrition/vegan
+aliases:
+  - Organic manure
+  - Blood and bone meal
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line

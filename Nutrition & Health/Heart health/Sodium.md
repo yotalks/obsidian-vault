@@ -2,6 +2,9 @@
 tags:
   - nutrition
   - nutrition/heart-health
+aliases:
+  - Salt
+  - Dietary sodium
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line
@@ -12,3 +15,8 @@ Healthy individuals without pre-existing comorbid conditions like [[Glossary#HTN
 
 Another study that found that it is a U shaped curve and most shouldn't worry about it.
 [Graudal 2018](https://www.sciencedirect.com/science/article/pii/S0033062018300835)
+
+## Connections
+**Related**
+- [[Dietary Guidelines for Americans]] — guideline nutrient limits vs. outcomes in healthy populations
+- [[Nutritional epidemiology]] — interpreting U-shaped curves and potential reverse causation in cohort studies

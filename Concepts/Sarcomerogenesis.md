@@ -2,6 +2,9 @@
 tags:
   - concept
   - exercise/hypertrophy
+aliases:
+  - Sarcomeres in series
+  - Longitudinal hypertrophy
 up: "[[Glossary]]"
 ---
 > [!summary] Bottom line

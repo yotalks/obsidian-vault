@@ -1,6 +1,8 @@
 ---
 tags:
   - health/infectious-disease
+aliases:
+  - COVID ED
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line
@@ -48,3 +50,8 @@ In rhesus macaques, a tracer that binds the virus's spike protein lit up the mal
 
 > [!note] My take
 > Given the data, it's concerning and very understudied, and I think it's enough to include in a risk-benefit analysis of COVID-19. We need more robust data on whether and how much vaccination reduces the risk, whether any treatments do, whether it's self-limiting or permanent, and whether the risk is higher, lower or the same with Omicron.
+
+## Connections
+**Related**
+- [[COVID-19 vaccine safety]] — vaccine safety vs. risks of SARS-CoV-2 infection itself
+- [[Endothelial function]] — vascular dysfunction as a shared link in erectile dysfunction

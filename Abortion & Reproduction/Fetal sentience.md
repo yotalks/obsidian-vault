@@ -1,6 +1,9 @@
 ---
 tags:
   - abortion/sentience
+aliases:
+  - Fetal pain
+  - Fetal consciousness
 up: "[[Abortion & Reproduction MOC]]"
 ---
 > [!summary] Bottom line

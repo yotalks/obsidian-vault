@@ -2,6 +2,9 @@
 tags:
   - health
   - health/drugs
+aliases:
+  - Rogaine
+  - Oral minoxidil
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line
@@ -52,3 +55,10 @@ A 1981 review counted 91 episodes of pericardial disease in 1,869 people in earl
 Since most of these patients already had conditions known to cause effusions, these reports don't show that minoxidil causes effusions in otherwise healthy people. "No identifiable risk factors" in such reports often means no workup was done to rule them out, and case reports only show the cases someone chose to publish. Rechallenge in a handful of patients also says little about how often it happens in the wider population.
 
 → [[Hair loss]]
+
+## Connections
+**Builds on**
+- [[Hair loss]] — comparison of oral/topical minoxidil with 5-alpha reductase inhibitors
+
+**Related**
+- [[Skin, Hair, Fat Androgen Receptors]] — why minoxidil works downstream of follicular androgen receptor signaling

@@ -2,6 +2,11 @@
 tags:
   - nutrition
   - society/health-policy
+aliases:
+  - UPF
+  - UPFs
+  - Ultra-processed foods
+  - NOVA classification
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line

@@ -51,3 +51,12 @@ In a 12-week randomized trial of 45 resistance-trained men (38 finished), 5 g of
 
 Since DHT didn't change either, the trial is also evidence against creatine speeding up hair loss in men already prone to it.
 → [[Creatine Supplementation]]
+
+## Connections
+**Builds on**
+- [[AAS chemistry]] — androgen/DHT pathways behind androgenetic alopecia
+- [[Skin, Hair, Fat Androgen Receptors]] — local androgen receptor signaling in scalp follicles
+
+**Related**
+- [[Minoxidil]] — non-DHT mechanism for preventing and regrowing hair
+- [[Creatine Supplementation]] — evaluating claims that creatine raises DHT or causes hair loss

@@ -2,6 +2,9 @@
 tags:
   - nutrition
   - nutrition/weight-loss
+aliases:
+  - Satiety
+  - Fullness
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line

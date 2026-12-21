@@ -1,6 +1,10 @@
 ---
 tags:
   - research-methods
+aliases:
+  - Cohort studies
+  - Case-control studies
+  - Cross-sectional studies
 up: "[[Research Methods MOC]]"
 ---
 > [!summary] Bottom line
@@ -20,3 +24,10 @@ The researcher starts with people grouped by exposure and compares how often the
 - **Retrospective cohort:** the researcher starts after the fact, using records of past exposure and finding out who has since developed the disease.
 
 [BU: Cohort studies](https://sphweb.bumc.bu.edu/otlt/MPH-Modules/EP/EP713_CohortStudies/index.html)
+
+## Connections
+**Feeds into**
+- [[Odds ratios and risk ratios]] — why case-control studies can only estimate odds ratios while cohorts estimate risk ratios
+- [[Nutritional epidemiology]] — applying cohort designs to diet and disease
+- [[Adjusting for confounders]] — managing bias inherent to non-randomized designs
+- [[Ecological fallacy]] — why individual-level cohorts beat ecological correlations

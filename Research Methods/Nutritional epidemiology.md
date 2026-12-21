@@ -8,7 +8,7 @@ aliases:
 up: "[[Research Methods MOC]]"
 ---
 > [!summary] Bottom line
-> Dismissing "correlational studies" doesn't work, because all scientific findings are correlational in the end, trials included. And in nutrition, meta-analyses of cohort studies agree closely with meta-analyses of randomized trials when both look at diet rather than supplements, so anyone who trusts RCTs has reason to trust nutritional epidemiology too. That agreement is on average, though: individual cohort-trial pairs disagree a fair amount of the time, and a pooled ratio near 1 can partly come from many small, null results. So RCTs still outrank cohort studies when both exist, but cohort studies aren't uninformative when there are no trials.
+> Dismissing "correlational studies" doesn't work, because all scientific findings are correlational in the end, trials included. And in nutrition, meta-analyses of cohort studies agree closely with meta-analyses of randomized trials when both look at diet rather than supplements, so anyone who trusts RCTs has reason to trust nutritional epidemiology too. That agreement is on average, though: individual cohort-trial pairs disagree a fair amount of the time, and a pooled ratio near 1 can partly come from many small, null results. So RCTs still outrank cohort studies when both exist, but cohort studies aren't uninformative when there are no trials. Food frequency questionnaires validate poorly against biomarkers for individual nutrients, but diet-group comparisons need far less precision than that, since errors within a category don't reclassify anyone.
 
 ## All findings are correlational
 
@@ -44,6 +44,20 @@ A reanalysis of the 54 binary pairs above randomly reshuffled which cohort was p
 The original authors replied that they never treated the pooled ratio as proof of agreement on its own. Their conclusion also rested on 53 of 64 pairs agreeing by direction and confidence interval, and on disagreement being more likely when pairs were less similar, came from different countries, had different follow-up lengths or had different risk of bias. They agreed that PI/ECO matching alone doesn't capture everything that matters for comparing study types, and that showing shuffled pairs average to 1 is neither surprising nor a sign that the paired results are invalid.
 [Stadelmaier 2026](https://pubmed.ncbi.nlm.nih.gov/41957603/)
 
+## Food frequency questionnaires
+
+Most diet cohorts measure intake with a food frequency questionnaire, asking how often someone ate each of a long list of foods over the past year.
+[EPIC FFQ](http://www.srl.cam.ac.uk/epic/epicffq/ffq.pdf)
+
+Validation against blood biomarkers is mixed. In 38 older adults, FFQ estimates were reliable on repeat administration for 88% of nutrients, but of 26 nutrients only the long-chain fatty acids and carotenoids correlated with their plasma markers, at r between 0.39 and 0.49. Nothing else correlated. Those correlations were significantly stronger once participants with mild cognitive impairment were excluded, which is some evidence that the questionnaire works better when recall does.
+[Bowman 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3042482/)
+
+So an FFQ is a poor instrument for pinning down how much of a given nutrient someone ate. Whether that matters depends on the question being asked of it.
+
+The accuracy a questionnaire needs scales with the granularity of the comparison. Sorting people into vegan, vegetarian and omnivore groups needs only that they report whether they ate animal products, and roughly how often. Someone can misremember every fruit and vegetable on the form and still land in the right group, as long as they don't report meat; an omnivore can confuse steak with chicken throughout and still be classified correctly, as long as something animal is reported at the study's threshold frequency. Errors that don't cross a category boundary don't move anyone between groups.
+
+Estimating that the same person consumed 4,200 µg of beta-carotene a day is a much stronger demand on the same instrument, and that's where the validation studies find the weakness. The diet-group comparisons that make up most of the vegetarian and vegan literature sit at the undemanding end → [[Nutritional epidemiology]].
+
 ## Outside nutrition
 
 In medicine more broadly, observational studies and trials also tend to agree on average:
@@ -69,3 +83,12 @@ How far above chance nutrition cohorts get is the open question. Nutrition trial
 The same exercise has been run outside nutrition, testing observational estimates of what a college does to earnings against causal estimates from admission cut-offs. There the finding was that the crudest comparison overstated the effect by about a factor of two and the most heavily controlled one understated it. → [[College value-added]]
 
 → [[Evidence hierarchy]]
+
+## Connections
+**Builds on**
+- [[Observational study designs]] — distinguishing cohort studies from weaker observational designs
+- [[Adjusting for confounders]] — how dietary cohorts control for lifestyle factors
+
+**Feeds into**
+- [[Evidence hierarchy]] — empirical concordance between nutrition cohorts and RCTs
+- [[College value-added]] — parallel validation of observational estimates against natural experiments

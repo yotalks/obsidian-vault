@@ -21,3 +21,9 @@ What can be asserted without evidence can be dismissed without evidence, so a la
 ## Suffering and deism
 
 The argument from suffering works against a God who is all-good. It doesn't work against a deist god, which only has to set things going and doesn't have to intervene. That god doesn't have to regard suffering as bad at all, so a world full of predation and disease doesn't count against it.
+
+## Connections
+**Related**
+- [[Naturalism]] — contrasting agnosticism and deism with naturalistic worldviews
+- [[Fine Tuning]] — design arguments often invoked for a deistic or theistic creator
+- [[Definitions]] — clarifying how 'agnostic', 'atheist', and 'deist' are defined

@@ -2,6 +2,9 @@
 tags:
   - concept
   - exercise/hypertrophy
+aliases:
+  - Active tension
+  - Passive tension
 up: "[[Glossary]]"
 ---
 The force a muscle fiber experiences, either while actively contracting against a load (active tension) or while being stretched (passive tension). Active tension in recruited fibers is the main stimulus for hypertrophy; passive tension, sensed through titin, stimulates sarcomerogenesis.

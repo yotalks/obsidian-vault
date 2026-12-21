@@ -2,6 +2,10 @@
 tags:
   - society
   - society/health-policy
+aliases:
+  - Trans healthcare outcomes
+  - Puberty blockers
+  - HRT outcomes
 up: "[[Ethics & Society MOC]]"
 ---
 > [!summary] Bottom line

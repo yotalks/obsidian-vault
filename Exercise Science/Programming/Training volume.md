@@ -17,6 +17,9 @@ In a meta-analysis of 8 studies, hypertrophy effect sizes rose with sets per exe
 Counting weekly sets per muscle across 15 studies, each extra weekly set added about 0.37 percentage points of growth, and higher-volume groups gained 3.9 percentage points more than lower-volume groups within the same studies.
 [Schoenfeld 2017](https://pubmed.ncbi.nlm.nih.gov/27433992/)
 
+In the sensitivity analysis of that review, removing one high-volume outlier study (up to 30 weekly sets, Radaelli, Fleck et al. 2014) cut the continuous slope from `0.023` ES (`+0.37%`) to `0.013` ES (`+0.25%`) per weekly set (`P = 0.008`), and in the three-category model `10+` sets (`ES 0.404`) no longer exceeded `5–9` sets (`ES 0.410`).
+[Schoenfeld 2017](https://pubmed.ncbi.nlm.nih.gov/27433992/)
+
 A later meta-regression of 67 studies also found growth keeps rising with weekly volume, with diminishing returns ([[Swelling in hypertrophy studies]]).
 
 Higher weekly volumes do stimulate more growth, but each later set in a workout adds much less than the earlier ones. There seem to be three reasons: fatigue builds up, muscle damage rises, and protein synthesis has a ceiling.
@@ -36,6 +39,8 @@ Strength and Conditioning Research models this with a curve where the first set 
 | 9 | 2.23 | about 0.07 each |
 
 So the second set is worth about 39% of the first, and the fifth about 13%. That argues for making each set count rather than adding more: raising motor unit recruitment with more stable exercises, lower coordination demands and less working muscle mass ([[Increasing motor unit recruitment]]).
+
+Those exact per-set values come from fitting a base-6 logarithm (`1 + log_6(sets)`) anchored to 1 set = `1.00 AU` and 6 sets = `2.00 AU`, rather than from a non-linear curve fitted directly in [Schoenfeld 2017](https://pubmed.ncbi.nlm.nih.gov/27433992/) (which only ran linear and binned weekly-set regressions and did not model muscle damage or an inverted-U).
 
 ## Fatigue builds up over a workout
 
@@ -65,6 +70,8 @@ Later sets start with more calcium already built up inside the fibers, so each o
 
 Damage competes with growth for the rise in myofibrillar protein synthesis after a workout. When fibers need repair, they use that rise for repair instead of hypertrophy or [[Sarcomerogenesis|sarcomerogenesis]], so rising damage cuts the net growth from later sets. A review argues the early rises in protein synthesis go mostly to repairing damage, and only contribute to growth once damage has faded.
 [Damas 2018](https://pubmed.ncbi.nlm.nih.gov/29282529/)
+
+Directly, [Damas 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5023708/) (`n = 10` untrained young men over 10 weeks) showed that week-1 myofibrillar protein synthesis peaked alongside Z-band streaming damage without predicting hypertrophy, while fiber CSA on biopsy increased significantly only by week 10 and MyoPS correlated with growth (`r ≈ 0.9, P < 0.04`) at weeks 3 and 10 once damage attenuated. That repair actively *competes* with growth for a capped MyoPS pool in trained muscle is an inference combining this work with a proposed ceiling on translational efficiency.
 
 If damage climbs faster with each set while the growth stimulus levels off, the net stimulus of a workout should peak at some number of sets and then fall. In the same model, a more easily damaged muscle peaks around 6 sets per workout, and a less easily damaged one around 8. The real numbers will differ for every person and muscle.
 

@@ -2,6 +2,9 @@
 tags:
   - exercise/detraining
   - exercise/programming
+aliases:
+  - Detraining
+  - Muscle loss speed
 up: "[[Exercise Science MOC]]"
 ---
 > [!summary] Bottom line

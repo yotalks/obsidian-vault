@@ -32,3 +32,10 @@ Animal testing of GM crops is a real cost, but it isn't comparable in scale with
 Most conventional produce isn't GM anyway, so this choice rarely comes up.
 
 A company being badly behaved is also a separate issue from which product does more harm. Buying from a company doesn't fund everything it does, as long as the product itself doesn't create demand for the bad part.
+
+## Connections
+**Related**
+- [[Organic is not vegan]] — manure-grown organic crops fund animal agriculture unlike conventional/GM crops
+- [[Organic on the environment]] — yield and pesticide trade-offs comparing conventional/GM and organic farming
+- [[Organic and Health]] — lack of clear health advantage for organic over conventional/GM produce
+- [[Glyphosate and cancer]] — herbicide safety questions often raised alongside GM crops

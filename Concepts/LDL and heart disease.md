@@ -2,6 +2,11 @@
 tags:
   - concept
   - nutrition/heart-health
+aliases:
+  - LDL
+  - LDL-C
+  - ApoB
+  - ApoB and heart disease
 up: "[[Glossary]]"
 ---
 > [!summary] Bottom line

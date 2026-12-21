@@ -58,3 +58,10 @@ A z-score expresses a value as standard deviations from the mean: z = (x − x̄
 
 How unusual a z-score is depends on the distribution. Chebyshev's inequality gives a floor that holds for any distribution: at least 1 − 1/k² of values lie within k SDs of the mean, so at least 75% within 2 SDs and 89% within 3 SDs. It's only a lower bound, so it's of limited practical use.
 [Wikipedia: Chebyshev's inequality](https://en.wikipedia.org/wiki/Chebyshev%27s_inequality)
+
+## Connections
+**Builds on**
+- [[Levels of measurement]] — discrete counts vs. continuous variables determine the right distribution
+
+**Feeds into**
+- [[Sample size and power]] — sampling distributions underlie power and confidence interval calculations

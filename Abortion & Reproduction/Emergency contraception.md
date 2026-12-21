@@ -1,6 +1,10 @@
 ---
 tags:
   - reproduction/contraception
+aliases:
+  - Plan B
+  - Morning-after pill
+  - Levonorgestrel
 up: "[[Abortion & Reproduction MOC]]"
 ---
 > [!summary] Bottom line

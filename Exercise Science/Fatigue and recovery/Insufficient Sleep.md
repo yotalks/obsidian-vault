@@ -1,6 +1,9 @@
 ---
 tags:
   - exercise/recovery
+aliases:
+  - Sleep deprivation
+  - Sleep and lifting
 up: "[[Exercise Science MOC]]"
 ---
 > [!summary] Bottom line

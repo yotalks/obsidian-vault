@@ -15,3 +15,9 @@ Like to define pi as the ratio of the circumference to the diameter of a circle,
  A proposition on the other hand, attempts to add new information (by predication, etc). Like if I said pi multiplied by 2 times the radius of this circle is 25 inches. This is a proposition because it can have a truth value.
 
 Definitions at the end of the day are social constructs, which isn't to belittle them, they can be very valuable, it's just to show there is not truth or falsity to any given definition.
+
+## Connections
+**Feeds into**
+- [[Definitions of Life]] — applying operational vs. rigid definitions to biology and abortion
+- [[Healthier foods]] — defining 'healthier' comparatively so empirical claims can be tested
+- [[Trans Identity]] — separating definitional conventions from empirical disputes

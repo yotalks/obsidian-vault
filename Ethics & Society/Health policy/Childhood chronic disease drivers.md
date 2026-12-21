@@ -1,6 +1,9 @@
 ---
 tags:
   - society/health-policy
+aliases:
+  - MAHA report
+  - Childhood chronic disease causes
 up: "[[Ethics & Society MOC]]"
 ---
 > [!summary] Bottom line
@@ -60,3 +63,13 @@ The key issue is that it isn't adjusted for why the antibiotics were given. The 
 [Su 2010](https://pubmed.ncbi.nlm.nih.gov/20545705/)
 - Antibiotics before 3 months were linked to asthma by 15 months (OR 2.32), but after adjusting for chest infections this dropped to 1.58 and was no longer significant.
 [Wickens 2008](https://pubmed.ncbi.nlm.nih.gov/18727794/)
+
+## Connections
+**Builds on**
+- [[Childhood chronic disease]] — baseline trends and prevalence of chronic conditions in children
+- [[Artifactual chronic disease trends]] — how diagnostic changes inflate apparent rises in chronic disease
+
+**Related**
+- [[Ultra-processed food and additives]] — evaluating the ultra-processed food driver claim
+- [[ADHD and mortality]] — evidence on stimulant treatment outcomes vs. over-medication claims
+- [[Dietary Guidelines for Americans]] — other claims from the same federal health policy report

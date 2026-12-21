@@ -1,16 +1,19 @@
 ---
 tags:
   - exercise/supplements
+aliases:
+  - Steroids and tendons
+  - AAS tendon rupture
 up: "[[Anabolic Androgenic Steroids]]"
 ---
 > [!summary] Bottom line
 > Rupture risk rises dose-responsively, peaks in the first year of use, and concentrates in the rotator cuff, patellar and distal biceps tendons while largely sparing the Achilles. The usual explanation, that muscle strength outruns tendon stiffness, doesn't hold: under heavier loads tendon stiffness rises faster than strength, and trained lifters tolerate large mismatches without problems. What AAS do instead is block extracellular matrix remodeling, suppressing MMPs and raising TIMPs, rather than damaging collagen. Ultimate failure load stays intact while elongation and energy absorbed to failure fall, there are no ultrastructural signs of damage, and it reverses quickly off-cycle. So tendons can't catch up while on cycle, however gradually the loading progresses.
 
-### Impaired collagen remodeling
+## Impaired collagen remodeling
 
 AAS (even TRT dosages) tend to experience tendon and ligament ruptures way more often than naturals. This has been attributed to faster growth of muscle relative to tendon, on the assumption that AAS make muscles grow but not the tendons, but this understates what's happening. AAS block tendon adaptations completely. It's not possible to take it slow and allow your tendons to catch up with your muscles when using AAS. You need to go off-cycle for some time to build up your tendons and then go back on cycle.
 
-#### Tendon and ligament rupture risk
+### Tendon and ligament rupture risk
 
 One of the most robust findings in sports medicine is that AAS use increases the risk of tendon and ligament ruptures even at low doses.
 [Horn 2009 - NFL survey: joint/ligament association; no muscle/tendon association](https://pubmed.ncbi.nlm.nih.gov/19847128/)
@@ -55,7 +58,7 @@ In contrast, the existing evidence suggest that the Achilles tendon isn't that a
 
 While the rotator cuff tendon is likely an impingement problem, otherwise, it looks like tendons that experience high forces in stretched positions in common strength training exercises (e.g. patellar tendon in squats and leg presses, biceps distal tendon in preacher curls) are most at risk. The calves are rarely trained in exercises with peak forces in stretched positions, especially given that their moment arms cause the exercise to be hardest in the contracted position. Contraindicating stretched position exercises in AAS users is probably too far. If the AAS user is taking risks in other areas (like raising dosages too fast), then it may be a good idea to lay off those exercises.
 
-#### Muscle strength and tendon stiffness
+### Muscle strength and tendon stiffness
 
 The classic explanation for why AAS users experience a greater risk of tendon ruptures is that increases in muscle force normally outpace increases in tendon stiffness during strength training and that AAS magnifies this problem. This was based on very limited data looking at the time-course of muscle and tendon adaptations to isometric strength training in the absence of AAS use.
 [Kubo 2010 - human muscle and tendon time course](https://pubmed.ncbi.nlm.nih.gov/19996769/)
@@ -78,7 +81,7 @@ Cross sectional analyses have reported that large differences in muscle and tend
 
 So we need an alternative explanation for why AAS increase risk of tendon ruptures.
 
-#### AAS disrupt tendon remodeling
+### AAS disrupt tendon remodeling
 
 Recently, researchers have shown that AAS impede the remodeling of the extracellular matrix but they don't damage it directly. This means the muscle adapts but the tendon doesn't. The fact that AAS impede tendon remodeling rather than causing direct damage is important and can be drawn from multiple perspectives.
 
@@ -123,16 +126,16 @@ This supports the idea that AAS use prevents remodeling of tendons but doesn't c
 Reversibility: If AAS use actively damaged tendons, then we would expect a slow reversal of the problem over several months, but we see if AAS use simply prevented remodeling, then we would expect much more rapid reversal. Existing literature points to a rapid reversal being more likely which supports the idea that AAS prevents remodeling rather than damaging the tendon.
 [Inhofe 1995 - rat tendon mechanics and withdrawal](https://pubmed.ncbi.nlm.nih.gov/7778710/)
 
-### Collagen markers and practical implications
+## Collagen markers and practical implications
 
-#### Collagen markers are absent in bloodwork
+### Collagen markers are absent in bloodwork
 
 Medical testing practices don't include collagen markers.
 [Gibbons 2024 - recommended AAS blood tests](https://pmc.ncbi.nlm.nih.gov/articles/PMC10962511/)
 
 Despite a ruptured tendon being one of the most problematic side effects caused directly by AAS, it's the one with no monitoring.
 
-#### Practical implications
+### Practical implications
 
 The following training and AAS-related strategies may be useful
 
@@ -141,11 +144,11 @@ Use off-cycles as preparation: Perhaps the most important strategy for avoiding 
 
 Limit load increases and control lowering tempos when on-cycle: While natural lifters focus on PO, the AAS user should probably avoid adding weight on the bar (and reducing tendon strain) while on-cycle, while the tendon is decreasing its capacity to elongate. This suggests that a reverse load periodization model where you add reps as the cycle progresses would make sense from a tendon protection POV. Also, the average AAS user might benefit from using slow lowering tempos to avoid rapid tendon lengthening that might cause a rupture.
 
-#### Careful with stretched position exercises
+### Careful with stretched position exercises
 
 Aside from rotator cuff tears that are likely impingement related, tendon ruptures occur in muscles that are commonly loaded in stretched positions. This suggests that AAS users may want to be careful when training with stretched position exercises.
 
-#### Avoid glucocorticoids with AAS
+### Avoid glucocorticoids with AAS
 
 Glucocorticoids suppress collagen synthesis, which is a bad idea with suppressed collagen degradation by AAS.
 [Puzzitiello 2020 - corticosteroid tendon studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC7190543/)
@@ -153,7 +156,7 @@ Glucocorticoids suppress collagen synthesis, which is a bad idea with suppressed
 
 For the sake of connective tissue health, it makes sense to avoid being on-cycle while stressed, routinely sleep deprived, or rehabbing a tendon with glucocorticoid injections.
 
-#### Supplements
+### Supplements
 
 Some recent studies found hydrolyzed collagen with Vitamin C supplementation enhances collagen synthesis and leads to better adaptations in tendon size after strength training.
 [Lee 2024 - acute whole-body collagen synthesis markers](https://pmc.ncbi.nlm.nih.gov/articles/PMC11282471/)

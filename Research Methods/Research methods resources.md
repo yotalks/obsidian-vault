@@ -1,8 +1,14 @@
 ---
 tags:
   - research-methods
+aliases:
+  - Biostatistics resources
+  - Epidemiology resources
 up: "[[Research Methods MOC]]"
 ---
+> [!summary] Bottom line
+> Curated free courses, textbooks, appraisal checklists, and R learning resources for epidemiology, biostatistics, meta-analysis, and causal inference.
+
 Free courses, tools and readings for research methodology, epidemiology and biostatistics.
 
 ## Courses
@@ -72,3 +78,11 @@ See also [[Nutritional epidemiology]] for how observational studies compare with
 [Rothman: Epidemiology, An Introduction](https://www.amazon.com/dp/0199754551)
 
 See also [[Observational study designs]].
+
+## Connections
+**Related**
+- [[Diagnostic test accuracy]] — covered in the biostatistics lecture notes
+- [[Odds ratios and risk ratios]] — covered in Sainani 2011 and biostatistics notes
+- [[Sample size and power]] — covered in the UCLA power analysis seminar
+- [[Nutritional epidemiology]] — applied causal inference and cohort vs. RCT readings
+- [[Observational study designs]] — covered in Rothman and BU epidemiology modules

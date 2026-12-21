@@ -2,6 +2,8 @@
 tags:
   - nutrition/weight-loss
   - health/drugs
+aliases:
+  - Pediatric GLP-1
 up: "[[GLP 1s]]"
 ---
 > [!summary] Bottom line

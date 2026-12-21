@@ -58,6 +58,12 @@ Plant proteins are often said to be much less digestible than animal proteins, b
 Eggs (91%) and meat (90–94%) are in the same range. Most earlier estimates came from rats or less precise fecal measurements.
 [Tomé 2013](https://doi.org/10.1177/156482651303400225)
 
+Fecal measurements overstate absorption. Amino acids that reach the colon unabsorbed are broken down by gut bacteria into ammonia and other compounds that are then taken up, so they never appear in stool and get counted as digested. The gap is widest for plant proteins, which leave more nitrogen to ferment. Wheat gluten measures 99% by true fecal digestibility against 85–90.3% at the ileum, while milk protein moves only from 96.6% to 95%.
+
+The few percent that plant proteins still fall short isn't explained by the food being raw or poorly prepared. The 90.3% figure for wheat comes from a meal of 136 g of wheat toast, and the soy and pea figures come from refined protein preparations rather than whole foods, which should if anything digest more easily than a home-cooked equivalent. The gap is small, but it survives cooking and refining.
+[Bos 2005](https://pubmed.ncbi.nlm.nih.gov/15640465/)
+[Bos 2003](https://pubmed.ncbi.nlm.nih.gov/12730415/)
+
 ## Protein quality scores
 
 A 2011 FAO expert consultation recommended the DIAAS (digestible indispensable amino acid score) to replace the PDCAAS. It scores each essential amino acid's digestibility at the end of the small intestine, which better reflects what's absorbed than digestibility across the whole gut.
@@ -66,3 +72,14 @@ A 2011 FAO expert consultation recommended the DIAAS (digestible indispensable a
 Protein quality matters most when total protein is scarce. Once intake is high, the trials above show the source makes little difference to muscle growth.
 
 → [[Protein Intake]] · [[Vegan diets]] · [[Soy]]
+
+## Connections
+**Builds on**
+- [[Protein Intake]] — total daily protein (around 1.6 g/kg/day) is what equalizes plant and animal protein gains
+- [[Soy]] — soy protein matches whey for strength and lean mass gains
+
+**Feeds into**
+- [[Vegan diets]] — muscle and strength outcomes on plant-based diets
+
+**Related**
+- [[Protein Distribution]] — how per-meal protein targets interact with plant protein sources

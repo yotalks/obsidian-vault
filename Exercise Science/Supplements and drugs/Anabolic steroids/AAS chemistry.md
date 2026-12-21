@@ -1,6 +1,10 @@
 ---
 tags:
   - exercise/supplements
+aliases:
+  - Steroid chemistry
+  - DHT derivatives
+  - 19-nor
 up: "[[Anabolic Androgenic Steroids]]"
 ---
 > [!summary] Bottom line

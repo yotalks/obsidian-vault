@@ -1,10 +1,13 @@
 ---
 tags:
   - nutrition/vegan
+aliases:
+  - Veganism
+  - Plant-based diets
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line
-> The '84% quit' claim misreads the study, and vegans can cover nutrient gaps: B12, calcium, iodine and vitamin D through supplements or fortification, vitamin A from carotenoids, and no demonstrated harm from lower taurine, carnosine, carnitine or omega-3 levels. Choline and vitamin K2 are available from plant foods, and vitamin K1 comes almost only from plants. Claims about plant toxins aren't supported, and vegan diets don't hurt endurance or strength.
+> The '84% quit' claim misreads the study, and vegans can cover nutrient gaps: B12, calcium, iodine and vitamin D through supplements or fortification, vitamin A from carotenoids with enough headroom that conversion would have to be impaired far beyond anything measured, and no demonstrated harm from lower taurine, carnosine, carnitine or omega-3 levels. Vegetarians carry slightly less serum zinc, but group means sit above the deficiency threshold and no outcome data show more deficiency disease. The same distinction applies to iron: vegans have lower ferritin without a clearly higher rate of deficiency. Choline and vitamin K2 are available from plant foods, and vitamin K1 comes almost only from plants. Claims about plant toxins aren't supported, and vegan diets don't hurt endurance or strength.
 
 ## Adherence
 
@@ -21,6 +24,25 @@ Whether vegans become deficient depends on supplementing, not on how long they'v
 [Selinger 2019](https://pubmed.ncbi.nlm.nih.gov/31835560/)
 
 Supplementing has to be regular. Occasional use and fortified foods don't guarantee enough, so a low blood test on an irregular routine doesn't show that supplementing fails.
+### Homocysteine
+
+A systematic review of 17 studies (3,230 people) found vegetarians and vegans had higher plasma homocysteine and lower serum B12 than omnivores, and concluded that people who omit animal products are "destined to become vitamin B12 deficient."
+[Obersby 2013](https://pubmed.ncbi.nlm.nih.gov/23298782/)
+
+The pattern in its own included studies is narrower than that: homocysteine tracks whether the vegans were supplementing, not whether they were vegan.
+
+- **The one study where most vegans supplemented found no difference.** 36% of its vegans used B12 supplements, and their homocysteine (7.9 µmol/L) and serum B12 (312 pmol/L) matched the omnivores (8.0 and 313).
+[Haddad 1999](https://pubmed.ncbi.nlm.nih.gov/10479236/)
+- **One study's vegan figure is its non-supplementing subgroup.** That paper reported its results separately for people who did and didn't take vitamins, and the review's table lists only the 12 non-supplementing vegans and their homocysteine of 14.3 µmol/L, rather than the figure for all the vegans in the study. Nothing in its stated methods says values would be taken from non-supplementing participants only.
+[Herrmann 2003](https://pubmed.ncbi.nlm.nih.gov/12816782/)
+
+The review treats the supplementing study as a confounded outlier whose result "is incompatible with the other fifteen studies," rather than as a test of whether supplementing fixes the problem it describes. That's the same pattern as the Czech vegan data above and the children's data: the gap appears in people not supplementing and closes in people who are. → [[Vegan children]]
+Figures like "92% of vegans are deficient" come from the same paper and carry two qualifiers that are usually dropped. The 92% is the proportion with holotranscobalamin II below 35 pmol/L, one marker rather than deficiency as a whole, and it is reported specifically among participants who were not taking vitamins. The comparable figures were 11% of omnivores and 77% of lacto- and lacto-ovo-vegetarians. For raised methylmalonic acid above 271 nmol/L the figures were 5%, 68% and 83%.
+[Herrmann 2003](https://pubmed.ncbi.nlm.nih.gov/12816782/)
+
+The cutoff for methylmalonic acid isn't settled either, with thresholds in use from about 260 to 400 nmol/L, so where it's drawn changes how many people count as deficient.
+
+None of this makes the vegan figures look good. What it means is that the number describes vegans who weren't supplementing, which is the group every source here agrees is at risk, and says nothing about those who do.
 
 Duckweed is an unusual exception to plants not having B12, but not a natural one. Mankai, a newly developed high-protein strain of *Wolffia globosa* grown in controlled conditions, raised blood B12 more than cheese or peas in a trial of 36 men. Its B12 seems to come from bacteria living inside the plant, not the plant itself, so this doesn't show that duckweed in general is a reliable source.
 [Kaplan 2019](https://pubmed.ncbi.nlm.nih.gov/30591380/)
@@ -38,6 +60,59 @@ This was for 3 months, is that enough to see a difference? Human muscle half lif
 With vitamin a, there is no outcome based evidence that vegans have a higher rate of vitamin A deficiency or diseases associated with vitamin A deficiency. There are two studies that assessed retinol status of vegans after excluding those who supplement, bot found they had statistically significantly lower levels than omnivores, but the differences were not clinically significant.
 [Li 2000](https://pubmed.ncbi.nlm.nih.gov/24394311/)
 [Schüpbach 2017](https://pubmed.ncbi.nlm.nih.gov/26502280/)
+The conversion argument also doesn't survive the arithmetic. Measured conversion of dietary beta-carotene to retinol ranges from about 3.6:1 to 28:1 by weight across human studies, and the official factor used for food is 12:1.
+[Tang 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC2854912/)
+[IOM 2001](https://www.ncbi.nlm.nih.gov/books/NBK222318/)
+
+Sweet potato alone clears the 900 µg RDA with a lot of headroom. Baked sweet potato holds roughly 11,500 µg of beta-carotene per 100 g, so a cup of it, about 328 g, supplies around 29,000 µg. At a 13:1 ratio that's about 2,200 µg of retinol, nearly 2.5 times the RDA from one cup. Someone converting at 40% of the normal rate would still reach the RDA from that single cup, and at 20% from two.
+[USDA FoodData Central](https://fdc.nal.usda.gov/)
+
+So the conversion would have to be impaired by far more than has been demonstrated before ordinary portions of orange vegetables stopped covering the requirement, which fits the absence of any measured excess of deficiency.
+
+Supplemental beta-carotene converts more efficiently again, but it isn't a free option. Trials in smokers found 20 mg a day raised lung cancer incidence by 16%, and 30 mg a day with retinyl palmitate raised it by 36%, so doses in that range are specifically contraindicated for smokers and people exposed to asbestos.
+[ATBC 1994](https://pubmed.ncbi.nlm.nih.gov/8127329/)
+[Omenn 1996](https://pubmed.ncbi.nlm.nih.gov/8901853/)
+### Zinc
+
+Vegetarians do take in and carry less zinc. Across 26 studies and 48 comparisons, vegetarians averaged 0.88 mg a day less zinc and 0.93 µmol/L less serum zinc than non-vegetarians, both significant.
+[Foster 2013](https://pubmed.ncbi.nlm.nih.gov/23595983/)
+
+Lower isn't the same as deficient, and the meta-analysis reports only differences, not absolute concentrations. The deficiency thresholds for morning fasting samples are 74 µg/dL (11.3 µmol/L) for males aged 10 and over and 70 µg/dL (10.7 µmol/L) for non-pregnant females, with a population counted as at risk when more than 20% fall below.
+[IZiNCG 2012](https://www.izincg.org/s/IZiNCG_TechBrief2_2012-3_English.pdf)
+
+Against those thresholds, the group means in the underlying studies mostly sit well clear:
+
+| Study | Vegetarian serum zinc | Comparison |
+|---|---|---|
+| **Kadrabová 1995** | 0.81 mg/L, about 12.4 µmol/L | Lower than non-vegetarians, but no individual value fell below 0.70 mg/L |
+| **Krajcovicová-Kudláčková 1995** | 15.4 µmol/L in both sexes | Essentially identical to non-vegetarians (15.8 and 15.2) |
+| **Ball 2000** | Vegan men 0.84 µg/mL, about 12.8 µmol/L | Similar in women despite lower intake; omnivore men were *lower* at 0.85 than ovolactovegetarian men at 0.96 |
+| **Kim 2007** | 11.67 µmol/L | Significantly lower than non-vegetarians at 14.25 |
+
+Two intervention studies point the same way. Women put on a lacto-ovo-vegetarian diet started at 87 µg/dL and measured 92, 100 and 85 µg/dL over the next three weeks, with no significant difference between those means.
+[Freeland-Graves 1980](https://pubmed.ncbi.nlm.nih.gov/6250397/)
+
+In people switching from a mixed to a lactovegetarian diet for 12 months, plasma zinc fell consistently by 11–13% despite unchanged zinc intake, which the authors attributed to phytate inhibiting absorption. It stayed above the deficiency range throughout and had recovered by the 48-month follow-up.
+[Srikumar 1992](https://pubmed.ncbi.nlm.nih.gov/1550072/)
+
+Two qualifications. The margins aren't always large: in the Kim cohort one standard deviation below the mean falls under both thresholds, so a meaningful share of that group would have been classified deficient. And in at least one matched comparison both vegans and omnivores averaged below the cutoff, which says more about where the threshold sits relative to ordinary populations than about the diet.
+[Deriemaeker 2011](https://pubmed.ncbi.nlm.nih.gov/21672249/)
+
+What's missing on either side is outcome data: no study here reports more zinc deficiency disease in vegetarians, only lower concentrations.
+### Iron
+
+Iron runs the same way as zinc: the comparison that matters is how many people fall below a deficiency threshold, not where the group average sits. Ferritin below about 15 µg/L marks iron deficiency in adults without infection or inflammation, and below 12 µg/L in young children. Where inflammation is present the threshold rises to around 70 µg/L in adults, since ferritin is also an acute phase protein.
+[WHO 2020](https://www.who.int/publications/i/item/9789240000124)
+
+In 39 ovo-lactovegetarian, 10 vegan and 25 omnivorous Australian men, the vegetarians ate *more* iron than the omnivores and still had lower ferritin: 64 and 65 ng/mL against 121.
+[Wilson 1999](https://pubmed.ncbi.nlm.nih.gov/10201799/)
+
+How many were actually deficient is less clear than the summary suggests. The abstract reports that significantly more ovo-lactovegetarians and vegans than omnivores fell below both 25 and 12 ng/mL. In the paper's own Table 4 the significance markers appear on the ovo-lactovegetarians below 25 ng/mL, on the group means and on the proportion above 200 ng/mL, but not on either of the vegan cells. With 10 vegans and 2 of them below 12 ng/mL, that group is too small to settle the question either way.
+
+A second study often cited alongside it measured 75 German vegan women and found 40% of those under 50 iron-deficient, or 20% on a stricter three-marker definition. It had no omnivore group, so it gives a rate rather than a comparison.
+[Waldmann 2004](https://pubmed.ncbi.nlm.nih.gov/14988640/)
+
+The larger Czech comparison above is the more useful one on this point: lower ferritin and haemoglobin in vegans, but no higher risk of iron deficiency.
 
 Even mechanistically, accounting for difficulties with beta carotene to retinol conversion, vegans have multiple ways of easily converting enough beta carotene to the 900ug RDA of retinol.
 → [[Beta-carotene conversion]]

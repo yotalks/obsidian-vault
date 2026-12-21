@@ -58,3 +58,12 @@ For example, modeling skin cancer type (melanoma, non-melanoma or none) from min
 
 Power is always power to detect a specific effect size. A study can be well powered to detect a large effect and underpowered for a small one, so calling a trial "underpowered" without saying for what effect size gives the authors nothing to respond to → [[Underpowered studies in meta-analysis]].
 [Towards Data Science: Why you shouldn't say "this study is underpowered"](https://towardsdatascience.com/why-you-shouldnt-say-this-study-is-underpowered-627f002ddf35)
+
+## Connections
+**Builds on**
+- [[Probability distributions]] — sampling variability governs statistical power
+
+**Feeds into**
+- [[Underpowered studies in meta-analysis]] — why pooling small low-power studies distorts effect estimates
+- [[Multiple comparisons]] — adjusting alpha reduces power unless sample size increases
+- [[Change scores vs ANCOVA]] — ANCOVA increases effective power by reducing residual variance

@@ -2,6 +2,11 @@
 tags:
   - nutrition
   - nutrition/vegan
+aliases:
+  - Antinutrients
+  - Lectins
+  - Oxalates
+  - Phytates
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line

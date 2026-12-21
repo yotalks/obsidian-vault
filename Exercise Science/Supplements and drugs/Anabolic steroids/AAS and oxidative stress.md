@@ -1,6 +1,10 @@
 ---
 tags:
   - exercise/supplements
+aliases:
+  - Steroid oxidative stress
+  - AAS ROS
+  - AAS antioxidants
 up: "[[Anabolic Androgenic Steroids]]"
 ---
 

@@ -1,6 +1,8 @@
 ---
 tags:
   - nutrition
+aliases:
+  - Linoleic acid and diabetes
 up: "[[Seed oils]]"
 ---
 > [!summary] Bottom line
@@ -44,3 +46,12 @@ An [[Glossary#MR|MR]] study using T2DM data on almost 900,000 people found genet
 ## Overall
 
 Neither LA biomarkers nor LA intake are associated with worse insulin sensitivity, obesity, T2DM or liver function. LA doesn't seem to harm body weight, appetite, energy expenditure, insulin sensitivity or diabetes rates in humans, and the evidence suggests seed oils may help prevent T2DM.
+
+## Connections
+**Builds on**
+- [[Seed oils]] — broader evidence base on linoleic acid and cardiometabolic health
+- [[Mendelian randomization]] — using genetic variants to separate linoleic acid from arachidonic acid conversion
+
+**Related**
+- [[Seed oils and obesity]] — lack of harm on body weight and energy balance
+- [[Seed oils and fatty liver]] — controlled human trials show PUFA lowers liver fat compared with saturated fat

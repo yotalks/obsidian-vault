@@ -68,3 +68,8 @@ A common follow-up is to ask how you know addition has no hidden rule without ap
 [Darth Dawkins tries to convince me of Christianity](https://www.youtube.com/watch?v=DyszGcpXQIc&t=128s)
 
 → [[Naturalism]]
+
+## Connections
+**Related**
+- [[Naturalism]] — the worldview the rule-following argument targets
+- [[Metaethics]] — parallel debates over normativity and naturalism

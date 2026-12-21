@@ -95,3 +95,13 @@ An anecdote is a real observation, so it's weak evidence rather than no evidence
 ## Thin evidence
 
 A lack of long-term data on a diet doesn't count in its favor. Vegans are more common and easier to study than carnivore dieters, and vegan communities have been around longer, so more data exists on them. If the data did favor one diet, that would be a reason to prefer it, whatever anecdotes say.
+
+## Connections
+**Builds on**
+- [[Nutritional epidemiology]] — how well cohort studies agree with RCTs on clinical diet outcomes
+- [[Mendelian randomization]] — natural experiments bridging cohorts and RCTs
+
+**Feeds into**
+- [[HDL]] — classic example where mechanistic/observational predictions failed in RCTs
+- [[Beta-carotene conversion]] — example where mechanistic reasoning conflicted with trial outcomes
+- [[Recommending under uncertainty]] — how to weigh imperfect evidence when making practical decisions

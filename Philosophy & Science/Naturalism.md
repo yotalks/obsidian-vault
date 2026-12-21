@@ -37,3 +37,12 @@ A miracle claim is usually a claim that no natural explanation is available. Tha
 - **Validation:** A method used to date or locate an old photo should be tested blind on similar photos, with someone else recording the true time and place. That covers sources of error nobody has thought of. Science requires this because methods with good mechanistic defenses often fail once they're validated. → [[Evidence hierarchy]]
 
 Expert confidence also matters less than the evidence itself. A tissue sample that looks inconclusive to other pathologists doesn't become conclusive because it was presented confidently.
+
+## Connections
+**Builds on**
+- [[Evidence hierarchy]] — empirical standards of scientific inquiry
+
+**Related**
+- [[Fine Tuning]] — cosmological challenge to naturalism
+- [[Rule following argument]] — philosophy-of-mind challenge to physicalism/naturalism
+- [[Metaethics]] — how morality works without non-natural moral realism

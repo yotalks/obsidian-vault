@@ -77,3 +77,12 @@ In the Nurses' Health Studies, neither a Western dietary pattern (HR 1.35, 95% C
 
 A [[Glossary#MR|Mendelian randomization]] study found genetically higher plasma LA was linked to lower risk of RA and lupus. A later letter questioned the choice of genetic instruments, and the authors replied that a sensitivity analysis using 167 variants gave a similar estimate.
 [Zhao 2019](https://pubmed.ncbi.nlm.nih.gov/30409829/)
+
+## Connections
+**Builds on**
+- [[Seed oils]] — parent overview of seed-oil health claims
+- [[Multiple comparisons]] — false positives when testing many dietary associations
+- [[Omega 6 3 ratio]] — ratio associations often track low omega-3 rather than harmful omega-6
+
+**Related**
+- [[Seed oils and inflammation]] — human trials show linoleic acid does not raise inflammatory markers

@@ -1,6 +1,9 @@
 ---
 tags:
   - society/race-iq
+aliases:
+  - Race and IQ
+  - IQ gap
 up: "[[Ethics & Society MOC]]"
 ---
 > [!summary] Bottom line

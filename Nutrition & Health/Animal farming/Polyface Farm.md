@@ -16,3 +16,8 @@ Visitors have documented that Polyface's pigs are fed grain grown on other farms
 
 Salatin himself has said the animals are fed a lot of grain, and that he doesn't market the farm as "sustainable".
 [Say What Michael Pollan 2011](https://saywhatmichaelpollan.wordpress.com/2011/02/11/the-grain-inputs-at-polyface-farm-joel-salatins-take/)
+
+## Connections
+**Related**
+- [[Grass fed beef]] — realities of pasture-marketing claims vs. actual feed and land use
+- [[Livestock and climate change]] — environmental limits of scaling alternative livestock farms

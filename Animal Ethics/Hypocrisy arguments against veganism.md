@@ -69,3 +69,13 @@ Seeing a film that shows someone riding a horse doesn't create demand for future
 
 Sometimes the reply is that the speaker only eats humanely farmed animals. An estimated 99% of US farmed animals live on factory farms, including 74.9% of cows, 98.6% of pigs, 98.3% of egg-laying hens and over 99.9% of chickens raised for meat. So someone who rejects factory farming has already rejected nearly all of what's bought. Small farms aren't automatically acceptable either.
 [Sentience Institute 2024](https://www.sentienceinstitute.org/us-factory-farming-estimates)
+
+## Connections
+**Builds on**
+- [[Positive and negative rights]] — distinction between incidental harm and rights violations
+- [[Crop deaths]] — why buying plant foods doesn't create moral equivalence with animal agriculture
+- [[Wild animal suffering]] — why displacing wild habitat isn't straightforwardly worse for animals
+
+**Related**
+- [[Propofol]] — medical exceptions where small animal-derived inputs don't make veganism hypocritical
+- [[Organic is not vegan]] — how manure-based organic farming connects to animal agriculture

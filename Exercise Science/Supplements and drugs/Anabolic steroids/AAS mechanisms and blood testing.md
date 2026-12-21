@@ -1,6 +1,9 @@
 ---
 tags:
   - exercise/supplements
+aliases:
+  - Steroid bloodwork
+  - AAS lab testing
 up: "[[Anabolic Androgenic Steroids]]"
 ---
 > [!summary] Bottom line

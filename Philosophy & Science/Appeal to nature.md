@@ -41,3 +41,12 @@ Nearly any diet has gaps unless it's carefully planned, so asking whether one ne
 
 Evolution doesn't select for a long, healthy life either. It selects for reproductive fitness, so a diet we evolved to eat wouldn't be expected to be the best one for health in old age.
 → [[Vegan diets]]
+
+## Connections
+**Builds on**
+- [[Antagonistic pleiotropy]] — evolutionary proof that normal natural physiology causes aging and death
+
+**Feeds into**
+- [[Vegan diets]] — why 'natural' doesn't determine whether a diet is healthy
+- [[Hunter-gatherer diets]] — rebutting appeals to ancestral or natural eating patterns
+- [[Evolution]] — natural selection optimizes reproductive fitness, not longevity or health

@@ -8,7 +8,7 @@ aliases:
 up: "[[Nutrition & Health MOC]]"
 ---
 > [!summary] Bottom line
-> In EPIC-Oxford, UK vegans had about 2.3 times the risk of hip fracture of meat eaters and about 43% more fractures overall, after adjusting for BMI. That's about 15 more hip fractures per 1,000 people over 10 years. Fish eaters and vegetarians had a smaller rise in hip fractures only. These vegans ate little calcium and were lean, and the adjustments for both were probably too coarse to remove their effect, so the estimates may overstate what a diet with enough calcium and a healthy BMI would do. A later cohort found no excess risk in vegans who took both calcium and vitamin D.
+> In EPIC-Oxford, UK vegans had about 2.3 times the risk of hip fracture of meat eaters and about 43% more fractures overall, after adjusting for BMI. That's about 15 more hip fractures per 1,000 people over 10 years. Fish eaters and vegetarians had a smaller rise in hip fractures only. These vegans ate little calcium and were lean, and the adjustments for both were probably too coarse to remove their effect, so the estimates may overstate what a diet with enough calcium and a healthy BMI would do. A later cohort found no excess risk in vegans who took both calcium and vitamin D. Vegans also have slightly lower bone density, by about the amount their lower body weight predicts, and the meta-analysis most often cited for fracture risk pooled estimates that were not adjusted for calcium.
 
 → [[Vegan diets]]
 
@@ -112,6 +112,27 @@ The study adjusted for number of children (none, 1–2, 3 or more), so this is m
 - The cohort was mostly white and 77% women, and these diets were recorded from 1993 on, so they may not match vegan diets today.
 
 Excluding the first 5 years of follow-up didn't change much, so low-BMI or sick people changing their diet doesn't seem to explain it.
+
+## Bone mineral density
+
+The review usually cited for vegan bone risk pooled 20 studies and 37,134 people, and found vegetarians and vegans had lower bone mineral density at the femoral neck and lumbar spine, with higher fracture rates in vegans.
+[Iguacel 2019](https://pubmed.ncbi.nlm.nih.gov/30376075/)
+
+An earlier Bayesian meta-analysis of 9 studies puts a size on it: BMD about 4% lower in vegetarians than omnivores at both sites, and 6% lower at the lumbar spine in vegans. That's roughly 0.3 standard deviations.
+[Ho-Pham 2009](https://pubmed.ncbi.nlm.nih.gov/19571226/)
+
+A gap that size is about what the weight difference alone predicts. Bone density rises with body weight, because heavier skeletons are loaded more, and vegans are leaner than meat eaters. So the BMD comparison carries the same problem as the fracture comparison above: lower BMD is partly the expected consequence of lower BMI rather than a separate effect of the diet. → [[#Why the adjustment may be too coarse]]
+[Castro 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1090614/)
+
+### How the fracture estimate was pooled
+
+The EPIC-Oxford investigators wrote to the journal about how their cohort had been entered into that meta-analysis, arguing the pooled fracture figure used estimates that weren't adjusted for diet.
+[Appleby 2019](https://pubmed.ncbi.nlm.nih.gov/31222366/)
+
+Their own earlier analysis shows what turns on it. Over 5.2 years, vegans had a fracture rate ratio of 1.30 (1.02–1.66) against meat eaters, adjusted for sex, age and non-dietary factors. Adjusting further for dietary energy and calcium brought it to 1.15 (0.89–1.49), no longer significant. Among people eating at least 525 mg of calcium a day it was 1.00 (0.69–1.44).
+[Appleby 2007](https://pubmed.ncbi.nlm.nih.gov/17299475/)
+
+So the version that reaches significance is the one before calcium is accounted for, and the authors' own conclusion was that the excess appeared to be a consequence of the vegans' lower calcium intake. That doesn't overturn the later EPIC-Oxford analysis above, which did adjust and still found an excess, but it does mean the pooled figure overstates the case.
 
 ## Calcium and vitamin D
 

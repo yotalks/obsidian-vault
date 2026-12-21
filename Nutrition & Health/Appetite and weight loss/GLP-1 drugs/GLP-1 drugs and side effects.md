@@ -2,6 +2,9 @@
 tags:
   - nutrition/weight-loss
   - health/drugs
+aliases:
+  - Ozempic side effects
+  - GLP-1 muscle loss
 up: "[[GLP 1s]]"
 ---
 

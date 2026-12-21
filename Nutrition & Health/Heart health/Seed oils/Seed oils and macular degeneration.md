@@ -44,3 +44,12 @@ There is also [[Glossary#MR|MR]] data that  looked at the relationship between e
 ## Overall
 
 Overall, prospective cohort studies looking at the relationship between LA and AMD show a null association. More robust MR research, however, shows higher plasma LA may protect against AMD. So the evidence points toward increasing seed oil intake maybe having benefits.
+
+## Connections
+**Builds on**
+- [[Seed oils]] — parent overview of seed-oil disease claims
+- [[Ecological fallacy]] — why country-level trends can't establish that seed oils cause AMD
+- [[Mendelian randomization]] — genetic evidence testing causality beyond confounded cohorts
+
+**Related**
+- [[Omega-3 supplementation]] — low omega-3 intake confounds unadjusted linoleic-acid associations with AMD

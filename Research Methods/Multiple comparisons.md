@@ -60,3 +60,12 @@ In simulations of randomized trials with several primary outcomes, Bonferroni an
 ## Example: diet soda, stroke and dementia
 
 A Framingham study linked artificially sweetened soft drinks to stroke and dementia without correcting for multiple comparisons, and none of its results would survive a Bonferroni correction. See [[Artificial sweeteners#Stroke and dementia|Artificial sweeteners]].
+
+## Connections
+**Builds on**
+- [[Sample size and power]] — trade-off between controlling false positives and losing statistical power
+
+**Feeds into**
+- [[Artificial sweeteners]] — example of false-positive risk across many tested outcomes
+- [[Red meat]] — interpreting subgroup findings across multiple endpoints
+- [[Vegan children]] — caution when evaluating dozens of biomarkers in a single study

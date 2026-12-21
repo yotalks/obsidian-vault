@@ -135,3 +135,13 @@ Which direction a given control strategy errs in can also depend on the outcome,
 | **Fractional polynomials** | Flexible combinations of polynomials, but the tails may be unstable | Flexible descriptions of non-linearity |
 
 [Steyerberg 2009](https://doi.org/10.1007/978-0-387-77244-8)
+
+## Connections
+**Builds on**
+- [[Observational study designs]] — why non-randomized designs require confounder adjustment
+- [[Change scores vs ANCOVA]] — regression adjustment for baseline values in trials
+
+**Feeds into**
+- [[Nutritional epidemiology]] — how cohort studies adjust for diet and lifestyle confounders
+- [[Ecological fallacy]] — confounding when aggregating across groups
+- [[Vegan diets and fractures]] — concrete example of how BMI and calcium adjustment changes risk estimates

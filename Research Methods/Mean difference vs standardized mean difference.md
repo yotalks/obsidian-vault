@@ -40,3 +40,12 @@ So when MD and SMD analyses disagree, it's no reason in itself to prefer the SMD
 
 A meta-analysis of soy in premenopausal women used SMD because baseline hormone levels varied between studies. With SMD, FSH and LH fell significantly; with MD, neither did. Varying baseline levels are a difference between populations, not a difference in scales. The hormones were all measured in the same units, so a change of a given number of units means the same thing in every study unless the effect depends on baseline. The MD analysis is the better guide here. See [[Soy#Hormones in women|Soy]].
 [Hooper 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2691652/)
+
+## Connections
+**Builds on**
+- [[Levels of measurement]] — why shared physical units favor plain mean difference over SMD
+
+**Related**
+- [[Soy]] — applied example of interpreting meta-analytic effect sizes
+- [[Underpowered studies in meta-analysis]] — other methodological pitfalls when pooling studies
+- [[Research methods resources]] — meta-analysis reading list
